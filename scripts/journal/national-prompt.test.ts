@@ -27,7 +27,7 @@ import {
   standingAge,
   standingLine,
 } from "./national.ts";
-import { buildNationalPrompt, PERSISTENCE } from "./national-prompt.ts";
+import { briefView, buildNationalPrompt, PERSISTENCE } from "./national-prompt.ts";
 
 const tally = (wins: number, draws: number, losses: number) => ({ wins, draws, losses });
 
@@ -291,5 +291,37 @@ describe("the prompt carries the three rules", () => {
     expect(prompt).toContain(brief.night.kind === "results" ? "RESULTS NIGHT" : "QUIET DAY —");
     expect(prompt).toContain('aged out          YES — it yields today, "displaced_by": "age"');
     expect(prompt).toContain("CANDIDATES — every story the headline may be chosen from");
+  });
+});
+
+describe("the prompt prints the brief once, and compactly", () => {
+  const seasons = homeSeasons();
+  const brief = buildNationalBrief(seasons, null);
+  const prompt = buildNationalPrompt({ brief, fixtures: [], previous: null });
+
+  test("every card line and candidate is printed, and neither is printed again as JSON", () => {
+    for (const c of brief.surfaces.cards) expect(prompt).toContain(`line: "${c.line}"`);
+    expect(prompt).toContain("CANDIDATES — every story the headline may be chosen from");
+    expect(prompt).toContain('"cards":"printed above, under THE THREE CARDS"');
+    expect(prompt).toContain('"candidates":"printed above, under CANDIDATES"');
+  });
+
+  test("every programme's record reaches the writer, whatever shape the list takes", () => {
+    const view = briefView(brief) as { across: { records: unknown } };
+    const records = view.across.records as
+      | { columns: string[]; rows: unknown[][] }
+      | typeof brief.across.records;
+    if (Array.isArray(records)) {
+      expect(records).toEqual(brief.across.records);
+    } else {
+      expect(records.columns).toEqual(Object.keys(brief.across.records[0] ?? {}));
+      expect(records.rows).toEqual(brief.across.records.map((r) => Object.values(r)));
+    }
+    for (const r of brief.across.records.slice(0, 5)) expect(prompt).toContain(`"${r.programme}"`);
+  });
+
+  test("the figures the rules name by key are still in the brief", () => {
+    expect(prompt).toContain(`"night":${JSON.stringify(brief.night)}`);
+    expect(prompt).toContain('"division":{');
   });
 });

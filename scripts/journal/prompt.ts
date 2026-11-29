@@ -6,6 +6,7 @@
 import type { JournalFile } from "../../src/lib/journal.ts";
 import { WIRE_MAX_CHARS } from "../../src/lib/prose.ts";
 import type { Brief } from "./brief.ts";
+import { compactJson } from "./compact.ts";
 
 export interface PromptInput {
   brief: Brief;
@@ -262,7 +263,7 @@ export function buildPrompt(input: PromptInput): string {
   const continuity = previous
     ? `PREVIOUS JOURNAL (written for collect ${previous.data_collected_at}).
 
-${JSON.stringify(previous, null, 2)}
+${compactJson(previous)}
 `
     : "There is no previous journal for this conference. This is the first.";
   // The one regeneration: the reply before this one said the same thing at
@@ -303,7 +304,7 @@ ${SURFACES}
 ${PERSISTENCE}
 
 BRIEF — every figure available to you, computed from the collected files.
-${JSON.stringify(brief, null, 2)}
+${compactJson(brief)}
 
 MATCH REFERENCES — the matches you may write about. Each line is a match's
 ADDRESS, then " · ", then what the source published about it.
