@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "A10",
-  "validated_at": "2026-11-24T19:54:02.994Z",
-  "data_collected_at": "2026-11-24T14:34:12+00:00",
+  "validated_at": "2026-11-29T17:36:51.487Z",
+  "data_collected_at": "2026-11-29T14:29:47+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -17,7 +17,7 @@
   "normalizations": [],
   "review": [
     {
-      "path": "findings[2].text",
+      "path": "findings[3].text",
       "text": "Ali Hughes has made 107 saves for Duquesne at a save percentage of .811.",
       "unbacked": ["811"]
     }
@@ -44,14 +44,23 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Saint Louis has fifteen wins after winning at Arkansas without conceding, and next travels to Wake Forest.",
-      "checker": "team_record",
+      "text": "Saint Louis lost at Wake Forest, leaving it with fifteen wins and three losses while allowing twelve goals.",
+      "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
     },
     {
       "path": "findings[0]",
+      "label": "observed",
+      "text": "Audrey Smith has scored fourteen goals for Saint Louis from 45 shots.",
+      "checker": "player_stat",
+      "verdict": "verified",
+      "mismatches": [],
+      "dropped": false
+    },
+    {
+      "path": "findings[1]",
       "label": "observed",
       "text": "Justyce Hollenbach has scored fourteen goals for La Salle from 73 shots.",
       "checker": "player_stat",
@@ -60,7 +69,7 @@
       "dropped": false
     },
     {
-      "path": "findings[1]",
+      "path": "findings[2]",
       "label": "derived",
       "text": "Thirteen different players have scored for Saint Louis.",
       "checker": "distinct_scorers",
@@ -69,18 +78,9 @@
       "dropped": false
     },
     {
-      "path": "findings[2]",
-      "label": "observed",
-      "text": "Ali Hughes has made 107 saves for Duquesne at a save percentage of .811.",
-      "checker": "player_stat",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
       "path": "findings[3]",
       "label": "observed",
-      "text": "Jasmine Black has kept six shutouts for George Washington.",
+      "text": "Ali Hughes has made 107 saves for Duquesne at a save percentage of .811.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -98,7 +98,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Audrey Smith — 13 G · 4 A · 44 shots",
+      "text": "Audrey Smith — 14 G · 4 A · 45 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -125,15 +125,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-21 arkansas v saint-louis",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-11-27 wake-forest v saint-louis",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -142,10 +133,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:51:35.427Z",
-    "generate_ms": 147565,
+    "started_at": "2026-11-29T17:34:03.785Z",
+    "generate_ms": 167699,
     "validate_ms": 2,
-    "wall_ms": 147567,
-    "concurrency": 4
+    "wall_ms": 167702,
+    "concurrency": 8
   }
 }

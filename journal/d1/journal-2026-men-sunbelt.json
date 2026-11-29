@@ -3,20 +3,23 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "generated_at": "2026-11-24T15:00:00+00:00",
-  "data_collected_at": "2026-11-24T14:33:24+00:00",
-  "headline": "Marshall extends its season into late November",
-  "dek": "Following a draw at Michigan State, Marshall hosts Wake Forest with twelve wins and three losses across all matches, having scored 42 goals and allowed 24. Marshall also drew five times and finished level at the top of the Sun Belt table, while co-leader West Virginia lost at home to Washington.",
+  "generated_at": "2026-11-29T15:00:00+00:00",
+  "data_collected_at": "2026-11-29T14:29:05+00:00",
+  "headline": "South Carolina and Marshall keep the Sun Belt playing",
+  "dek": "South Carolina travels to North Carolina with 43 goals across all matches, more than any other Sun Belt program, and twelve wins against six defeats and three draws. Marshall also remains in action after holding Wake Forest to a draw, with Kansas City still on its schedule.",
   "lede_basis": {
-    "programme": "marshall",
+    "programme": "south-carolina",
     "wins": 12,
-    "draws": 5,
-    "losses": 3,
-    "gf": 42,
-    "ga": 24
+    "draws": 3,
+    "losses": 6,
+    "gf": 43,
+    "ga": 26,
+    "comparative": "greater_than_each",
+    "metric": "gf",
+    "of_any": 1
   },
-  "lede_updated": "2026-11-24",
-  "displaced_by": "West Virginia lost to Washington, invalidating the standing nine-goal and two-loss figures.",
+  "lede_updated": "2026-11-29",
+  "displaced_by": "Marshall drew with Wake Forest, invalidating the standing five-draw figure and upcoming-match framing.",
   "pattern": {
     "label": "signal",
     "text": "Goals scored do not sort this conference: Old Dominion has scored 39 and won ten, yet all six of its defeats came against Sun Belt sides.",
@@ -46,16 +49,16 @@
     }
   },
   "wire": {
-    "line": "Sun Belt sides have won 44, drawn seventeen, and lost twenty outside the conference, scoring 151 goals and conceding 92.",
+    "line": "West Virginia has won thirteen matches and allowed ten goals, losing only three times all season.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 44,
-      "draws": 17,
-      "losses": 20,
-      "gf": 151,
-      "ga": 92
+      "programme": "west-virginia",
+      "wins": 13,
+      "draws": 4,
+      "losses": 3,
+      "gf": 35,
+      "ga": 10
     },
-    "updated": "2026-11-24"
+    "updated": "2026-11-29"
   },
   "findings": [
     {
@@ -119,7 +122,7 @@
       "programme": "marshall",
       "position": "FWD",
       "class": "SR",
-      "line": "7 G · 7 A · 39 shots"
+      "line": "7 G · 7 A · 41 shots"
     },
     {
       "player": "Angel Lopez",
@@ -138,16 +141,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 west-virginia v washington",
-      "line": "West Virginia entered unbeaten at home all season; its previous defeats came away at Charlotte and Old Dominion."
+      "fixture_ref": "2026-11-28 marshall v wake-forest",
+      "line": "Marshall has not conceded since its defeat to South Carolina, and has Kansas City still to play."
     },
     "next_match": {
-      "fixture_ref": "2026-11-28 marshall v wake-forest",
-      "line": "Marshall's lone defeat outside the Sun Belt came at home to Utah Valley."
+      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
+      "line": "South Carolina leads the Sun Belt in goals scored and enters unbeaten away from home outside the conference."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T19:39:21.315Z"
+    "validated_at": "2026-11-29T17:25:17.269Z"
   }
 }

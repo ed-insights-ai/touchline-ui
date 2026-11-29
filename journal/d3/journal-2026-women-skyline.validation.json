@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "SKYLINE",
-  "validated_at": "2026-11-26T18:33:09.195Z",
-  "data_collected_at": "2026-11-26T02:49:35+00:00",
+  "validated_at": "2026-11-29T18:15:39.558Z",
+  "data_collected_at": "2026-11-27T15:03:40+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring in the Skyline splits into a top tier and a steep drop-off: Sarah Lawrence's 69 goals exceed the combined totals of mid-table Manhattanville and St. Joseph's-Long Island.",
+      "text": "Scoring in the Skyline splits into a top tier and a steep drop-off: Mount Saint Vincent's 68 goals exceed the combined totals of mid-table Manhattanville and St. Joseph's-Long Island.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "St. Joseph's-Brooklyn lost all fourteen matches, scoring two goals while conceding 121.",
-      "checker": "team_goals+team_record",
+      "text": "Skyline programs won sixteen, drew ten, and lost 27 against non-conference opponents, scoring 69 goals while allowing 128.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Mount Saint Vincent scored 68 goals while conceding ten across a season of twelve wins, three draws, and four losses.",
+      "text": "St. Joseph's-Brooklyn lost all thirteen of its matches, scoring two goals while conceding 112.",
       "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:23:11.427Z",
-    "generate_ms": 597766,
+    "started_at": "2026-11-29T18:12:19.126Z",
+    "generate_ms": 200430,
     "validate_ms": 2,
-    "wall_ms": 597769,
+    "wall_ms": 200433,
     "concurrency": 8
   }
 }

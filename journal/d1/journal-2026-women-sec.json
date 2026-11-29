@@ -3,34 +3,35 @@
   "season": 2026,
   "gender": "women",
   "conference": "SEC",
-  "generated_at": "2026-11-24T19:15:00+00:00",
-  "data_collected_at": "2026-11-24T19:02:17+00:00",
-  "headline": "Vanderbilt leads the SEC with one defeat all season",
-  "dek": "Vanderbilt has won 17 matches and drawn one, and its lone defeat came against Texas, a side it had already beaten at home. It has scored 63 goals and conceded 12, and it has yet to lose a conference match.",
+  "generated_at": "2026-11-29T14:45:00+00:00",
+  "data_collected_at": "2026-11-29T14:38:42+00:00",
+  "headline": "Vanderbilt stands alone on the remaining schedule",
+  "dek": "Vanderbilt beat Wisconsin to remain the only SEC program left on the schedule, with Florida State next. Alabama and Mississippi State lost while South Carolina and Tennessee drew, leaving Vanderbilt at eighteen wins, one draw, and one loss with 65 goals scored and thirteen conceded.",
   "lede_basis": {
     "programme": "vanderbilt",
-    "wins": 17,
+    "wins": 18,
     "draws": 1,
     "losses": 1,
-    "gf": 63,
-    "ga": 12
+    "gf": 65,
+    "ga": 13
   },
-  "lede_updated": "2026-11-21",
+  "lede_updated": "2026-11-29",
+  "displaced_by": "Vanderbilt beat Wisconsin to reach 18 wins and 65 goals, invalidating the standing dek's figures and leaving it as the only SEC side still on the schedule.",
   "pattern": {
     "label": "observed",
     "text": "The short bars are not the soft sides: Auburn has scored 24 and conceded only six, and has drawn eight of its matches.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "vanderbilt": 63,
+        "vanderbilt": 65,
         "oklahoma": 54,
         "alabama": 50,
         "kentucky": 46,
-        "south-carolina": 41,
+        "south-carolina": 42,
         "texas": 37,
         "florida": 32,
         "texas-a-m": 32,
-        "tennessee": 29,
+        "tennessee": 31,
         "georgia": 28,
         "mississippi-state": 28,
         "lsu": 27,
@@ -83,12 +84,12 @@
     },
     {
       "label": "observed",
-      "text": "Alabama has not drawn a match all season, with sixteen wins and five losses.",
+      "text": "Alabama has not drawn a match all season, with sixteen wins and six losses.",
       "basis": {
         "programme": "alabama",
         "wins": 16,
         "draws": 0,
-        "losses": 5
+        "losses": 6
       }
     },
     {
@@ -115,28 +116,28 @@
       "programme": "vanderbilt",
       "position": "FWD",
       "class": "SR",
-      "line": "16 G · 5 A · 82 shots"
+      "line": "17 G · 5 A · 85 shots"
     },
     {
-      "player": "Ashley Roni",
-      "programme": "alabama",
+      "player": "Ireland Churchill",
+      "programme": "texas-a-m",
       "position": "FWD",
-      "class": "JR",
-      "line": "13 G · 3 A · 63 shots"
+      "class": "FR",
+      "line": "13 G · 4 A · 88 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-21 xavier v oklahoma",
-      "line": "Oklahoma has not won since beating Ole Miss in October."
+      "fixture_ref": "2026-11-27 south-carolina v florida-state",
+      "line": "South Carolina stayed unbeaten since its loss at Vanderbilt at the start of November."
     },
     "next_match": {
-      "fixture_ref": "2026-11-27 vanderbilt v wisconsin",
+      "fixture_ref": "2026-11-30 vanderbilt v florida-state",
       "line": "Vanderbilt has scored in every match it has played this season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T20:03:03.508Z"
+    "validated_at": "2026-11-29T17:38:45.326Z"
   }
 }

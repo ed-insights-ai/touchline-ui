@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SKYLINE",
-  "validated_at": "2026-11-26T17:25:17.283Z",
-  "data_collected_at": "2026-11-26T02:46:05+00:00",
+  "validated_at": "2026-11-29T17:58:34.625Z",
+  "data_collected_at": "2026-11-27T15:01:38+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "derived",
-      "text": "St. Joseph's-Brooklyn conceded 65 goals, more than any other program in the conference.",
+      "text": "St. Joseph's-Brooklyn conceded 58 goals, more than any other program in the conference.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -128,10 +128,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T17:04:11.772Z",
-    "generate_ms": 1265505,
-    "validate_ms": 5,
-    "wall_ms": 1265511,
-    "concurrency": 8
+    "started_at": "2026-11-29T17:57:53.841Z",
+    "generate_ms": 40777,
+    "validate_ms": 6,
+    "wall_ms": 40784,
+    "concurrency": 7
   }
 }

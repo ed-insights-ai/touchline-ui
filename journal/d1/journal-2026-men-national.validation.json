@@ -3,7 +3,7 @@
   "journal": "journal-2026-men-national.json",
   "season": 2026,
   "gender": "men",
-  "validated_at": "2026-11-26T16:30:10.910Z",
+  "validated_at": "2026-11-29T17:34:00.200Z",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 1,
@@ -17,17 +17,17 @@
     {
       "path": "headline",
       "label": "observed",
-      "text": "Georgetown leads the division in goals The Big East side has scored 59 goals while conceding eighteen, ahead of Creighton and SMU across the division. After beating Syracuse, Georgetown carries its conference alone into its match with UCLA.",
-      "checker": "team_goals",
+      "text": "SMU beats Wisconsin to reach sixteen wins The ACC program carries three draws and only one loss, with North Carolina still the sole side to have beaten it all season. The victory was the lone decision on a night when Georgetown drew UCLA and Marshall drew Wake Forest.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T16:29:48.585Z",
-    "generate_ms": 22320,
-    "validate_ms": 4,
-    "wall_ms": 22325
+    "started_at": "2026-11-29T17:25:17.456Z",
+    "generate_ms": 522740,
+    "validate_ms": 3,
+    "wall_ms": 522744
   }
 }

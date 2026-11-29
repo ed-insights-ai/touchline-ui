@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "CENTENNIAL",
-  "generated_at": "2026-11-26T02:50:00+00:00",
-  "data_collected_at": "2026-11-26T02:47:03+00:00",
+  "generated_at": "2026-11-27T15:05:00+00:00",
+  "data_collected_at": "2026-11-27T15:02:12+00:00",
   "headline": "Johns Hopkins leads the Centennial in total wins",
   "dek": "Johns Hopkins finished the season with seventeen wins, two draws, and two losses, more victories than any other program in the conference. Its attack produced 41 goals while its defense allowed nine across all matches.",
   "lede_basis": {
@@ -26,8 +26,8 @@
       "kind": "goals-for-by-team",
       "values": {
         "swarthmore": 53,
-        "dickinson": 41,
         "johns-hopkins": 41,
+        "dickinson": 40,
         "mcdaniel": 29,
         "washington-college": 24,
         "haverford": 23,
@@ -49,16 +49,16 @@
     }
   },
   "wire": {
-    "line": "Centennial programs won 49 non-conference matches, drew fourteen, and lost twenty while scoring 142 goals and conceding 63.",
+    "line": "Swarthmore led the Centennial with 53 goals across all matches while conceding eleven.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 49,
-      "draws": 14,
-      "losses": 20,
-      "gf": 142,
-      "ga": 63
+      "programme": "swarthmore",
+      "gf": 53,
+      "ga": 11,
+      "comparative": "greater_than_each",
+      "metric": "gf",
+      "of_any": 1
     },
-    "updated": "2026-11-26"
+    "updated": "2026-11-27"
   },
   "findings": [
     {
@@ -139,6 +139,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T18:11:29.714Z"
+    "validated_at": "2026-11-29T18:14:35.702Z"
   }
 }

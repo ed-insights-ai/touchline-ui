@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "NACC",
-  "validated_at": "2026-11-26T16:52:34.039Z",
-  "data_collected_at": "2026-11-26T02:44:28+00:00",
+  "validated_at": "2026-11-29T18:06:40.792Z",
+  "data_collected_at": "2026-11-27T15:00:42+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -38,11 +38,12 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Against non-conference opponents, league programs won 29, drew eleven, and lost 36, conceding 148 goals while scoring 128.",
-      "checker": "outside_record",
+      "text": "MSOE leads all NACC programs with fourteen wins, scoring 47 goals and conceding 24.",
+      "checker": "team_goals+team_record+comparative",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false
+      "dropped": false,
+      "note": "held against every other programme; the nearest is aurora at 13"
     },
     {
       "path": "findings[0]",
@@ -74,9 +75,9 @@
     },
     {
       "path": "findings[3]",
-      "label": "derived",
-      "text": "Aurora spread its scoring across at least fourteen different players during the season.",
-      "checker": "distinct_scorers",
+      "label": "observed",
+      "text": "Benedictine goalkeeper Abrahm Tiburcio recorded five shutouts and a 0.808 save percentage, making 63 saves against fifteen goals allowed.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -128,10 +129,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T16:49:18.411Z",
-    "generate_ms": 195621,
-    "validate_ms": 7,
-    "wall_ms": 195628,
-    "concurrency": 8
+    "started_at": "2026-11-29T17:57:53.828Z",
+    "generate_ms": 526958,
+    "validate_ms": 6,
+    "wall_ms": 526964,
+    "concurrency": 7
   }
 }

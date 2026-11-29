@@ -3,34 +3,37 @@
   "season": 2026,
   "gender": "men",
   "conference": "SCAC",
-  "generated_at": "2026-11-26T03:15:00+00:00",
-  "data_collected_at": "2026-11-26T03:08:19+00:00",
-  "headline": "Colorado College paces the SCAC in wins and goals",
-  "dek": "Colorado College closed its campaign with sixteen wins against three losses and two draws, scoring 56 goals while conceding 24 across all matches. Its attack produced more goals than Concordia Texas, Hendrix, Centenary (La.), and Austin College managed combined.",
+  "generated_at": "2026-11-28T18:35:00+00:00",
+  "data_collected_at": "2026-11-28T18:32:51+00:00",
+  "headline": "Colorado College tops the SCAC behind Besselaar's shutouts",
+  "dek": "Goalkeeper Spencer Besselaar kept eight shutouts and stopped 62 shots while allowing eighteen goals as Colorado College went through SCAC play without a defeat. That defensive spine backed an attack that scored 54 times across all matches, carrying Colorado College to fifteen wins against three losses and two draws while conceding 23.",
   "lede_basis": {
+    "source": "stats",
+    "player": "Spencer Besselaar",
     "programme": "colorado-college",
-    "wins": 16,
+    "saves": 62,
+    "goals_against": 18,
+    "shutouts": 8,
+    "wins": 15,
     "draws": 2,
     "losses": 3,
-    "gf": 56,
-    "ga": 24,
-    "comparative": "greater_than_sum",
-    "metric": "gf",
-    "of": ["concordia-texas", "hendrix", "centenary-la", "austin-college"]
+    "gf": 54,
+    "ga": 23
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-11-28",
+  "displaced_by": "Colorado College's revised overall record and goal totals invalidated the standing dek.",
   "pattern": {
     "label": "signal",
     "text": "Scoring volume in the SCAC did not map cleanly onto results. Ozarks produced 32 goals across all matches yet finished with six wins, four draws, and eight losses, conceding 30 along the way.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "colorado-college": 56,
+        "colorado-college": 54,
         "letourneau": 40,
         "ozarks": 32,
         "st-thomas-tx": 31,
         "dallas": 25,
-        "texas-lutheran": 25,
+        "texas-lutheran": 24,
         "concordia-texas": 20,
         "hendrix": 18,
         "centenary-la": 9,
@@ -134,6 +137,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T17:07:47.997Z"
+    "validated_at": "2026-11-29T17:59:11.418Z"
   }
 }

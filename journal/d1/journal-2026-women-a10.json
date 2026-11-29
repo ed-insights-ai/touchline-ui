@@ -3,26 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "A10",
-  "generated_at": "2026-11-24T14:40:00+00:00",
-  "data_collected_at": "2026-11-24T14:34:12+00:00",
-  "headline": "Saint Louis goes through conference play unbeaten",
-  "dek": "Saint Louis came through conference play without a defeat, then beat Fordham, Rhode Island and Dayton without conceding a goal. It has allowed nine all season, and both of its losses, to Alabama and Kansas, came before conference play opened.",
+  "generated_at": "2026-11-29T14:35:00+00:00",
+  "data_collected_at": "2026-11-29T14:29:47+00:00",
+  "headline": "Wake Forest ends Saint Louis's unbeaten run",
+  "dek": "Saint Louis lost at Wake Forest for only its third defeat of the season, ending a stretch without a loss that began after Kansas in September. Across all matches, Saint Louis won fifteen and drew five, scoring 48 goals and conceding twelve.",
   "lede_basis": {
     "programme": "saint-louis",
     "wins": 15,
     "draws": 5,
-    "losses": 2,
-    "gf": 47,
-    "ga": 9
+    "losses": 3,
+    "gf": 48,
+    "ga": 12
   },
-  "lede_updated": "2026-11-21",
+  "lede_updated": "2026-11-29",
+  "displaced_by": "Saint Louis lost at Wake Forest, raising its season totals to three losses and twelve goals conceded.",
   "pattern": {
     "label": "derived",
     "text": "Scoring alone has not ordered the table: La Salle has scored 42 goals but conceded 36.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "saint-louis": 47,
+        "saint-louis": 48,
         "la-salle": 42,
         "george-washington": 33,
         "george-mason": 31,
@@ -46,16 +47,29 @@
     }
   },
   "wire": {
-    "line": "Saint Louis has fifteen wins after winning at Arkansas without conceding, and next travels to Wake Forest.",
+    "line": "Saint Louis lost at Wake Forest, leaving it with fifteen wins and three losses while allowing twelve goals.",
     "basis": {
       "programme": "saint-louis",
       "wins": 15,
       "draws": 5,
-      "losses": 2
+      "losses": 3,
+      "gf": 48,
+      "ga": 12
     },
-    "updated": "2026-11-24"
+    "updated": "2026-11-29"
   },
   "findings": [
+    {
+      "label": "observed",
+      "text": "Audrey Smith has scored fourteen goals for Saint Louis from 45 shots.",
+      "basis": {
+        "source": "stats",
+        "player": "Audrey Smith",
+        "programme": "saint-louis",
+        "goals": 14,
+        "shots": 45
+      }
+    },
     {
       "label": "observed",
       "text": "Justyce Hollenbach has scored fourteen goals for La Salle from 73 shots.",
@@ -87,16 +101,6 @@
       }
     },
     {
-      "label": "observed",
-      "text": "Jasmine Black has kept six shutouts for George Washington.",
-      "basis": {
-        "source": "stats",
-        "player": "Jasmine Black",
-        "programme": "george-washington",
-        "shutouts": 6
-      }
-    },
-    {
       "label": "derived",
       "text": "Loyola Chicago has drawn eight of its matches, more than it has won or lost.",
       "basis": {
@@ -113,7 +117,7 @@
       "programme": "saint-louis",
       "position": "FWD",
       "class": "JR",
-      "line": "13 G · 4 A · 44 shots"
+      "line": "14 G · 4 A · 45 shots"
     },
     {
       "player": "Sophia Michel",
@@ -132,16 +136,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-21 arkansas v saint-louis",
-      "line": "Saint Louis has not conceded a goal since its win at La Salle in October."
-    },
-    "next_match": {
       "fixture_ref": "2026-11-27 wake-forest v saint-louis",
-      "line": "Saint Louis has not lost an away match all season."
+      "line": "Saint Louis had gone unbeaten on the road all season and had not conceded since October."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T19:54:02.994Z"
+    "validated_at": "2026-11-29T17:36:51.487Z"
   }
 }

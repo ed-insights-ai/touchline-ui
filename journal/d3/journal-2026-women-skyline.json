@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "SKYLINE",
-  "generated_at": "2026-11-26T02:50:00+00:00",
-  "data_collected_at": "2026-11-26T02:49:35+00:00",
+  "generated_at": "2026-11-27T15:05:00+00:00",
+  "data_collected_at": "2026-11-27T15:03:40+00:00",
   "headline": "Merchant Marine finishes the season without a defeat",
   "dek": "Merchant Marine closed its campaign with eight wins and six draws, allowing just eight goals while scoring 47 along the way. Every other Skyline program dropped multiple matches before the season ended.",
   "lede_basis": {
@@ -18,14 +18,14 @@
   "lede_updated": "2026-11-26",
   "pattern": {
     "label": "derived",
-    "text": "Scoring in the Skyline splits into a top tier and a steep drop-off: Sarah Lawrence's 69 goals exceed the combined totals of mid-table Manhattanville and St. Joseph's-Long Island.",
+    "text": "Scoring in the Skyline splits into a top tier and a steep drop-off: Mount Saint Vincent's 68 goals exceed the combined totals of mid-table Manhattanville and St. Joseph's-Long Island.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "sarah-lawrence": 69,
         "mount-saint-vincent": 68,
         "mount-saint-mary": 63,
         "farmingdale-state": 62,
+        "sarah-lawrence": 57,
         "merchant-marine": 47,
         "manhattanville": 31,
         "st-josephs-long-island": 31,
@@ -35,27 +35,27 @@
         "yeshiva": 3,
         "st-josephs-brooklyn": 2
       },
-      "highlight": "sarah-lawrence"
+      "highlight": "mount-saint-vincent"
     },
     "basis": {
-      "programme": "sarah-lawrence",
-      "gf": 69,
+      "programme": "mount-saint-vincent",
+      "gf": 68,
       "comparative": "greater_than_sum",
       "metric": "gf",
       "of": ["manhattanville", "st-josephs-long-island"]
     }
   },
   "wire": {
-    "line": "St. Joseph's-Brooklyn lost all fourteen matches, scoring two goals while conceding 121.",
+    "line": "Skyline programs won sixteen, drew ten, and lost 27 against non-conference opponents, scoring 69 goals while allowing 128.",
     "basis": {
-      "programme": "st-josephs-brooklyn",
-      "wins": 0,
-      "draws": 0,
-      "losses": 14,
-      "gf": 2,
-      "ga": 121
+      "derived_from": "fixtures",
+      "wins": 16,
+      "draws": 10,
+      "losses": 27,
+      "gf": 69,
+      "ga": 128
     },
-    "updated": "2026-11-26"
+    "updated": "2026-11-27"
   },
   "findings": [
     {
@@ -79,14 +79,14 @@
     },
     {
       "label": "observed",
-      "text": "Mount Saint Vincent scored 68 goals while conceding ten across a season of twelve wins, three draws, and four losses.",
+      "text": "St. Joseph's-Brooklyn lost all thirteen of its matches, scoring two goals while conceding 112.",
       "basis": {
-        "programme": "mount-saint-vincent",
-        "wins": 12,
-        "draws": 3,
-        "losses": 4,
-        "gf": 68,
-        "ga": 10
+        "programme": "st-josephs-brooklyn",
+        "wins": 0,
+        "draws": 0,
+        "losses": 13,
+        "gf": 2,
+        "ga": 112
       }
     },
     {
@@ -145,6 +145,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T18:33:09.195Z"
+    "validated_at": "2026-11-29T18:15:39.558Z"
   }
 }

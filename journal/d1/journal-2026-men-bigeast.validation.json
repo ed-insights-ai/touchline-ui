@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "BIGEAST",
-  "validated_at": "2026-11-25T16:23:04.306Z",
-  "data_collected_at": "2026-11-25T14:29:11+00:00",
+  "validated_at": "2026-11-29T17:20:07.603Z",
+  "data_collected_at": "2026-11-29T14:26:42+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Wake Forest handed Akron its second loss of the season, leaving the program at thirteen wins and four draws.",
-      "checker": "team_record",
+      "text": "Georgetown stands at sixteen wins and 61 goals after drawing UCLA, with no matches left on the schedule.",
+      "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Matthew Van Horn — 14 G · 10 A · 42 shots",
+      "text": "Matthew Van Horn — 14 G · 11 A · 45 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Mitchell Baker — 11 G · 6 A · 45 shots",
+      "text": "Mitchell Baker — 12 G · 6 A · 47 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +119,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 georgetown v syracuse",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-11-28 georgetown v ucla",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-25T16:17:18.880Z",
-    "generate_ms": 345419,
-    "validate_ms": 6,
-    "wall_ms": 345426,
-    "concurrency": 5
+    "started_at": "2026-11-29T17:18:34.317Z",
+    "generate_ms": 93284,
+    "validate_ms": 2,
+    "wall_ms": 93286,
+    "concurrency": 4
   }
 }

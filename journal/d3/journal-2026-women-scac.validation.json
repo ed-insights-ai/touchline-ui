@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "SCAC",
-  "validated_at": "2026-11-26T18:23:47.205Z",
-  "data_collected_at": "2026-11-26T03:22:46+00:00",
+  "validated_at": "2026-11-29T18:17:13.127Z",
+  "data_collected_at": "2026-11-28T18:51:17+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring in the SCAC separates sharply between the top attacks and the bottom half: Texas Lutheran's 44 goals outpace the combined output of Austin College, Dallas, Centenary (La.), and Hendrix.",
+      "text": "Scoring in the SCAC separates sharply between its upper and lower halves: Texas Lutheran's 41 goals alone outpace the combined output of Austin College, Dallas, Centenary (La.), and Hendrix.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "derived",
-      "text": "Against non-conference opponents, SCAC programs posted 22 wins, five draws, and 27 losses, scoring 99 goals while conceding 103.",
+      "text": "Against non-conference opponents, SCAC programs posted 21 wins, four draws, and 27 losses, scoring 96 goals while conceding 103.",
       "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:22:16.300Z",
-    "generate_ms": 90903,
+    "started_at": "2026-11-29T18:12:19.115Z",
+    "generate_ms": 294009,
     "validate_ms": 2,
-    "wall_ms": 90905,
+    "wall_ms": 294012,
     "concurrency": 8
   }
 }

@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "NACC",
-  "validated_at": "2026-11-26T18:23:01.099Z",
-  "data_collected_at": "2026-11-26T02:48:14+00:00",
+  "validated_at": "2026-11-29T18:16:29.731Z",
+  "data_collected_at": "2026-11-27T15:02:54+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Goal scoring across the NACC breaks into steep tiers, with Illinois Tech's 85 goals surpassing the combined totals of Edgewood, Concordia Chicago, Aurora, and Rockford.",
+      "text": "Goal scoring across the NACC breaks into steep tiers, with Illinois Tech's 79 goals surpassing the combined totals of Edgewood, Concordia Chicago, Aurora, and Rockford.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -74,7 +74,7 @@
     {
       "path": "findings[3]",
       "label": "observed",
-      "text": "Dominican (Ill.) recorded fifteen wins, two draws, and four losses across all matches, scoring 60 goals and conceding nineteen.",
+      "text": "MSOE finished with thirteen wins, five draws, and five losses across all matches, scoring 55 goals while conceding 26.",
       "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:14:10.207Z",
-    "generate_ms": 530890,
-    "validate_ms": 3,
-    "wall_ms": 530893,
+    "started_at": "2026-11-29T18:12:19.090Z",
+    "generate_ms": 250638,
+    "validate_ms": 2,
+    "wall_ms": 250641,
     "concurrency": 8
   }
 }

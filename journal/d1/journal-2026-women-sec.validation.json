@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "SEC",
-  "validated_at": "2026-11-24T20:03:03.508Z",
-  "data_collected_at": "2026-11-24T19:02:17+00:00",
+  "validated_at": "2026-11-29T17:38:45.326Z",
+  "data_collected_at": "2026-11-29T14:38:42+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Alabama has not drawn a match all season, with sixteen wins and five losses.",
+      "text": "Alabama has not drawn a match all season, with sixteen wins and six losses.",
       "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Sydney Watts — 16 G · 5 A · 82 shots",
+      "text": "Sydney Watts — 17 G · 5 A · 85 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Ashley Roni — 13 G · 3 A · 63 shots",
+      "text": "Ireland Churchill — 13 G · 4 A · 88 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -110,7 +110,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-21 xavier v oklahoma",
+      "text": "2026-11-27 south-carolina v florida-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-27 vanderbilt v wisconsin",
+      "text": "2026-11-30 vanderbilt v florida-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T20:01:55.551Z",
-    "generate_ms": 67954,
+    "started_at": "2026-11-29T17:34:03.862Z",
+    "generate_ms": 281461,
     "validate_ms": 2,
-    "wall_ms": 67956,
-    "concurrency": 4
+    "wall_ms": 281464,
+    "concurrency": 8
   }
 }

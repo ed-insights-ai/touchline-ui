@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "UNITEDEAST",
-  "validated_at": "2026-11-26T18:28:31.468Z",
-  "data_collected_at": "2026-11-26T03:27:14+00:00",
+  "validated_at": "2026-11-29T18:17:18.275Z",
+  "data_collected_at": "2026-11-28T18:54:49+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring is top-heavy across the conference, with a steep drop-off at the foot of the chart: Penn State Harrisburg's 53 goals exceed the combined total of Notre Dame of Maryland, Wilson College, Penn State Brandywine, and Keystone College.",
+      "text": "Scoring bunches tightly across the upper half before dropping sharply at the bottom: Cairn's 49 goals exceed the combined total of Wilson College, Penn State Brandywine, and Keystone College.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Penn College finished with thirteen wins, one draw, and five losses across all matches, scoring 47 goals and conceding fifteen.",
+      "text": "Penn State Harrisburg finished with eleven wins, two draws, and six losses across all matches, scoring 48 goals and conceding twenty.",
       "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:26:36.516Z",
-    "generate_ms": 114949,
+    "started_at": "2026-11-29T18:14:34.933Z",
+    "generate_ms": 163340,
     "validate_ms": 2,
-    "wall_ms": 114952,
+    "wall_ms": 163342,
     "concurrency": 8
   }
 }

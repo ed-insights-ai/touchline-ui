@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "CUNYAC",
-  "validated_at": "2026-11-26T18:18:39.804Z",
-  "data_collected_at": "2026-11-26T02:47:15+00:00",
+  "validated_at": "2026-11-29T18:26:19.771Z",
+  "data_collected_at": "2026-11-27T15:02:18+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Outside league play, conference sides won twelve, drew three, and lost 29, scoring 72 goals while conceding 148.",
-      "checker": "outside_record",
+      "text": "Brooklyn College scored 44 goals and conceded 37, yet finished with five wins, two draws, and eight losses.",
+      "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "derived",
-      "text": "Medgar Evers College conceded 82 goals, more than any other CUNYAC program, while scoring one goal all season.",
+      "text": "Medgar Evers College conceded 69 goals, more than any other CUNYAC program, while scoring one goal all season.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T17:56:42.083Z",
-    "generate_ms": 1317719,
+    "started_at": "2026-11-29T18:12:19.084Z",
+    "generate_ms": 840684,
     "validate_ms": 2,
-    "wall_ms": 1317722,
+    "wall_ms": 840687,
     "concurrency": 8
   }
 }

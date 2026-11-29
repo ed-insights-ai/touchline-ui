@@ -3,22 +3,21 @@
   "season": 2026,
   "gender": "men",
   "conference": "NACC",
-  "generated_at": "2026-11-26T02:45:00+00:00",
-  "data_collected_at": "2026-11-26T02:44:28+00:00",
-  "headline": "MSOE outpaces every NACC side in total wins",
-  "dek": "Even with Edgewood finishing atop the league standings, MSOE compiled fifteen wins alongside four draws and five losses across the season. The side backed that record with 49 goals scored and 24 conceded.",
+  "generated_at": "2026-11-27T15:05:00+00:00",
+  "data_collected_at": "2026-11-27T15:00:42+00:00",
+  "headline": "Aurora turns broad scoring into thirteen wins",
+  "dek": "At least fourteen Aurora players found the net as the program scored 49 goals and conceded 23 across the season. That spread carried the side to thirteen wins alongside one draw and five losses.",
   "lede_basis": {
-    "programme": "msoe",
-    "wins": 15,
-    "draws": 4,
+    "programme": "aurora",
+    "wins": 13,
+    "draws": 1,
     "losses": 5,
     "gf": 49,
-    "ga": 24,
-    "comparative": "greater_than_each",
-    "metric": "wins",
-    "of_any": 1
+    "ga": 23,
+    "distinct_scorers_min": 14
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-11-27",
+  "displaced_by": "MSOE's revised totals (14 wins, 47 goals) invalidated the previous dek.",
   "pattern": {
     "label": "derived",
     "text": "The scoring distribution splits sharply across the conference: Lakeland produced 51 goals, more than Concordia Chicago, Wisconsin Lutheran, and St. Norbert combined, yet conceded 43 and finished mid-table.",
@@ -27,17 +26,17 @@
       "values": {
         "lakeland": 51,
         "aurora": 49,
-        "msoe": 49,
+        "msoe": 47,
         "edgewood": 46,
         "illinois-tech": 36,
-        "benedictine": 26,
+        "benedictine": 24,
         "concordia-wisconsin": 20,
-        "dominican-il": 20,
         "marian": 19,
         "rockford": 19,
+        "dominican-il": 17,
         "st-norbert": 17,
-        "concordia-chicago": 14,
-        "wisconsin-lutheran": 14
+        "wisconsin-lutheran": 14,
+        "concordia-chicago": 13
       },
       "highlight": "lakeland"
     },
@@ -51,16 +50,19 @@
     }
   },
   "wire": {
-    "line": "Against non-conference opponents, league programs won 29, drew eleven, and lost 36, conceding 148 goals while scoring 128.",
+    "line": "MSOE leads all NACC programs with fourteen wins, scoring 47 goals and conceding 24.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 29,
-      "draws": 11,
-      "losses": 36,
-      "gf": 128,
-      "ga": 148
+      "programme": "msoe",
+      "wins": 14,
+      "draws": 4,
+      "losses": 5,
+      "gf": 47,
+      "ga": 24,
+      "comparative": "greater_than_each",
+      "metric": "wins",
+      "of_any": 1
     },
-    "updated": "2026-11-26"
+    "updated": "2026-11-27"
   },
   "findings": [
     {
@@ -103,11 +105,16 @@
       }
     },
     {
-      "label": "derived",
-      "text": "Aurora spread its scoring across at least fourteen different players during the season.",
+      "label": "observed",
+      "text": "Benedictine goalkeeper Abrahm Tiburcio recorded five shutouts and a 0.808 save percentage, making 63 saves against fifteen goals allowed.",
       "basis": {
-        "programme": "aurora",
-        "distinct_scorers_min": 14
+        "source": "stats",
+        "player": "Abrahm Tiburcio",
+        "programme": "benedictine",
+        "saves": 63,
+        "goals_against": 15,
+        "shutouts": 5,
+        "save_pct": 0.808
       }
     },
     {
@@ -151,6 +158,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T16:52:34.039Z"
+    "validated_at": "2026-11-29T18:06:40.792Z"
   }
 }

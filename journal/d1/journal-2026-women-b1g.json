@@ -3,32 +3,33 @@
   "season": 2026,
   "gender": "women",
   "conference": "B1G",
-  "generated_at": "2026-11-24T14:45:00+00:00",
-  "data_collected_at": "2026-11-24T14:37:13+00:00",
-  "headline": "Ohio State leads the conference, beaten twice all season",
-  "dek": "Ohio State has won 16 times and conceded 11 goals all season, and only UCLA and Michigan have beaten it. Purdue and UCLA sit level on points behind it, with Michigan State just below them.",
+  "generated_at": "2026-11-29T14:45:00+00:00",
+  "data_collected_at": "2026-11-29T14:32:05+00:00",
+  "headline": "Purdue reaches nineteen wins with Ohio State next",
+  "dek": "Purdue has won nineteen matches and scored 81 goals, losing only twice all season. A victory over Houston sends it into a meeting with conference leader Ohio State, which handed Purdue a defeat in October.",
   "lede_basis": {
-    "programme": "ohio-state",
-    "wins": 16,
-    "draws": 1,
+    "programme": "purdue",
+    "wins": 19,
+    "draws": 3,
     "losses": 2,
-    "gf": 43,
-    "ga": 11
+    "gf": 81,
+    "ga": 24
   },
-  "lede_updated": "2026-11-21",
+  "lede_updated": "2026-11-29",
+  "displaced_by": "Ohio State's draw with Tennessee invalidated its 11 goals conceded; Purdue's 19th win sets up their meeting",
   "pattern": {
     "label": "observed",
     "text": "Scoring has not settled the table: Purdue's two defeats all season came against Ohio State, which leads it, and UCLA, which is level with it on points.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "purdue": 78,
-        "michigan-state": 49,
-        "ohio-state": 43,
+        "purdue": 81,
+        "michigan-state": 55,
+        "ohio-state": 45,
         "iowa": 39,
-        "wisconsin": 38,
+        "wisconsin": 39,
+        "ucla": 35,
         "penn-state": 33,
-        "ucla": 33,
         "michigan": 32,
         "minnesota": 29,
         "washington": 26,
@@ -45,41 +46,24 @@
     },
     "basis": {
       "programme": "purdue",
-      "wins": 18,
+      "wins": 19,
       "draws": 3,
       "losses": 2,
-      "gf": 78,
-      "ga": 23
+      "gf": 81,
+      "ga": 24
     }
   },
   "wire": {
-    "line": "Purdue has scored 78 goals, more than any other program in the conference.",
+    "line": "Ohio State has lost only twice and conceded thirteen goals all season, with Purdue up next.",
     "basis": {
-      "comparative": "greater_than_each",
-      "metric": "gf",
-      "programme": "purdue",
-      "gf": 78,
-      "of": [
-        "illinois",
-        "indiana",
-        "iowa",
-        "maryland",
-        "michigan",
-        "michigan-state",
-        "minnesota",
-        "nebraska",
-        "northwestern",
-        "ohio-state",
-        "oregon",
-        "penn-state",
-        "rutgers",
-        "ucla",
-        "usc",
-        "washington",
-        "wisconsin"
-      ]
+      "programme": "ohio-state",
+      "wins": 16,
+      "draws": 2,
+      "losses": 2,
+      "gf": 45,
+      "ga": 13
     },
-    "updated": "2026-11-21"
+    "updated": "2026-11-29"
   },
   "findings": [
     {
@@ -93,24 +77,24 @@
     },
     {
       "label": "observed",
-      "text": "Jaiden Anderson has scored 20 goals from 102 shots for Purdue.",
+      "text": "Jaiden Anderson has scored 22 goals from 106 shots for Purdue.",
       "basis": {
         "source": "stats",
         "player": "Jaiden Anderson",
         "programme": "purdue",
-        "goals": 20,
-        "shots": 102
+        "goals": 22,
+        "shots": 106
       }
     },
     {
       "label": "observed",
-      "text": "Kennedy Bell has ten goals and twelve assists for Michigan State.",
+      "text": "Kennedy Bell has eleven goals and thirteen assists for Michigan State.",
       "basis": {
         "source": "stats",
         "player": "Kennedy Bell",
         "programme": "michigan-state",
-        "goals": 10,
-        "assists": 12
+        "goals": 11,
+        "assists": 13
       }
     },
     {
@@ -162,35 +146,35 @@
       "programme": "purdue",
       "position": "FWD",
       "class": "JR",
-      "line": "20 G · 7 A · 102 shots"
+      "line": "22 G · 7 A · 106 shots"
     },
     {
       "player": "Amanda Schlueter",
       "programme": "ohio-state",
       "position": "MID",
       "class": "SR",
-      "line": "18 G · 8 A · 87 shots"
+      "line": "18 G · 8 A · 94 shots"
     },
     {
       "player": "Kennedy Bell",
       "programme": "michigan-state",
       "position": "FWD",
       "class": "SR",
-      "line": "10 G · 12 A · 66 shots"
+      "line": "11 G · 13 A · 69 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-21 michigan-state v central-connecticut",
-      "line": "Only Purdue has scored more goals in the conference than Michigan State this season."
+      "fixture_ref": "2026-11-27 michigan-state v xavier",
+      "line": "Michigan State beat Xavier in August as well, and only Purdue has scored more goals in the conference this season."
     },
     "next_match": {
-      "fixture_ref": "2026-11-27 ohio-state v tennessee",
-      "line": "Ohio State is unbeaten outside the conference this season; Tennessee has already beaten Rutgers and Northwestern."
+      "fixture_ref": "2026-11-30 ohio-state v purdue",
+      "line": "Ohio State beat Purdue in October and leads the conference table; Purdue brings the conference's highest scoring total."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T19:53:37.934Z"
+    "validated_at": "2026-11-29T17:41:46.180Z"
   }
 }

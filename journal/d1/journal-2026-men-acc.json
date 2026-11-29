@@ -3,27 +3,28 @@
   "season": 2026,
   "gender": "men",
   "conference": "ACC",
-  "generated_at": "2026-11-26T14:30:00+00:00",
-  "data_collected_at": "2026-11-26T14:26:53+00:00",
-  "headline": "SMU reaches fifteen wins ahead of Wisconsin",
-  "dek": "A shutout of Bryant moved SMU to three draws and one loss alongside those victories, keeping the conference leader unbeaten in league play. No other ACC program has matched that win total.",
+  "generated_at": "2026-11-29T14:30:00+00:00",
+  "data_collected_at": "2026-11-29T14:25:09+00:00",
+  "headline": "SMU beats Wisconsin with one loss all season",
+  "dek": "Victory over Wisconsin moved SMU to sixteen wins and three draws against that lone defeat, more victories than any other ACC program. North Carolina and NC State take the field next against South Carolina and Oregon State.",
   "lede_basis": {
     "programme": "smu",
-    "wins": 15,
+    "wins": 16,
     "draws": 3,
     "losses": 1,
     "comparative": "greater_than_each",
     "metric": "wins",
     "of_any": 1
   },
-  "lede_updated": "2026-11-24",
+  "lede_updated": "2026-11-29",
+  "displaced_by": "SMU defeated Wisconsin to reach sixteen wins, making the previous fifteen-win pre-match lede outdated.",
   "pattern": {
     "label": "derived",
-    "text": "SMU has scored 53 goals, more than Pitt and Notre Dame combined, while allowing only nine.",
+    "text": "SMU has scored 55 goals, more than Pitt and Notre Dame combined, while allowing only ten.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "smu": 53,
+        "smu": 55,
         "clemson": 49,
         "north-carolina": 47,
         "wake-forest": 41,
@@ -43,24 +44,22 @@
     },
     "basis": {
       "programme": "smu",
-      "gf": 53,
-      "ga": 9,
+      "gf": 55,
+      "ga": 10,
       "comparative": "greater_than_sum",
       "metric": "gf",
       "of": ["pitt", "notre-dame"]
     }
   },
   "wire": {
-    "line": "Against non-conference opponents, the ACC has 86 wins, twenty draws, and 24 losses, scoring 301 goals to 129 conceded.",
+    "line": "North Carolina enters its match against South Carolina with twelve wins, six draws, and only two losses.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 86,
-      "draws": 20,
-      "losses": 24,
-      "gf": 301,
-      "ga": 129
+      "programme": "north-carolina",
+      "wins": 12,
+      "draws": 6,
+      "losses": 2
     },
-    "updated": "2026-11-24"
+    "updated": "2026-11-29"
   },
   "findings": [
     {
@@ -137,16 +136,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 north-carolina v uncw",
-      "line": "North Carolina extends its winning run after earlier victories over Clemson, NC State, and SMU."
+      "fixture_ref": "2026-11-28 smu v wisconsin",
+      "line": "SMU has now won back-to-back matches since its only defeat of the season against North Carolina."
     },
     "next_match": {
-      "fixture_ref": "2026-11-28 smu v wisconsin",
-      "line": "SMU enters as the ACC table leader, having gone unbeaten in conference play and shut out Bryant last time out."
+      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
+      "line": "North Carolina enters on a winning streak that includes victories over Clemson, NC State, and SMU; South Carolina already beat Clemson earlier this season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T16:29:48.376Z"
+    "validated_at": "2026-11-29T17:20:05.549Z"
   }
 }

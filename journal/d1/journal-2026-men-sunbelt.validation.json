@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "validated_at": "2026-11-24T19:39:21.315Z",
-  "data_collected_at": "2026-11-24T14:33:24+00:00",
+  "validated_at": "2026-11-29T17:25:17.269Z",
+  "data_collected_at": "2026-11-29T14:29:05+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -44,8 +44,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Sun Belt sides have won 44, drawn seventeen, and lost twenty outside the conference, scoring 151 goals and conceding 92.",
-      "checker": "outside_record",
+      "text": "West Virginia has won thirteen matches and allowed ten goals, losing only three times all season.",
+      "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -99,7 +99,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Carl Romberg — 7 G · 7 A · 39 shots",
+      "text": "Carl Romberg — 7 G · 7 A · 41 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -126,7 +126,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 west-virginia v washington",
+      "text": "2026-11-28 marshall v wake-forest",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -135,7 +135,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-28 marshall v wake-forest",
+      "text": "2026-11-29 north-carolina v south-carolina",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -143,10 +143,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:37:17.114Z",
-    "generate_ms": 124197,
+    "started_at": "2026-11-29T17:18:34.324Z",
+    "generate_ms": 402942,
     "validate_ms": 3,
-    "wall_ms": 124200,
+    "wall_ms": 402946,
     "concurrency": 4
   }
 }

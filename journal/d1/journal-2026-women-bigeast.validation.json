@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "BIGEAST",
-  "validated_at": "2026-11-24T20:01:03.644Z",
-  "data_collected_at": "2026-11-24T14:39:02+00:00",
+  "validated_at": "2026-11-29T17:37:46.802Z",
+  "data_collected_at": "2026-11-28T14:38:00+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -44,12 +44,11 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Villanova has scored 48 goals, more than any other side in the conference, and conceded nine.",
-      "checker": "team_goals+comparative",
+      "text": "Against outside opponents, the conference won 43 matches and lost 21, scoring 147 goals and conceding 81.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is xavier at 42"
+      "dropped": false
     },
     {
       "path": "findings[0]",
@@ -63,7 +62,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Xavier has scored 42 goals across at least thirteen different scorers.",
+      "text": "Xavier has scored 44 goals across at least thirteen different scorers.",
       "checker": "distinct_scorers+team_goals",
       "verdict": "verified",
       "mismatches": [],
@@ -108,7 +107,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Peyton Kohls — 6 G · 6 A · 71 shots",
+      "text": "Peyton Kohls — 6 G · 6 A · 73 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -126,16 +125,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-21 xavier v oklahoma",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-11-27 villanova v texas-tech",
+      "text": "2026-11-27 michigan-state v xavier",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -143,10 +133,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:53:38.037Z",
-    "generate_ms": 445603,
-    "validate_ms": 4,
-    "wall_ms": 445607,
-    "concurrency": 4
+    "started_at": "2026-11-29T17:34:03.836Z",
+    "generate_ms": 222964,
+    "validate_ms": 2,
+    "wall_ms": 222966,
+    "concurrency": 8
   }
 }

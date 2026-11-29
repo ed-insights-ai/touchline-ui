@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "PAC12",
-  "validated_at": "2026-11-26T16:47:48.626Z",
-  "data_collected_at": "2026-11-26T14:42:48+00:00",
+  "validated_at": "2026-11-29T17:42:04.072Z",
+  "data_collected_at": "2026-11-28T14:42:47+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -44,12 +44,11 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Utah State has scored 47 goals, more than any other side in the conference.",
-      "checker": "team_goals+comparative",
+      "text": "Utah State has won fifteen matches and heads to Notre Dame as the only conference side still playing.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is boise-state at 42"
+      "dropped": false
     },
     {
       "path": "findings[0]",
@@ -117,7 +116,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-20 utah-state v utah-valley",
+      "text": "2026-11-27 byu v utah-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -126,7 +125,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-27 byu v utah-state",
+      "text": "2026-11-30 notre-dame v utah-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -134,10 +133,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T16:30:14.810Z",
-    "generate_ms": 1053805,
-    "validate_ms": 10,
-    "wall_ms": 1053816,
-    "concurrency": 1
+    "started_at": "2026-11-29T17:34:03.853Z",
+    "generate_ms": 480217,
+    "validate_ms": 2,
+    "wall_ms": 480219,
+    "concurrency": 8
   }
 }

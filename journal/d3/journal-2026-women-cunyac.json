@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "CUNYAC",
-  "generated_at": "2026-11-26T02:50:00+00:00",
-  "data_collected_at": "2026-11-26T02:47:15+00:00",
+  "generated_at": "2026-11-27T15:05:00+00:00",
+  "data_collected_at": "2026-11-27T15:02:18+00:00",
   "headline": "CCNY finishes atop CUNYAC as its only winning side",
   "dek": "CCNY won eight matches against six losses and one draw, claiming more victories than any other CUNYAC program. Scoring 38 goals while conceding 34 across all matches, CCNY posted the conference's only winning overall record as John Jay and Brooklyn College gave chase and York (N.Y.) never took the field.",
   "lede_basis": {
@@ -26,7 +26,7 @@
       "kind": "goals-for-by-team",
       "values": {
         "john-jay": 51,
-        "brooklyn-college": 46,
+        "brooklyn-college": 44,
         "ccny": 38,
         "lehman-college": 35,
         "medgar-evers-college": 1,
@@ -43,16 +43,16 @@
     }
   },
   "wire": {
-    "line": "Outside league play, conference sides won twelve, drew three, and lost 29, scoring 72 goals while conceding 148.",
+    "line": "Brooklyn College scored 44 goals and conceded 37, yet finished with five wins, two draws, and eight losses.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 12,
-      "draws": 3,
-      "losses": 29,
-      "gf": 72,
-      "ga": 148
+      "programme": "brooklyn-college",
+      "wins": 5,
+      "draws": 2,
+      "losses": 8,
+      "gf": 44,
+      "ga": 37
     },
-    "updated": "2026-11-26"
+    "updated": "2026-11-27"
   },
   "findings": [
     {
@@ -78,11 +78,11 @@
     },
     {
       "label": "derived",
-      "text": "Medgar Evers College conceded 82 goals, more than any other CUNYAC program, while scoring one goal all season.",
+      "text": "Medgar Evers College conceded 69 goals, more than any other CUNYAC program, while scoring one goal all season.",
       "basis": {
         "programme": "medgar-evers-college",
         "gf": 1,
-        "ga": 82,
+        "ga": 69,
         "comparative": "greater_than_each",
         "metric": "ga",
         "of": ["lehman-college", "brooklyn-college", "ccny", "john-jay", "york-ny"]
@@ -139,6 +139,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T18:18:39.804Z"
+    "validated_at": "2026-11-29T18:26:19.771Z"
   }
 }

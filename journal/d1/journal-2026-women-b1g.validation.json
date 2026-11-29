@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "B1G",
-  "validated_at": "2026-11-24T19:53:37.934Z",
-  "data_collected_at": "2026-11-24T14:37:13+00:00",
+  "validated_at": "2026-11-29T17:41:46.180Z",
+  "data_collected_at": "2026-11-29T14:32:05+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -44,8 +44,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Purdue has scored 78 goals, more than any other program in the conference.",
-      "checker": "team_goals+comparative",
+      "text": "Ohio State has lost only twice and conceded thirteen goals all season, with Purdue up next.",
+      "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -62,7 +62,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Jaiden Anderson has scored 20 goals from 102 shots for Purdue.",
+      "text": "Jaiden Anderson has scored 22 goals from 106 shots for Purdue.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -71,7 +71,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Kennedy Bell has ten goals and twelve assists for Michigan State.",
+      "text": "Kennedy Bell has eleven goals and thirteen assists for Michigan State.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -98,7 +98,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Jaiden Anderson — 20 G · 7 A · 102 shots",
+      "text": "Jaiden Anderson — 22 G · 7 A · 106 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -107,7 +107,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Amanda Schlueter — 18 G · 8 A · 87 shots",
+      "text": "Amanda Schlueter — 18 G · 8 A · 94 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -116,7 +116,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Kennedy Bell — 10 G · 12 A · 66 shots",
+      "text": "Kennedy Bell — 11 G · 13 A · 69 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -125,7 +125,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-21 michigan-state v central-connecticut",
+      "text": "2026-11-27 michigan-state v xavier",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -134,7 +134,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-27 ohio-state v tennessee",
+      "text": "2026-11-30 ohio-state v purdue",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -142,10 +142,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:52:42.308Z",
-    "generate_ms": 55620,
-    "validate_ms": 6,
-    "wall_ms": 55626,
-    "concurrency": 4
+    "started_at": "2026-11-29T17:34:03.812Z",
+    "generate_ms": 462365,
+    "validate_ms": 3,
+    "wall_ms": 462368,
+    "concurrency": 8
   }
 }
