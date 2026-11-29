@@ -26,7 +26,13 @@ import {
   nationalLede,
 } from "../../src/lib/home.ts";
 import { editorial, loadJournal } from "../../src/lib/journal.ts";
-import { buildNationalBrief, nationalFixtureIndex } from "./national.ts";
+import { daysBetween } from "../../src/lib/format.ts";
+import {
+  buildNationalBrief,
+  FIXTURE_WINDOW_DAYS,
+  namedMatches,
+  nationalFixtureIndex,
+} from "./national.ts";
 
 const seasons = homeSeasons();
 const brief = buildNationalBrief(seasons);
@@ -58,6 +64,23 @@ describe("every division figure is a count of matches", () => {
     // And it is smaller than the raw fixture count, which is the fold working.
     const raw = seasons.reduce((n, s) => n + s.fixtures.fixtures.length, 0);
     expect(index.length).toBeLessThan(raw);
+  });
+
+  test("with the brief, the index is the days around today and the matches the brief names", () => {
+    const all = nationalFixtureIndex(seasons);
+    const near = nationalFixtureIndex(seasons, brief);
+    const address = (line: string) => line.split(" · ")[0]?.trim() ?? line;
+    const named = new Set(namedMatches(brief));
+    const inWindow = (line: string) =>
+      Math.abs(daysBetween(brief.meta.as_of, line.slice(0, 10))) <= FIXTURE_WINDOW_DAYS;
+    expect(near.every((line) => all.includes(line))).toBe(true);
+    expect(near.every((line) => inWindow(line) || named.has(address(line)))).toBe(true);
+    // Nothing the writer could need is lost: every match in the window, and
+    // every match the brief names that the full index offers.
+    for (const line of all) {
+      if (inWindow(line) || named.has(address(line))) expect(near).toContain(line);
+    }
+    for (const m of brief.last_night.results) expect(near.map(address)).toContain(address(m.match));
   });
 
   test("last night is folded — one entry per match, wearing every code", () => {

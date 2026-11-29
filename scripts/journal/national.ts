@@ -579,10 +579,34 @@ export function divisionVsOutside(
   return out;
 }
 
+/** How far either side of the page's as-of the writer's match references
+ *  reach. The headline is about last night or the division's standing shape;
+ *  a season of three thousand addresses bought it nothing but their cost. */
+export const FIXTURE_WINDOW_DAYS = 14;
+
+const addressOf = (line: string): string => line.split(" · ")[0]?.trim() ?? line;
+
+/** Every match the brief names anywhere: last night's ledger and what it left
+ *  open, each conference's silences, and the standing line's own match. */
+export function namedMatches(brief: NationalBrief): string[] {
+  return [
+    ...brief.surfaces.ledger.map((m) => m.match),
+    ...brief.surfaces.left_open,
+    ...brief.last_night.results.map((m) => m.match),
+    ...brief.last_night.left_open.map((m) => m.match),
+    ...brief.across.silences.flatMap((s) => [
+      ...s.finals_without_score.matches,
+      ...s.past_date_no_result.matches,
+    ]),
+    ...(brief.standing?.fixture_ref ? [brief.standing.fixture_ref] : []),
+  ].map(addressOf);
+}
+
 /** Every match the writer may address, across every conference, folded so the
  *  same match is offered once. The address grammar is the conference brief's,
- *  and the codes say which files it came from. */
-export function nationalFixtureIndex(seasons: readonly Season[]): string[] {
+ *  and the codes say which files it came from. With a brief, only the matches
+ *  within FIXTURE_WINDOW_DAYS of its as-of and the ones it names. */
+export function nationalFixtureIndex(seasons: readonly Season[], brief?: NationalBrief): string[] {
   const seen = new Map<string, string>();
   for (const s of seasons) {
     for (const f of s.fixtures.fixtures) {
@@ -591,5 +615,13 @@ export function nationalFixtureIndex(seasons: readonly Season[]): string[] {
       if (!seen.has(id)) seen.set(id, ref(f));
     }
   }
-  return [...seen.values()].sort();
+  const all = [...seen.values()].sort();
+  if (!brief) return all;
+  const named = new Set(namedMatches(brief));
+  const asOf = brief.meta.as_of;
+  return all.filter(
+    (line) =>
+      named.has(addressOf(line)) ||
+      Math.abs(daysBetween(asOf, line.slice(0, 10))) <= FIXTURE_WINDOW_DAYS,
+  );
 }

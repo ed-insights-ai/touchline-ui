@@ -461,7 +461,7 @@ async function generateNational(args: Args, lines: Lines): Promise<number> {
   const brief = buildNationalBrief(seasons, previous);
   const prompt = buildNationalPrompt({
     brief,
-    fixtures: nationalFixtureIndex(seasons),
+    fixtures: nationalFixtureIndex(seasons, brief),
     previous,
   });
   mkdirSync(args.out, { recursive: true });

@@ -12,7 +12,8 @@
 // figure it might reach for.
 
 import type { NationalJournalFile } from "../../src/lib/journal.ts";
-import { type NationalBrief, STANDING_MAX_AGE_DAYS } from "./national.ts";
+import { compactJson, tabulate } from "./compact.ts";
+import { FIXTURE_WINDOW_DAYS, type NationalBrief, STANDING_MAX_AGE_DAYS } from "./national.ts";
 import { VOICE } from "./prompt.ts";
 
 export interface NationalPromptInput {
@@ -209,6 +210,23 @@ in that case anyway, because there was no displacement to describe.
 Write no date anywhere. The day the headline last changed is computed by
 comparing your line against the previous journal's.`;
 
+/** The brief as the prompt prints it: every figure, without the two lists the
+ *  prompt has already printed in full (the cards and the candidates), and
+ *  with the per-programme lists as tables. */
+export function briefView(brief: NationalBrief): unknown {
+  return {
+    ...brief,
+    meta: { ...brief.meta, collected_at: tabulate(brief.meta.collected_at) },
+    surfaces: { ...brief.surfaces, cards: "printed above, under THE THREE CARDS" },
+    across: {
+      ...brief.across,
+      goals_for: tabulate(brief.across.goals_for),
+      records: tabulate(brief.across.records),
+    },
+    candidates: "printed above, under CANDIDATES",
+  };
+}
+
 export function buildNationalPrompt(input: NationalPromptInput): string {
   const { brief, fixtures, previous } = input;
   const strip = brief.surfaces.strip.join("  ·  ");
@@ -221,7 +239,7 @@ export function buildNationalPrompt(input: NationalPromptInput): string {
   const continuity = previous
     ? `PREVIOUS JOURNAL (written for collect ${previous.data_collected_at}).
 
-${JSON.stringify(previous, null, 2)}
+${compactJson(previous)}
 `
     : "There is no previous national journal. This is the first.";
   const standing = brief.standing
@@ -265,12 +283,17 @@ results first, then each conference's card line before any conference's
 second story. On displacement, rank these on equal footing.
 ${candidates || "  (none)"}
 
-BRIEF — every figure available to you, computed from the collected files.
-${JSON.stringify(brief, null, 2)}
+BRIEF — every figure available to you, computed from the collected files. A
+long list is printed as a table: "columns" names the fields once, and each
+entry of "rows" is one record's values in that order. The cards and the
+candidates are printed once, above, and not again here.
+${compactJson(briefView(brief))}
 
-MATCH REFERENCES — the matches you may write about, one entry per match however
-many conferences collected it. A "fixture_ref" is the ADDRESS ALONE — the part
-before the first " · " — and its grammar is "YYYY-MM-DD home-slug v away-slug".
+MATCH REFERENCES — the matches you may write about: every match within
+${FIXTURE_WINDOW_DAYS} days of today either way, and every match the brief names, one entry per
+match however many conferences collected it. A "fixture_ref" is the ADDRESS
+ALONE — the part before the first " · " — and its grammar is
+"YYYY-MM-DD home-slug v away-slug".
 
 ${fixtures.join("\n")}
 
