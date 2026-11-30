@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "validated_at": "2026-11-29T17:25:17.269Z",
-  "data_collected_at": "2026-11-29T14:29:05+00:00",
+  "validated_at": "2026-11-30T18:06:52.753Z",
+  "data_collected_at": "2026-11-30T14:35:42+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -53,8 +53,8 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "West Virginia's home match with Akron is past its date with no result published, and it is the only Sun Belt match in that state.",
-      "checker": "set_members",
+      "text": "Two Sun Belt matches are past their scheduled date with no result published: West Virginia's home match against Akron and South Carolina's trip to North Carolina.",
+      "checker": "unresolved",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -108,7 +108,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Angel Lopez — 7 G · 7 A · 28 shots",
+      "text": "Angel Lopez — 8 G · 7 A · 30 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -117,7 +117,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Alejandro Velazquez-Lopez — 7 G · 4 A · 45 shots",
+      "text": "Alejandro Velazquez-Lopez — 7 G · 4 A · 46 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -135,7 +135,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-29 north-carolina v south-carolina",
+      "text": "2026-12-05 kansas-city v marshall",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -143,10 +143,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-29T17:18:34.324Z",
-    "generate_ms": 402942,
-    "validate_ms": 3,
-    "wall_ms": 402946,
-    "concurrency": 4
+    "started_at": "2026-11-30T17:39:12.689Z",
+    "generate_ms": 1660061,
+    "validate_ms": 4,
+    "wall_ms": 1660065,
+    "concurrency": 8
   }
 }

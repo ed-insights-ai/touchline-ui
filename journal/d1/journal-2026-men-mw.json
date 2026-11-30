@@ -3,18 +3,18 @@
   "season": 2026,
   "gender": "men",
   "conference": "MW",
-  "generated_at": "2026-11-23T17:00:00+00:00",
-  "data_collected_at": "2026-11-23T16:29:53+00:00",
-  "headline": "Grand Canyon wins at Pitt to extend its season",
-  "dek": "The shutout win at Pitt brings Grand Canyon to fifteen victories, with only five defeats and two draws all season, and books a trip to Cornell. Every other MW program has finished its schedule, leaving the conference's unbeaten league leader as the only side still playing.",
+  "generated_at": "2026-11-30T15:00:00+00:00",
+  "data_collected_at": "2026-11-30T14:33:53+00:00",
+  "headline": "Grand Canyon falls at Cornell to end MW season",
+  "dek": "A shutout defeat at Cornell ends Grand Canyon's season and closes the MW schedule, with every other program already finished. The unbeaten league champion finishes with fifteen wins, two draws, and six defeats across the campaign.",
   "lede_basis": {
     "programme": "grand-canyon",
     "wins": 15,
     "draws": 2,
-    "losses": 5
+    "losses": 6
   },
-  "lede_updated": "2026-11-23",
-  "displaced_by": "Grand Canyon won at Pitt to reach fifteen wins and extend its season to Cornell",
+  "lede_updated": "2026-11-30",
+  "displaced_by": "Grand Canyon lost at Cornell to end its season and close the MW schedule",
   "pattern": {
     "label": "derived",
     "text": "Scoring and standing run together: every program sits in the conference table exactly where its goals across all its matches put it on this chart.",
@@ -39,13 +39,14 @@
     }
   },
   "wire": {
-    "line": "Grand Canyon shut out Pitt on the road and now travels to Cornell as the only MW side still playing.",
+    "line": "Grand Canyon's shutout loss at Cornell closes the season, leaving the unbeaten league champion with fifteen wins and six defeats.",
     "basis": {
-      "source": "fixtures",
-      "played": 82,
-      "total": 85
+      "programme": "grand-canyon",
+      "wins": 15,
+      "draws": 2,
+      "losses": 6
     },
-    "updated": "2026-11-23"
+    "updated": "2026-11-30"
   },
   "findings": [
     {
@@ -81,12 +82,12 @@
     },
     {
       "label": "derived",
-      "text": "UC Davis has conceded 45 goals, more than Grand Canyon and UNLV together.",
+      "text": "UC Davis conceded 45 goals, more than any other program in the conference.",
       "basis": {
-        "comparative": "greater_than_sum",
+        "comparative": "greater_than_each",
         "metric": "ga",
         "programme": "uc-davis",
-        "of": ["grand-canyon", "unlv"],
+        "of": ["air-force", "grand-canyon", "san-jose-state", "unlv", "utah-tech"],
         "ga": 45
       }
     },
@@ -105,7 +106,7 @@
       "programme": "grand-canyon",
       "position": "MID",
       "class": "SR",
-      "line": "7 G · 12 A · 57 shots"
+      "line": "7 G · 12 A · 60 shots"
     },
     {
       "player": "Arnau Camaño",
@@ -124,16 +125,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 pitt v grand-canyon",
-      "line": "Grand Canyon has not lost since the middle of September."
-    },
-    "next_match": {
       "fixture_ref": "2026-11-29 cornell v grand-canyon",
-      "line": "Grand Canyon's only away defeat came in its opening match of the season, at Stanford."
+      "line": "The loss ended Grand Canyon's unbeaten run since mid-September and closed the MW season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T19:37:10.816Z"
+    "validated_at": "2026-11-30T19:01:33.972Z"
   }
 }

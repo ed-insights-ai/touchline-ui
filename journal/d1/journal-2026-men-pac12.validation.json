@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "PAC12",
-  "validated_at": "2026-11-24T19:37:56.750Z",
-  "data_collected_at": "2026-11-24T14:32:09+00:00",
+  "validated_at": "2026-11-30T18:50:30.163Z",
+  "data_collected_at": "2026-11-30T14:34:22+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Oregon State's 51 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
+      "text": "Oregon State's 52 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Wyatt Borso — 15 G · 51 shots",
+      "text": "Wyatt Borso — 15 G · 1 A · 52 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +119,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 louisville v oregon-state",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-11-29 oregon-state v nc-state",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:36:19.926Z",
-    "generate_ms": 96821,
-    "validate_ms": 2,
-    "wall_ms": 96824,
-    "concurrency": 4
+    "started_at": "2026-11-30T17:39:12.683Z",
+    "generate_ms": 4277477,
+    "validate_ms": 3,
+    "wall_ms": 4277480,
+    "concurrency": 8
   }
 }

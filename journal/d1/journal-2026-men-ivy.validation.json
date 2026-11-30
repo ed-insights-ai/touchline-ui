@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "IVY",
-  "validated_at": "2026-11-24T19:36:19.826Z",
-  "data_collected_at": "2026-11-23T16:28:46+00:00",
+  "validated_at": "2026-11-30T17:54:35.180Z",
+  "data_collected_at": "2026-11-30T14:32:51+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 11,
-    "verified": 11,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring in this conference is heavily concentrated at the top: Cornell's 50 goals are more than Harvard and Brown scored combined.",
+      "text": "Scoring in this conference is heavily concentrated at the top: Cornell's 55 goals are more than Penn and Brown scored combined.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -46,6 +46,15 @@
     },
     {
       "path": "findings[1]",
+      "label": "observed",
+      "text": "Connor Miller has recorded ten assists for Cornell.",
+      "checker": "player_stat",
+      "verdict": "verified",
+      "mismatches": [],
+      "dropped": false
+    },
+    {
+      "path": "findings[2]",
       "label": "derived",
       "text": "Yale's nineteen goals have come from fourteen different scorers.",
       "checker": "distinct_scorers+team_goals",
@@ -54,7 +63,7 @@
       "dropped": false
     },
     {
-      "path": "findings[2]",
+      "path": "findings[3]",
       "label": "observed",
       "text": "Andrew Samuels has kept seven shutouts in Princeton's goal.",
       "checker": "player_stat",
@@ -63,7 +72,7 @@
       "dropped": false
     },
     {
-      "path": "findings[3]",
+      "path": "findings[4]",
       "label": "observed",
       "text": "Two matches past their date carry no result: a Dartmouth home match in August and a Cornell home match in October.",
       "checker": "unresolved",
@@ -83,7 +92,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Connor Miller — 6 G · 9 A · 41 shots",
+      "text": "Connor Miller — 6 G · 10 A · 41 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +110,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 rutgers v cornell",
+      "text": "2026-11-29 cornell v grand-canyon",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -110,7 +119,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-29 cornell v grand-canyon",
+      "text": "2026-12-05 ucla v cornell",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -118,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:34:50.781Z",
-    "generate_ms": 89042,
+    "started_at": "2026-11-30T17:39:12.675Z",
+    "generate_ms": 922502,
     "validate_ms": 2,
-    "wall_ms": 89044,
-    "concurrency": 4
+    "wall_ms": 922505,
+    "concurrency": 8
   }
 }

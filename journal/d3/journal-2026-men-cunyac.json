@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "CUNYAC",
-  "generated_at": "2026-11-28T18:15:00+00:00",
-  "data_collected_at": "2026-11-28T18:10:05+00:00",
+  "generated_at": "2026-11-30T14:35:00+00:00",
+  "data_collected_at": "2026-11-30T14:33:50+00:00",
   "headline": "Baruch College leads CUNYAC with a losing overall record",
   "dek": "Baruch College sits atop the conference table despite finishing with six wins, one draw, and eight losses across all matches. The program scored 32 goals and conceded 28, showing how sharply conference form diverged from overall results.",
   "lede_basis": {
@@ -16,7 +16,6 @@
     "ga": 28
   },
   "lede_updated": "2026-11-28",
-  "displaced_by": "Medgar Evers College's standing win and goal totals are no longer true in today's data; Baruch College's losing overall record atop the table leads instead.",
   "pattern": {
     "label": "derived",
     "text": "Goal volume across all matches diverges sharply from the conference standings: Medgar Evers College scored 46 goals, more than Lehman College and York (N.Y.) combined, yet sits in the middle of the table behind Baruch College.",
@@ -44,16 +43,16 @@
     }
   },
   "wire": {
-    "line": "Outside conference play, member programs have nineteen wins, eleven draws, and 29 losses, with 101 goals scored and 149 conceded.",
+    "line": "Medgar Evers College has ten wins, three draws, and three losses overall, scoring 46 goals and conceding 24.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 19,
-      "draws": 11,
-      "losses": 29,
-      "gf": 101,
-      "ga": 149
+      "programme": "medgar-evers-college",
+      "wins": 10,
+      "draws": 3,
+      "losses": 3,
+      "gf": 46,
+      "ga": 24
     },
-    "updated": "2026-11-28"
+    "updated": "2026-11-30"
   },
   "findings": [
     {
@@ -67,11 +66,11 @@
     },
     {
       "label": "derived",
-      "text": "York (N.Y.) has conceded 90 goals across all matches while scoring eighteen, allowing more goals than CCNY and Hunter College combined.",
+      "text": "York (N.Y.) has conceded 89 goals across all matches while scoring eighteen, allowing more goals than CCNY and Hunter College combined.",
       "basis": {
         "programme": "york-ny",
         "gf": 18,
-        "ga": 90,
+        "ga": 89,
         "comparative": "greater_than_sum",
         "metric": "ga",
         "of": ["ccny", "hunter-college"]
@@ -144,6 +143,6 @@
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:59:30.920Z"
+    "validated_at": "2026-11-30T19:49:30.625Z"
   }
 }

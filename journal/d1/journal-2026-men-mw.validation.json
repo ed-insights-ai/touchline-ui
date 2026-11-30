@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "MW",
-  "validated_at": "2026-11-24T19:37:10.816Z",
-  "data_collected_at": "2026-11-23T16:29:53+00:00",
+  "validated_at": "2026-11-30T19:01:33.972Z",
+  "data_collected_at": "2026-11-30T14:33:53+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Grand Canyon shut out Pitt on the road and now travels to Cornell as the only MW side still playing.",
-      "checker": "fixture_counts",
+      "text": "Grand Canyon's shutout loss at Cornell closes the season, leaving the unbeaten league champion with fifteen wins and six defeats.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -74,7 +74,7 @@
     {
       "path": "findings[3]",
       "label": "derived",
-      "text": "UC Davis has conceded 45 goals, more than Grand Canyon and UNLV together.",
+      "text": "UC Davis conceded 45 goals, more than any other program in the conference.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Jorge Lopez — 7 G · 12 A · 57 shots",
+      "text": "Jorge Lopez — 7 G · 12 A · 60 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +119,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 pitt v grand-canyon",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-11-29 cornell v grand-canyon",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:35:22.029Z",
-    "generate_ms": 108784,
-    "validate_ms": 2,
-    "wall_ms": 108787,
-    "concurrency": 4
+    "started_at": "2026-11-30T17:39:12.679Z",
+    "generate_ms": 4941290,
+    "validate_ms": 3,
+    "wall_ms": 4941292,
+    "concurrency": 8
   }
 }

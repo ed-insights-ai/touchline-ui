@@ -3,21 +3,18 @@
   "season": 2026,
   "gender": "men",
   "conference": "ACC",
-  "generated_at": "2026-11-29T14:30:00+00:00",
-  "data_collected_at": "2026-11-29T14:25:09+00:00",
-  "headline": "SMU beats Wisconsin with one loss all season",
-  "dek": "Victory over Wisconsin moved SMU to sixteen wins and three draws against that lone defeat, more victories than any other ACC program. North Carolina and NC State take the field next against South Carolina and Oregon State.",
+  "generated_at": "2026-11-30T14:30:00+00:00",
+  "data_collected_at": "2026-11-30T14:28:52+00:00",
+  "headline": "North Carolina falls to South Carolina",
+  "dek": "North Carolina took its third defeat of the season against South Carolina alongside twelve wins and six draws. NC State drew at Oregon State the same day, leaving SMU to face South Carolina in the conference's final scheduled match.",
   "lede_basis": {
-    "programme": "smu",
-    "wins": 16,
-    "draws": 3,
-    "losses": 1,
-    "comparative": "greater_than_each",
-    "metric": "wins",
-    "of_any": 1
+    "programme": "north-carolina",
+    "wins": 12,
+    "draws": 6,
+    "losses": 3
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "SMU defeated Wisconsin to reach sixteen wins, making the previous fifteen-win pre-match lede outdated.",
+  "lede_updated": "2026-11-30",
+  "displaced_by": "North Carolina lost to South Carolina and NC State drew at Oregon State, making the previous pre-match dek outdated.",
   "pattern": {
     "label": "derived",
     "text": "SMU has scored 55 goals, more than Pitt and Notre Dame combined, while allowing only ten.",
@@ -31,9 +28,9 @@
         "louisville": 38,
         "virginia-tech": 34,
         "stanford": 33,
+        "nc-state": 32,
         "syracuse": 32,
         "virginia": 32,
-        "nc-state": 31,
         "duke": 30,
         "boston-college": 28,
         "california": 28,
@@ -52,14 +49,16 @@
     }
   },
   "wire": {
-    "line": "North Carolina enters its match against South Carolina with twelve wins, six draws, and only two losses.",
+    "line": "ACC programs have won 87 non-conference matches, drawn 21, and lost 25, scoring 304 goals while conceding 132.",
     "basis": {
-      "programme": "north-carolina",
-      "wins": 12,
-      "draws": 6,
-      "losses": 2
+      "derived_from": "fixtures",
+      "wins": 87,
+      "draws": 21,
+      "losses": 25,
+      "gf": 304,
+      "ga": 132
     },
-    "updated": "2026-11-29"
+    "updated": "2026-11-30"
   },
   "findings": [
     {
@@ -73,13 +72,13 @@
     },
     {
       "label": "observed",
-      "text": "Joschi Schelb has eighteen goals for North Carolina from 80 shots.",
+      "text": "Joschi Schelb has eighteen goals for North Carolina from 85 shots.",
       "basis": {
         "source": "stats",
         "player": "Joschi Schelb",
         "programme": "north-carolina",
         "goals": 18,
-        "shots": 80
+        "shots": 85
       }
     },
     {
@@ -117,7 +116,7 @@
       "programme": "north-carolina",
       "position": "FWD",
       "class": "SR",
-      "line": "18 G · 4 A · 80 shots"
+      "line": "18 G · 4 A · 85 shots"
     },
     {
       "player": "Ransford Gyan",
@@ -136,16 +135,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-28 smu v wisconsin",
-      "line": "SMU has now won back-to-back matches since its only defeat of the season against North Carolina."
+      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
+      "line": "The defeat ended North Carolina's winning streak that had included victories over Clemson, NC State, and SMU."
     },
     "next_match": {
-      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
-      "line": "North Carolina enters on a winning streak that includes victories over Clemson, NC State, and SMU; South Carolina already beat Clemson earlier this season."
+      "fixture_ref": "2026-12-04 smu v south-carolina",
+      "line": "SMU enters on back-to-back wins since falling to North Carolina, while South Carolina has already beaten Clemson and North Carolina this season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:20:05.549Z"
+    "validated_at": "2026-11-30T17:49:50.548Z"
   }
 }

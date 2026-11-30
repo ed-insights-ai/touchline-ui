@@ -3,23 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "generated_at": "2026-11-29T15:00:00+00:00",
-  "data_collected_at": "2026-11-29T14:29:05+00:00",
-  "headline": "South Carolina and Marshall keep the Sun Belt playing",
-  "dek": "South Carolina travels to North Carolina with 43 goals across all matches, more than any other Sun Belt program, and twelve wins against six defeats and three draws. Marshall also remains in action after holding Wake Forest to a draw, with Kansas City still on its schedule.",
+  "generated_at": "2026-11-30T15:00:00+00:00",
+  "data_collected_at": "2026-11-30T14:35:42+00:00",
+  "headline": "Marshall carries twelve wins into December",
+  "dek": "Marshall is the only Sun Belt program with a match left on the schedule after South Carolina's trip to North Carolina passed without a published result. Across all matches, Marshall has scored 42 goals and conceded 24 while losing only three times, pairing those twelve wins with six draws ahead of its visit to Kansas City.",
   "lede_basis": {
-    "programme": "south-carolina",
+    "programme": "marshall",
     "wins": 12,
-    "draws": 3,
-    "losses": 6,
-    "gf": 43,
-    "ga": 26,
-    "comparative": "greater_than_each",
-    "metric": "gf",
-    "of_any": 1
+    "draws": 6,
+    "losses": 3,
+    "gf": 42,
+    "ga": 24
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "Marshall drew with Wake Forest, invalidating the standing five-draw figure and upcoming-match framing.",
+  "lede_updated": "2026-11-30",
+  "displaced_by": "South Carolina's match at North Carolina passed its date with no published result, invalidating the standing headline and dek's upcoming-match framing.",
   "pattern": {
     "label": "signal",
     "text": "Goals scored do not sort this conference: Old Dominion has scored 39 and won ten, yet all six of its defeats came against Sun Belt sides.",
@@ -63,11 +60,11 @@
   "findings": [
     {
       "label": "observed",
-      "text": "West Virginia's home match with Akron is past its date with no result published, and it is the only Sun Belt match in that state.",
+      "text": "Two Sun Belt matches are past their scheduled date with no result published: West Virginia's home match against Akron and South Carolina's trip to North Carolina.",
       "basis": {
-        "set": "past_date_no_result",
-        "all_of": "west-virginia",
-        "count": 1
+        "source": "fixtures",
+        "finals_without_score": 0,
+        "past_date_no_result": 2
       }
     },
     {
@@ -129,14 +126,14 @@
       "programme": "south-carolina",
       "position": "FWD",
       "class": "SO",
-      "line": "7 G · 7 A · 28 shots"
+      "line": "8 G · 7 A · 30 shots"
     },
     {
       "player": "Alejandro Velazquez-Lopez",
       "programme": "south-carolina",
       "position": "MID",
       "class": "JR",
-      "line": "7 G · 4 A · 45 shots"
+      "line": "7 G · 4 A · 46 shots"
     }
   ],
   "featured": {
@@ -145,12 +142,12 @@
       "line": "Marshall has not conceded since its defeat to South Carolina, and has Kansas City still to play."
     },
     "next_match": {
-      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
-      "line": "South Carolina leads the Sun Belt in goals scored and enters unbeaten away from home outside the conference."
+      "fixture_ref": "2026-12-05 kansas-city v marshall",
+      "line": "Marshall is the only Sun Belt program left on the schedule and has not lost to a non-conference opponent since Utah Valley."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:25:17.269Z"
+    "validated_at": "2026-11-30T18:06:52.753Z"
   }
 }

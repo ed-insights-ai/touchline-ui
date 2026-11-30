@@ -3,17 +3,18 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUMMIT",
-  "generated_at": "2026-11-25T15:00:00+00:00",
-  "data_collected_at": "2026-11-25T14:33:32+00:00",
-  "headline": "Kansas City plays on after UCLA halts Omaha",
-  "dek": "Kansas City drew with Stanford and enters its meeting with Vermont with eleven wins and only three defeats, the sole Summit program still on the schedule. On the same evening, UCLA beat Omaha again, halting a run that had carried Omaha past Creighton.",
+  "generated_at": "2026-11-30T15:00:00+00:00",
+  "data_collected_at": "2026-11-30T14:35:22+00:00",
+  "headline": "Kansas City shuts out Vermont to face Marshall",
+  "dek": "The win lifted Kansas City to twelve victories against three defeats, drawing it level with Omaha atop the Summit's overall win column while leaving Marshall next on the schedule. No other conference program remains active, and Kansas City has not lost since its October trip to Omaha.",
   "lede_basis": {
     "programme": "kansas-city",
-    "wins": 11,
+    "wins": 12,
     "draws": 4,
     "losses": 3
   },
-  "lede_updated": "2026-11-24",
+  "lede_updated": "2026-11-30",
+  "displaced_by": "Kansas City beat Vermont to reach twelve wins and advance to face Marshall.",
   "pattern": {
     "label": "derived",
     "text": "Across all matches, goals split the conference into an upper and a lower half, and Omaha's 48 are more than Oral Roberts and St. Thomas have scored together.",
@@ -21,7 +22,7 @@
       "kind": "goals-for-by-team",
       "values": {
         "omaha": 48,
-        "kansas-city": 36,
+        "kansas-city": 37,
         "delaware": 34,
         "umass": 22,
         "oral-roberts": 20,
@@ -38,15 +39,16 @@
     }
   },
   "wire": {
-    "line": "Omaha leads the Summit with twelve wins, but Kansas City tops the table and is the lone program still playing.",
+    "line": "Kansas City faces Marshall next as the lone active Summit side, with the conference at 33 non-conference wins.",
     "basis": {
-      "comparative": "greater_than_each",
-      "metric": "wins",
-      "programme": "omaha",
-      "of": ["kansas-city", "delaware", "umass", "st-thomas", "oral-roberts"],
-      "wins": 12
+      "derived_from": "fixtures",
+      "wins": 33,
+      "draws": 15,
+      "losses": 23,
+      "gf": 116,
+      "ga": 89
     },
-    "updated": "2026-11-24"
+    "updated": "2026-11-30"
   },
   "findings": [
     {
@@ -110,21 +112,21 @@
       "programme": "kansas-city",
       "position": "DEF",
       "class": "SO",
-      "line": "7 G · 6 A · 26 shots"
+      "line": "7 G · 6 A · 28 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 ucla v omaha",
-      "line": "UCLA had already beaten Omaha in September, and the defeat ended Omaha's winning run."
+      "fixture_ref": "2026-11-29 kansas-city v vermont",
+      "line": "The shutout extended Kansas City's unbeaten run since October and gave the Summit a win over a Vermont side that had beaten UMass."
     },
     "next_match": {
-      "fixture_ref": "2026-11-29 kansas-city v vermont",
-      "line": "Vermont beat UMass in September, and Kansas City enters the match unbeaten since its October defeat at Omaha."
+      "fixture_ref": "2026-12-05 kansas-city v marshall",
+      "line": "Marshall has yet to face a Summit opponent this season, and Kansas City has not lost at home since August."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-25T16:23:08.895Z"
+    "validated_at": "2026-11-30T17:54:01.897Z"
   }
 }
