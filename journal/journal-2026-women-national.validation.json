@@ -3,7 +3,7 @@
   "journal": "journal-2026-women-national.json",
   "season": 2026,
   "gender": "women",
-  "validated_at": "2026-11-29T17:18:32.166Z",
+  "validated_at": "2026-12-02T17:18:30.551Z",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 1,
@@ -17,18 +17,18 @@
     {
       "path": "headline",
       "label": "observed",
-      "text": "Montevallo leads the division in scoring The Gulf South program scored 78 goals while conceding 22 across eighteen wins, two draws, and three losses. North Georgia ended its season and meets Dallas Baptist next, leaving those sides still playing.",
+      "text": "Dallas Baptist remains the division's only unbeaten program The Lone Star side holds more wins than any other program in the division, with twenty victories and two draws. It has scored 70 goals while conceding ten, and meets North Georgia next.",
       "checker": "team_goals+team_record+comparative",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false,
-      "note": "held against every other programme; the nearest is north-georgia at 71"
+      "note": "held against every other programme; the nearest is franklin-pierce at 18"
     }
   ],
   "timing": {
-    "started_at": "2026-11-29T17:11:30.273Z",
-    "generate_ms": 421848,
-    "validate_ms": 45,
-    "wall_ms": 421894
+    "started_at": "2026-12-02T17:12:01.452Z",
+    "generate_ms": 389082,
+    "validate_ms": 16,
+    "wall_ms": 389098
   }
 }

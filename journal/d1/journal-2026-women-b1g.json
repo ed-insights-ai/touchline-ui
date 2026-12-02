@@ -3,29 +3,29 @@
   "season": 2026,
   "gender": "women",
   "conference": "B1G",
-  "generated_at": "2026-11-29T14:45:00+00:00",
-  "data_collected_at": "2026-11-29T14:32:05+00:00",
-  "headline": "Purdue reaches nineteen wins with Ohio State next",
-  "dek": "Purdue has won nineteen matches and scored 81 goals, losing only twice all season. A victory over Houston sends it into a meeting with conference leader Ohio State, which handed Purdue a defeat in October.",
+  "generated_at": "2026-12-02T14:50:00+00:00",
+  "data_collected_at": "2026-12-02T14:41:03+00:00",
+  "headline": "Purdue wins at Ohio State as Wake Forest awaits",
+  "dek": "Purdue answered its October defeat by beating conference leader Ohio State on the road, lifting its record to twenty wins with 85 goals scored and only two losses all season. With Michigan State beaten by Kansas on the same night, Purdue is the sole Big Ten program with a match left on the schedule, hosting Wake Forest.",
   "lede_basis": {
     "programme": "purdue",
-    "wins": 19,
+    "wins": 20,
     "draws": 3,
     "losses": 2,
-    "gf": 81,
-    "ga": 24
+    "gf": 85,
+    "ga": 27
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "Ohio State's draw with Tennessee invalidated its 11 goals conceded; Purdue's 19th win sets up their meeting",
+  "lede_updated": "2026-12-02",
+  "displaced_by": "Purdue's win at Ohio State invalidated its nineteen-win, 81-goal standing line and settled their meeting",
   "pattern": {
     "label": "observed",
     "text": "Scoring has not settled the table: Purdue's two defeats all season came against Ohio State, which leads it, and UCLA, which is level with it on points.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "purdue": 81,
-        "michigan-state": 55,
-        "ohio-state": 45,
+        "purdue": 85,
+        "michigan-state": 59,
+        "ohio-state": 48,
         "iowa": 39,
         "wisconsin": 39,
         "ucla": 35,
@@ -46,24 +46,24 @@
     },
     "basis": {
       "programme": "purdue",
-      "wins": 19,
+      "wins": 20,
       "draws": 3,
       "losses": 2,
-      "gf": 81,
-      "ga": 24
+      "gf": 85,
+      "ga": 27
     }
   },
   "wire": {
-    "line": "Ohio State has lost only twice and conceded thirteen goals all season, with Purdue up next.",
+    "line": "Purdue beat Ohio State to reach twenty wins and 85 goals, leaving it the lone Big Ten side with a match still to play.",
     "basis": {
-      "programme": "ohio-state",
-      "wins": 16,
-      "draws": 2,
+      "programme": "purdue",
+      "wins": 20,
+      "draws": 3,
       "losses": 2,
-      "gf": 45,
-      "ga": 13
+      "gf": 85,
+      "ga": 27
     },
-    "updated": "2026-11-29"
+    "updated": "2026-12-02"
   },
   "findings": [
     {
@@ -77,23 +77,23 @@
     },
     {
       "label": "observed",
-      "text": "Jaiden Anderson has scored 22 goals from 106 shots for Purdue.",
+      "text": "Jaiden Anderson has scored 23 goals from 111 shots for Purdue.",
       "basis": {
         "source": "stats",
         "player": "Jaiden Anderson",
         "programme": "purdue",
-        "goals": 22,
-        "shots": 106
+        "goals": 23,
+        "shots": 111
       }
     },
     {
       "label": "observed",
-      "text": "Kennedy Bell has eleven goals and thirteen assists for Michigan State.",
+      "text": "Kennedy Bell has twelve goals and thirteen assists for Michigan State.",
       "basis": {
         "source": "stats",
         "player": "Kennedy Bell",
         "programme": "michigan-state",
-        "goals": 11,
+        "goals": 12,
         "assists": 13
       }
     },
@@ -146,35 +146,35 @@
       "programme": "purdue",
       "position": "FWD",
       "class": "JR",
-      "line": "22 G · 7 A · 106 shots"
+      "line": "23 G · 8 A · 111 shots"
     },
     {
       "player": "Amanda Schlueter",
       "programme": "ohio-state",
       "position": "MID",
       "class": "SR",
-      "line": "18 G · 8 A · 94 shots"
+      "line": "19 G · 8 A · 99 shots"
     },
     {
       "player": "Kennedy Bell",
       "programme": "michigan-state",
       "position": "FWD",
       "class": "SR",
-      "line": "11 G · 13 A · 69 shots"
+      "line": "12 G · 13 A · 71 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-27 michigan-state v xavier",
-      "line": "Michigan State beat Xavier in August as well, and only Purdue has scored more goals in the conference this season."
+      "fixture_ref": "2026-11-30 ohio-state v purdue",
+      "line": "Purdue avenged its October defeat to the conference leader and has not lost since that meeting."
     },
     "next_match": {
-      "fixture_ref": "2026-11-30 ohio-state v purdue",
-      "line": "Ohio State beat Purdue in October and leads the conference table; Purdue brings the conference's highest scoring total."
+      "fixture_ref": "2026-12-05 purdue v wake-forest",
+      "line": "Wake Forest already beat Iowa in August, while Purdue carries the conference's highest scoring total into December."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:41:46.180Z"
+    "validated_at": "2026-12-02T17:46:28.100Z"
   }
 }

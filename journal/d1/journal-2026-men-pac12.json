@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "PAC12",
-  "generated_at": "2026-11-30T15:00:00+00:00",
-  "data_collected_at": "2026-11-30T14:34:22+00:00",
+  "generated_at": "2026-12-01T15:00:00+00:00",
+  "data_collected_at": "2026-12-01T14:34:18+00:00",
   "headline": "Oregon State stays unbeaten in NC State draw",
   "dek": "Oregon State drew at home with NC State, stretching its unbeaten run since an October loss at Utah Valley. The result moves Oregon State to thirteen wins, five draws, and four losses across all matches, keeping it ahead of every other conference program in victories.",
   "lede_basis": {
@@ -24,7 +24,6 @@
     ]
   },
   "lede_updated": "2026-11-30",
-  "displaced_by": "Oregon State drew with NC State to reach five draws and 52 goals, making the standing dek's 51-goal count and upcoming NC State match untrue.",
   "pattern": {
     "label": "derived",
     "text": "Oregon State's 52 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
@@ -152,10 +151,14 @@
     "last_match": {
       "fixture_ref": "2026-11-29 oregon-state v nc-state",
       "line": "The draw ended Oregon State's home winning run since October while keeping it unbeaten since its defeat at Utah Valley."
+    },
+    "next_match": {
+      "fixture_ref": "2026-12-04 indiana v oregon-state",
+      "line": "Indiana beat Cal Poly at home in September; Oregon State won its previous away match at Louisville."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-30T18:50:30.163Z"
+    "validated_at": "2026-12-02T17:24:31.776Z"
   }
 }

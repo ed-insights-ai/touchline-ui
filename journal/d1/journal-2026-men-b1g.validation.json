@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "B1G",
-  "validated_at": "2026-11-30T17:47:47.759Z",
-  "data_collected_at": "2026-11-30T14:30:30+00:00",
+  "validated_at": "2026-12-02T17:27:42.074Z",
+  "data_collected_at": "2026-12-01T14:31:57+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -44,8 +44,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Indiana has lost once all season, with Michal Mroz keeping nine shutouts and conceding thirteen goals.",
-      "checker": "player_stat+team_record",
+      "text": "Washington midfielder Zach Ramsey has reached twenty goals as his side leads the conference with 48 scored.",
+      "checker": "player_stat+team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -98,7 +98,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Zach Ramsey — 19 G · 6 A · 81 shots",
+      "text": "Zach Ramsey — 20 G · 6 A · 83 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -107,7 +107,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Oliver Moller-Jensen — 13 G · 5 A · 82 shots",
+      "text": "Oliver Moller-Jensen — 14 G · 5 A · 86 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -125,7 +125,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-28 smu v wisconsin",
+      "text": "2026-11-30 indiana v washington",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -134,7 +134,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-30 indiana v washington",
+      "text": "2026-12-04 indiana v oregon-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -142,10 +142,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-30T17:39:12.669Z",
-    "generate_ms": 515081,
-    "validate_ms": 7,
-    "wall_ms": 515089,
+    "started_at": "2026-12-02T17:18:33.168Z",
+    "generate_ms": 548902,
+    "validate_ms": 3,
+    "wall_ms": 548906,
     "concurrency": 8
   }
 }

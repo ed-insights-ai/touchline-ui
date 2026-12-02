@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "PAC12",
-  "validated_at": "2026-11-29T17:42:04.072Z",
-  "data_collected_at": "2026-11-28T14:42:47+00:00",
+  "validated_at": "2026-12-02T17:48:55.709Z",
+  "data_collected_at": "2026-12-01T14:42:54+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 12,
-    "verified": 12,
+    "checked": 11,
+    "verified": 11,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -44,8 +44,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Utah State has won fifteen matches and heads to Notre Dame as the only conference side still playing.",
-      "checker": "team_record",
+      "text": "Utah State's loss at Notre Dame ends the conference's season; its 49 goals are more than any other program's.",
+      "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -116,15 +116,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-27 byu v utah-state",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-11-30 notre-dame v utah-state",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -133,10 +124,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-29T17:34:03.853Z",
-    "generate_ms": 480217,
-    "validate_ms": 2,
-    "wall_ms": 480219,
-    "concurrency": 8
+    "started_at": "2026-12-02T17:37:15.384Z",
+    "generate_ms": 700320,
+    "validate_ms": 4,
+    "wall_ms": 700324,
+    "concurrency": 6
   }
 }

@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "validated_at": "2026-11-30T18:06:52.753Z",
-  "data_collected_at": "2026-11-30T14:35:42+00:00",
+  "validated_at": "2026-12-02T17:31:25.966Z",
+  "data_collected_at": "2026-12-01T14:35:06+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -53,7 +53,7 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "Two Sun Belt matches are past their scheduled date with no result published: West Virginia's home match against Akron and South Carolina's trip to North Carolina.",
+      "text": "One Sun Belt match is past its scheduled date with no result published: West Virginia's home match against Akron.",
       "checker": "unresolved",
       "verdict": "verified",
       "mismatches": [],
@@ -89,12 +89,11 @@
     {
       "path": "findings[4]",
       "label": "derived",
-      "text": "West Virginia has won thirteen matches, more than any other Sun Belt program.",
-      "checker": "team_record+comparative",
+      "text": "South Carolina has scored 44 goals, more than Kentucky and Georgia State combined.",
+      "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is marshall at 12"
+      "dropped": false
     },
     {
       "path": "players_to_watch[0]",
@@ -126,7 +125,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-28 marshall v wake-forest",
+      "text": "2026-11-29 north-carolina v south-carolina",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -135,7 +134,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-05 kansas-city v marshall",
+      "text": "2026-12-04 smu v south-carolina",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -143,10 +142,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-30T17:39:12.689Z",
-    "generate_ms": 1660061,
-    "validate_ms": 4,
-    "wall_ms": 1660065,
+    "started_at": "2026-12-02T17:24:21.148Z",
+    "generate_ms": 424815,
+    "validate_ms": 2,
+    "wall_ms": 424817,
     "concurrency": 8
   }
 }

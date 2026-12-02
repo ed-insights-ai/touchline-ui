@@ -3,45 +3,46 @@
   "season": 2026,
   "gender": "men",
   "conference": "B1G",
-  "generated_at": "2026-11-30T14:35:00+00:00",
-  "data_collected_at": "2026-11-30T14:30:30+00:00",
-  "headline": "Washington outscores every conference rival",
-  "dek": "After winning at West Virginia, Washington has 46 goals against 22 conceded, with twelve wins and four losses on its record. Midfielder Zach Ramsey has driven that attack, scoring nineteen goals and setting up six more.",
+  "generated_at": "2026-12-01T14:35:00+00:00",
+  "data_collected_at": "2026-12-01T14:31:57+00:00",
+  "headline": "Indiana beats Washington to lead the win column",
+  "dek": "With sixteen wins and a single defeat, Indiana has outpaced every conference rival while scoring 44 goals and conceding fifteen. Forward Oliver Moller-Jensen has driven the attack with fourteen goals and five assists.",
   "lede_basis": {
-    "programme": "washington",
-    "wins": 12,
+    "programme": "indiana",
+    "wins": 16,
     "draws": 5,
-    "losses": 4,
-    "gf": 46,
-    "ga": 22,
+    "losses": 1,
+    "gf": 44,
+    "ga": 15,
     "source": "stats",
-    "player": "Zach Ramsey",
-    "goals": 19,
-    "assists": 6,
+    "player": "Oliver Moller-Jensen",
+    "goals": 14,
+    "assists": 5,
     "comparative": "greater_than_each",
-    "metric": "gf",
+    "metric": "wins",
     "of": [
-      "indiana",
-      "wisconsin",
-      "ucla",
-      "michigan-state",
-      "rutgers",
       "maryland",
-      "ohio-state",
-      "northwestern",
       "michigan",
-      "penn-state"
+      "michigan-state",
+      "northwestern",
+      "ohio-state",
+      "penn-state",
+      "rutgers",
+      "ucla",
+      "washington",
+      "wisconsin"
     ]
   },
-  "lede_updated": "2026-11-24",
+  "lede_updated": "2026-12-01",
+  "displaced_by": "Indiana beat Washington on November 30, making Washington's previous goal, loss, and Zach Ramsey totals outdated.",
   "pattern": {
     "label": "signal",
     "text": "Goals have tracked the foot of the table more closely than its top: Michigan and Penn State, the only programs without a conference win, have scored the fewest, while the table leader is not the side that has scored the most.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "washington": 46,
-        "indiana": 41,
+        "washington": 48,
+        "indiana": 44,
         "wisconsin": 41,
         "ucla": 40,
         "michigan-state": 37,
@@ -59,22 +60,34 @@
       "metric": "gf",
       "programme": "washington",
       "of": ["indiana"],
-      "gf": 46
+      "gf": 48
     }
   },
   "wire": {
-    "line": "Indiana has lost once all season, with Michal Mroz keeping nine shutouts and conceding thirteen goals.",
+    "line": "Washington midfielder Zach Ramsey has reached twenty goals as his side leads the conference with 48 scored.",
     "basis": {
-      "programme": "indiana",
-      "wins": 15,
-      "draws": 5,
-      "losses": 1,
       "source": "stats",
-      "player": "Michal Mroz",
-      "shutouts": 9,
-      "goals_against": 13
+      "player": "Zach Ramsey",
+      "programme": "washington",
+      "goals": 20,
+      "gf": 48,
+      "ga": 25,
+      "comparative": "greater_than_each",
+      "metric": "gf",
+      "of": [
+        "indiana",
+        "wisconsin",
+        "ucla",
+        "michigan-state",
+        "rutgers",
+        "maryland",
+        "ohio-state",
+        "northwestern",
+        "michigan",
+        "penn-state"
+      ]
     },
-    "updated": "2026-11-24"
+    "updated": "2026-12-01"
   },
   "findings": [
     {
@@ -134,14 +147,14 @@
       "programme": "washington",
       "position": "MID",
       "class": "JR",
-      "line": "19 G · 6 A · 81 shots"
+      "line": "20 G · 6 A · 83 shots"
     },
     {
       "player": "Oliver Moller-Jensen",
       "programme": "indiana",
       "position": "FWD",
       "class": "SR",
-      "line": "13 G · 5 A · 82 shots"
+      "line": "14 G · 5 A · 86 shots"
     },
     {
       "player": "Rodrigo Neri",
@@ -153,16 +166,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-28 smu v wisconsin",
-      "line": "Wisconsin had won every non-conference match this season before this defeat."
+      "fixture_ref": "2026-11-30 indiana v washington",
+      "line": "Indiana remained unbeaten against Washington this season; Washington finished the campaign without a win over the table leader."
     },
     "next_match": {
-      "fixture_ref": "2026-11-30 indiana v washington",
-      "line": "Indiana holds a home win and a draw over Washington earlier this season; Washington has yet to beat the table leader."
+      "fixture_ref": "2026-12-04 indiana v oregon-state",
+      "line": "Indiana is unbeaten outside the conference this season; Oregon State already beat Washington earlier in the campaign."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-30T17:47:47.759Z"
+    "validated_at": "2026-12-02T17:27:42.074Z"
   }
 }

@@ -3,42 +3,42 @@
   "season": 2026,
   "gender": "women",
   "conference": "ACC",
-  "generated_at": "2026-11-29T14:35:00+00:00",
-  "data_collected_at": "2026-11-29T14:30:32+00:00",
-  "headline": "Bella Devey paces North Carolina's attack",
-  "dek": "North Carolina midfielder Bella Devey has scored 21 goals from 72 shots, the highest total in the conference after the home win over Washington. North Carolina has scored 62 goals and conceded thirteen across nineteen wins and two losses, still without a draw.",
+  "generated_at": "2026-12-02T14:45:00+00:00",
+  "data_collected_at": "2026-12-02T14:39:43+00:00",
+  "headline": "Stanford beats North Carolina on the road",
+  "dek": "Stanford won at North Carolina ahead of its upcoming trip to Duke, lifting its record to fourteen wins, two draws, and four losses. Stanford has scored 45 goals while conceding sixteen, with midfielder Charlotte Kohler supplying nine goals and eight assists.",
   "lede_basis": {
     "source": "stats",
-    "player": "Bella Devey",
-    "programme": "north-carolina",
-    "goals": 21,
-    "shots": 72,
-    "gf": 62,
-    "ga": 13,
-    "wins": 19,
-    "draws": 0,
-    "losses": 2
+    "player": "Charlotte Kohler",
+    "programme": "stanford",
+    "goals": 9,
+    "assists": 8,
+    "wins": 14,
+    "draws": 2,
+    "losses": 4,
+    "gf": 45,
+    "ga": 16
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "Wake Forest's sixteenth win against Saint Louis made the previous headline and dek stale; Bella Devey reached 21 goals in North Carolina's win over Washington",
+  "lede_updated": "2026-12-02",
+  "displaced_by": "Stanford beat North Carolina on the road, making the previous North Carolina and Bella Devey figures stale",
   "pattern": {
     "label": "derived",
-    "text": "Scoring volume has not tracked the conference table: Duke has 49 goals, more than Notre Dame, Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
+    "text": "Scoring volume has not tracked the conference table: Duke has 50 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "north-carolina": 62,
-        "duke": 49,
-        "notre-dame": 45,
+        "north-carolina": 63,
+        "duke": 50,
+        "notre-dame": 50,
+        "wake-forest": 46,
+        "stanford": 45,
         "louisville": 44,
-        "wake-forest": 44,
-        "stanford": 42,
         "virginia": 42,
         "nc-state": 40,
         "boston-college": 38,
         "smu": 34,
         "virginia-tech": 34,
-        "florida-state": 31,
+        "florida-state": 32,
         "clemson": 28,
         "miami": 24,
         "pitt": 24,
@@ -51,43 +51,43 @@
       "comparative": "greater_than_each",
       "metric": "gf",
       "programme": "duke",
-      "of": ["notre-dame", "wake-forest", "virginia", "florida-state"],
-      "gf": 49
+      "of": ["wake-forest", "virginia", "florida-state"],
+      "gf": 50
     }
   },
   "wire": {
-    "line": "Virginia has conceded twelve goals all season, fewer than one a match.",
+    "line": "Member programs have 102 wins, 27 draws, and sixteen losses against non-conference opponents, scoring 363 goals and conceding 98.",
     "basis": {
-      "programme": "virginia",
-      "gf": 42,
-      "ga": 12,
-      "wins": 13,
-      "draws": 4,
-      "losses": 4
+      "derived_from": "fixtures",
+      "wins": 102,
+      "draws": 27,
+      "losses": 16,
+      "gf": 363,
+      "ga": 98
     },
-    "updated": "2026-11-21"
+    "updated": "2026-12-02"
   },
   "findings": [
     {
       "label": "observed",
-      "text": "Mia Minestrella, a Duke forward, has scored nineteen goals from 87 shots.",
+      "text": "Bella Devey, a North Carolina midfielder, has scored 22 goals from 74 shots.",
       "basis": {
         "source": "stats",
-        "player": "Mia Minestrella",
-        "programme": "duke",
-        "goals": 19,
-        "shots": 87
+        "player": "Bella Devey",
+        "programme": "north-carolina",
+        "goals": 22,
+        "shots": 74
       }
     },
     {
       "label": "observed",
-      "text": "Charlotte Kohler, a Stanford midfielder, has nine goals and eight assists this season.",
+      "text": "Mia Minestrella, a Duke forward, has scored twenty goals from 92 shots.",
       "basis": {
         "source": "stats",
-        "player": "Charlotte Kohler",
-        "programme": "stanford",
-        "goals": 9,
-        "assists": 8
+        "player": "Mia Minestrella",
+        "programme": "duke",
+        "goals": 20,
+        "shots": 92
       }
     },
     {
@@ -132,35 +132,35 @@
       "programme": "north-carolina",
       "position": "MID",
       "class": "SO",
-      "line": "21 G · 1 A · 72 shots"
+      "line": "22 G · 1 A · 74 shots"
     },
     {
       "player": "Mia Minestrella",
       "programme": "duke",
       "position": "FWD",
       "class": "SR",
-      "line": "19 G · 2 A · 87 shots"
+      "line": "20 G · 2 A · 92 shots"
     },
     {
-      "player": "Addison Halpern",
-      "programme": "virginia",
-      "position": "FWD",
-      "class": "SO",
-      "line": "12 G · 6 A · 88 shots"
+      "player": "Izzy Engle",
+      "programme": "notre-dame",
+      "position": "MID",
+      "class": "JR",
+      "line": "15 G · 5 A · 72 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-27 notre-dame v mississippi-state",
-      "line": "Notre Dame has kept back-to-back shutouts since its loss to Virginia."
+      "fixture_ref": "2026-11-30 north-carolina v stanford",
+      "line": "Stanford reversed its October road defeat at North Carolina."
     },
     "next_match": {
-      "fixture_ref": "2026-11-30 virginia v duke",
-      "line": "Virginia and Duke played to a scoreless draw in their earlier meeting this month."
+      "fixture_ref": "2026-12-05 duke v stanford",
+      "line": "Duke won the earlier meeting between the sides at home in September."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:41:11.538Z"
+    "validated_at": "2026-12-02T17:48:07.226Z"
   }
 }

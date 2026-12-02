@@ -3,27 +3,27 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "generated_at": "2026-11-30T15:00:00+00:00",
-  "data_collected_at": "2026-11-30T14:35:42+00:00",
-  "headline": "Marshall carries twelve wins into December",
-  "dek": "Marshall is the only Sun Belt program with a match left on the schedule after South Carolina's trip to North Carolina passed without a published result. Across all matches, Marshall has scored 42 goals and conceded 24 while losing only three times, pairing those twelve wins with six draws ahead of its visit to Kansas City.",
+  "generated_at": "2026-12-01T15:00:00+00:00",
+  "data_collected_at": "2026-12-01T14:35:06+00:00",
+  "headline": "South Carolina beats North Carolina to extend its season",
+  "dek": "The win at North Carolina lifted South Carolina to thirteen victories across all matches, with 44 goals scored and 26 conceded alongside three draws and six losses. Both South Carolina and Marshall remain active in December, with South Carolina traveling to SMU next.",
   "lede_basis": {
-    "programme": "marshall",
-    "wins": 12,
-    "draws": 6,
-    "losses": 3,
-    "gf": 42,
-    "ga": 24
+    "programme": "south-carolina",
+    "wins": 13,
+    "draws": 3,
+    "losses": 6,
+    "gf": 44,
+    "ga": 26
   },
-  "lede_updated": "2026-11-30",
-  "displaced_by": "South Carolina's match at North Carolina passed its date with no published result, invalidating the standing headline and dek's upcoming-match framing.",
+  "lede_updated": "2026-12-01",
+  "displaced_by": "South Carolina's win at North Carolina was published and its trip to SMU was added, invalidating the previous dek's claim that Marshall was the only program left on the schedule.",
   "pattern": {
     "label": "signal",
     "text": "Goals scored do not sort this conference: Old Dominion has scored 39 and won ten, yet all six of its defeats came against Sun Belt sides.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "south-carolina": 43,
+        "south-carolina": 44,
         "marshall": 42,
         "old-dominion": 39,
         "ucf": 35,
@@ -60,11 +60,11 @@
   "findings": [
     {
       "label": "observed",
-      "text": "Two Sun Belt matches are past their scheduled date with no result published: West Virginia's home match against Akron and South Carolina's trip to North Carolina.",
+      "text": "One Sun Belt match is past its scheduled date with no result published: West Virginia's home match against Akron.",
       "basis": {
         "source": "fixtures",
         "finals_without_score": 0,
-        "past_date_no_result": 2
+        "past_date_no_result": 1
       }
     },
     {
@@ -101,15 +101,14 @@
     },
     {
       "label": "derived",
-      "text": "West Virginia has won thirteen matches, more than any other Sun Belt program.",
+      "text": "South Carolina has scored 44 goals, more than Kentucky and Georgia State combined.",
       "basis": {
-        "programme": "west-virginia",
-        "wins": 13,
-        "draws": 4,
-        "losses": 3,
-        "comparative": "greater_than_each",
-        "metric": "wins",
-        "of_any": 1
+        "programme": "south-carolina",
+        "gf": 44,
+        "ga": 26,
+        "comparative": "greater_than_sum",
+        "metric": "gf",
+        "of": ["kentucky", "georgia-state"]
       }
     }
   ],
@@ -138,16 +137,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-28 marshall v wake-forest",
-      "line": "Marshall has not conceded since its defeat to South Carolina, and has Kansas City still to play."
+      "fixture_ref": "2026-11-29 north-carolina v south-carolina",
+      "line": "South Carolina has not conceded since its loss at West Virginia and extends its season into December."
     },
     "next_match": {
-      "fixture_ref": "2026-12-05 kansas-city v marshall",
-      "line": "Marshall is the only Sun Belt program left on the schedule and has not lost to a non-conference opponent since Utah Valley."
+      "fixture_ref": "2026-12-04 smu v south-carolina",
+      "line": "South Carolina has won every non-conference away match this season and leads the Sun Belt in goals scored."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-30T18:06:52.753Z"
+    "validated_at": "2026-12-02T17:31:25.966Z"
   }
 }

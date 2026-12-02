@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "PAC12",
-  "generated_at": "2026-11-28T14:45:00+00:00",
-  "data_collected_at": "2026-11-28T14:42:47+00:00",
+  "generated_at": "2026-12-01T14:45:00+00:00",
+  "data_collected_at": "2026-12-01T14:42:54+00:00",
   "headline": "Boise State and Utah State share first place",
   "dek": "Boise State has conceded seven goals all season while winning fifteen of its matches and losing two, and Utah State, level with it in the table, is the only conference side to have beaten it. The sides met again in November and drew.",
   "lede_basis": {
@@ -22,7 +22,7 @@
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "utah-state": 48,
+        "utah-state": 49,
         "boise-state": 42,
         "texas-state": 41,
         "gonzaga": 38,
@@ -43,14 +43,24 @@
     }
   },
   "wire": {
-    "line": "Utah State has won fifteen matches and heads to Notre Dame as the only conference side still playing.",
+    "line": "Utah State's loss at Notre Dame ends the conference's season; its 49 goals are more than any other program's.",
     "basis": {
+      "comparative": "greater_than_each",
+      "metric": "gf",
       "programme": "utah-state",
-      "wins": 15,
-      "draws": 5,
-      "losses": 3
+      "gf": 49,
+      "of": [
+        "boise-state",
+        "texas-state",
+        "gonzaga",
+        "san-diego-state",
+        "oregon-state",
+        "washington-state",
+        "colorado-state",
+        "fresno-state"
+      ]
     },
-    "updated": "2026-11-28"
+    "updated": "2026-12-01"
   },
   "findings": [
     {
@@ -120,16 +130,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-27 byu v utah-state",
-      "line": "Utah State has beaten BYU both at home and away without conceding."
-    },
-    "next_match": {
       "fixture_ref": "2026-11-30 notre-dame v utah-state",
-      "line": "Utah State has not lost since its October defeat at Gonzaga."
+      "line": "The defeat ends Utah State's unbeaten run since October at Gonzaga and closes the conference's season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:42:04.072Z"
+    "validated_at": "2026-12-02T17:48:55.709Z"
   }
 }

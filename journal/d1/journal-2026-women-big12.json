@@ -3,32 +3,32 @@
   "season": 2026,
   "gender": "women",
   "conference": "BIG12",
-  "generated_at": "2026-11-29T14:35:00+00:00",
-  "data_collected_at": "2026-11-29T14:32:50+00:00",
-  "headline": "Baylor and Colorado set up an all-conference meeting",
-  "dek": "Baylor defeated Virginia Tech and Colorado edged Clemson, setting up a meeting between the programs after BYU fell to Utah State. Baylor enters with nineteen wins, more than any other program in the conference, alongside one draw and four defeats.",
+  "generated_at": "2026-12-01T14:40:00+00:00",
+  "data_collected_at": "2026-12-01T14:38:49+00:00",
+  "headline": "Baylor beats Colorado to reach twenty wins",
+  "dek": "Reversing an October loss to Colorado gave Baylor more wins than any other program in the conference, alongside one draw and four defeats. Kansas also won at Michigan State while Texas Tech fell at Wake Forest, leaving Baylor and Kansas with upcoming trips to Vanderbilt and Notre Dame.",
   "lede_basis": {
     "programme": "baylor",
-    "wins": 19,
+    "wins": 20,
     "draws": 1,
     "losses": 4,
     "comparative": "greater_than_each",
     "metric": "wins",
     "of_any": 15
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "Baylor reached 19 wins and set up a meeting with Colorado after both won and BYU lost on 2026-11-27",
+  "lede_updated": "2026-12-01",
+  "displaced_by": "Baylor beat Colorado on 2026-11-30 to reach 20 wins, superseding the preview of their meeting",
   "pattern": {
     "label": "derived",
     "text": "Colorado has outscored every side above it in the table and passed none of them: in this conference, goals have not decided the order at the top.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "colorado": 55,
-        "baylor": 46,
+        "colorado": 56,
+        "baylor": 49,
+        "kansas": 47,
         "houston": 43,
-        "kansas": 42,
-        "texas-tech": 40,
+        "texas-tech": 41,
         "byu": 37,
         "oklahoma-state": 36,
         "ucf": 35,
@@ -45,8 +45,8 @@
     },
     "basis": {
       "programme": "colorado",
-      "gf": 55,
-      "ga": 17,
+      "gf": 56,
+      "ga": 20,
       "comparative": "greater_than_each",
       "metric": "gf",
       "of": ["byu", "texas-tech", "baylor"]
@@ -87,12 +87,12 @@
     },
     {
       "label": "observed",
-      "text": "Baylor goalkeeper Azul Alvarez has made 93 saves this season.",
+      "text": "Baylor goalkeeper Azul Alvarez has made 99 saves this season.",
       "basis": {
         "source": "stats",
         "player": "Azul Alvarez",
         "programme": "baylor",
-        "saves": 93
+        "saves": 99
       }
     },
     {
@@ -116,18 +116,18 @@
   ],
   "players_to_watch": [
     {
-      "player": "Reagan Kotschau",
-      "programme": "colorado",
-      "position": "MID",
-      "class": "SR",
-      "line": "13 G · 12 A · 58 shots"
-    },
-    {
       "player": "Taylor Zdrojewski",
       "programme": "texas-tech",
       "position": "FWD",
       "class": "SR",
-      "line": "15 G · 6 A · 84 shots"
+      "line": "16 G · 6 A · 88 shots"
+    },
+    {
+      "player": "Reagan Kotschau",
+      "programme": "colorado",
+      "position": "MID",
+      "class": "SR",
+      "line": "13 G · 12 A · 62 shots"
     },
     {
       "player": "Naomi Clark",
@@ -139,16 +139,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-27 byu v utah-state",
-      "line": "Utah State swept the season meetings without conceding to the conference leader."
+      "fixture_ref": "2026-11-30 baylor v colorado",
+      "line": "Baylor avenged its October defeat to Colorado to extend its winning streak."
     },
     "next_match": {
-      "fixture_ref": "2026-11-30 baylor v colorado",
-      "line": "Colorado won the conference meeting in October without conceding."
+      "fixture_ref": "2026-12-05 vanderbilt v baylor",
+      "line": "Vanderbilt already won at Houston in August, while Baylor arrives on a winning run."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:35:43.256Z"
+    "validated_at": "2026-12-02T17:59:57.614Z"
   }
 }

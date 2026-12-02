@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "ACC",
-  "validated_at": "2026-11-29T17:41:11.538Z",
-  "data_collected_at": "2026-11-29T14:30:32+00:00",
+  "validated_at": "2026-12-02T17:48:07.226Z",
+  "data_collected_at": "2026-12-02T14:39:43+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -15,18 +15,12 @@
     "dropped": 0
   },
   "normalizations": [],
-  "review": [
-    {
-      "path": "wire",
-      "text": "Virginia has conceded twelve goals all season, fewer than one a match.",
-      "unbacked": ["1"]
-    }
-  ],
+  "review": [],
   "claims": [
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring volume has not tracked the conference table: Duke has 49 goals, more than Notre Dame, Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
+      "text": "Scoring volume has not tracked the conference table: Duke has 50 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -44,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Virginia has conceded twelve goals all season, fewer than one a match.",
-      "checker": "team_goals+team_record",
+      "text": "Member programs have 102 wins, 27 draws, and sixteen losses against non-conference opponents, scoring 363 goals and conceding 98.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -53,7 +47,7 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "Mia Minestrella, a Duke forward, has scored nineteen goals from 87 shots.",
+      "text": "Bella Devey, a North Carolina midfielder, has scored 22 goals from 74 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -62,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Charlotte Kohler, a Stanford midfielder, has nine goals and eight assists this season.",
+      "text": "Mia Minestrella, a Duke forward, has scored twenty goals from 92 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -98,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Bella Devey — 21 G · 1 A · 72 shots",
+      "text": "Bella Devey — 22 G · 1 A · 74 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -107,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Mia Minestrella — 19 G · 2 A · 87 shots",
+      "text": "Mia Minestrella — 20 G · 2 A · 92 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -116,7 +110,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Addison Halpern — 12 G · 6 A · 88 shots",
+      "text": "Izzy Engle — 15 G · 5 A · 72 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -125,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-27 notre-dame v mississippi-state",
+      "text": "2026-11-30 north-carolina v stanford",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -134,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-30 virginia v duke",
+      "text": "2026-12-05 duke v stanford",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -142,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-29T17:34:03.803Z",
-    "generate_ms": 427733,
-    "validate_ms": 3,
-    "wall_ms": 427735,
-    "concurrency": 8
+    "started_at": "2026-12-02T17:37:15.338Z",
+    "generate_ms": 651882,
+    "validate_ms": 5,
+    "wall_ms": 651888,
+    "concurrency": 6
   }
 }

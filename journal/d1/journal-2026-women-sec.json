@@ -3,27 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "SEC",
-  "generated_at": "2026-11-29T14:45:00+00:00",
-  "data_collected_at": "2026-11-29T14:38:42+00:00",
-  "headline": "Vanderbilt stands alone on the remaining schedule",
-  "dek": "Vanderbilt beat Wisconsin to remain the only SEC program left on the schedule, with Florida State next. Alabama and Mississippi State lost while South Carolina and Tennessee drew, leaving Vanderbilt at eighteen wins, one draw, and one loss with 65 goals scored and thirteen conceded.",
+  "generated_at": "2026-12-02T14:50:00+00:00",
+  "data_collected_at": "2026-12-02T14:45:52+00:00",
+  "headline": "Vanderbilt beats Florida State to reach nineteen wins",
+  "dek": "Vanderbilt carries one loss and one draw into its meeting with Baylor, the final match remaining on the SEC schedule. Its attack has produced 68 goals across the season while its defense has conceded fourteen.",
   "lede_basis": {
     "programme": "vanderbilt",
-    "wins": 18,
+    "wins": 19,
     "draws": 1,
     "losses": 1,
-    "gf": 65,
-    "ga": 13
+    "gf": 68,
+    "ga": 14
   },
-  "lede_updated": "2026-11-29",
-  "displaced_by": "Vanderbilt beat Wisconsin to reach 18 wins and 65 goals, invalidating the standing dek's figures and leaving it as the only SEC side still on the schedule.",
+  "lede_updated": "2026-12-02",
+  "displaced_by": "Vanderbilt beat Florida State to reach 19 wins and 68 goals, invalidating the standing dek's figures and leaving Baylor as its next opponent.",
   "pattern": {
     "label": "observed",
     "text": "The short bars are not the soft sides: Auburn has scored 24 and conceded only six, and has drawn eight of its matches.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "vanderbilt": 65,
+        "vanderbilt": 68,
         "oklahoma": 54,
         "alabama": 50,
         "kentucky": 46,
@@ -116,7 +116,7 @@
       "programme": "vanderbilt",
       "position": "FWD",
       "class": "SR",
-      "line": "17 G · 5 A · 85 shots"
+      "line": "18 G · 6 A · 89 shots"
     },
     {
       "player": "Ireland Churchill",
@@ -128,16 +128,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-27 south-carolina v florida-state",
-      "line": "South Carolina stayed unbeaten since its loss at Vanderbilt at the start of November."
-    },
-    "next_match": {
       "fixture_ref": "2026-11-30 vanderbilt v florida-state",
       "line": "Vanderbilt has scored in every match it has played this season."
+    },
+    "next_match": {
+      "fixture_ref": "2026-12-05 vanderbilt v baylor",
+      "line": "Baylor beat Texas A&M, Texas, and LSU earlier in the season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T17:38:45.326Z"
+    "validated_at": "2026-12-02T17:54:05.342Z"
   }
 }

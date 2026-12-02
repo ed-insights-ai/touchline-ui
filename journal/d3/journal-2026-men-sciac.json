@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SCIAC",
-  "generated_at": "2026-11-26T03:00:00+00:00",
-  "data_collected_at": "2026-11-26T02:45:49+00:00",
+  "generated_at": "2026-12-02T15:00:00+00:00",
+  "data_collected_at": "2026-12-02T14:40:29+00:00",
   "headline": "Redlands pairs stingy defense with steady wins",
   "dek": "Redlands has conceded seventeen goals while scoring 38 across all matches, turning that balance into eleven wins, five draws, and four losses. That defensive restraint has carried Redlands to the top of the SCIAC standings even as other programs have chased higher scoring totals.",
   "lede_basis": {
@@ -18,11 +18,11 @@
   "lede_updated": "2026-11-26",
   "pattern": {
     "label": "derived",
-    "text": "Scoring across the conference drops off sharply behind the front tier, with Azusa Pacific's 59 goals exceeding the combined totals of Chapman and Whittier. Most of the league clusters in a narrow middle band rather than matching that pace.",
+    "text": "Scoring splits into a runaway leader and a tightly packed field, with Azusa Pacific's 70 goals exceeding the combined totals of Redlands and California Lutheran. Most of the conference sits within a narrow band rather than matching that output.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "azusa-pacific": 59,
+        "azusa-pacific": 70,
         "la-verne": 42,
         "redlands": 38,
         "california-lutheran": 31,
@@ -37,26 +37,38 @@
     },
     "basis": {
       "programme": "azusa-pacific",
-      "gf": 59,
+      "gf": 70,
       "ga": 25,
       "comparative": "greater_than_sum",
       "metric": "gf",
-      "of": ["chapman", "whittier"]
+      "of": ["redlands", "california-lutheran"]
     }
   },
   "wire": {
-    "line": "Azusa Pacific forward Leke Ademola has scored 22 goals and added four assists on 84 shots.",
+    "line": "Member programs hold 27 wins, ten draws, and thirteen losses outside the conference, scoring 128 goals while conceding 55.",
     "basis": {
-      "source": "stats",
-      "player": "Leke Ademola",
-      "programme": "azusa-pacific",
-      "goals": 22,
-      "assists": 4,
-      "shots": 84
+      "derived_from": "fixtures",
+      "wins": 27,
+      "draws": 10,
+      "losses": 13,
+      "gf": 128,
+      "ga": 55
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-02"
   },
   "findings": [
+    {
+      "label": "observed",
+      "text": "Azusa Pacific forward Leke Ademola has scored 26 goals and added five assists on 94 shots.",
+      "basis": {
+        "source": "stats",
+        "player": "Leke Ademola",
+        "programme": "azusa-pacific",
+        "goals": 26,
+        "assists": 5,
+        "shots": 94
+      }
+    },
     {
       "label": "observed",
       "text": "Whittier goalkeeper Diego Saldivar has made 106 saves while allowing 27 goals, posting a 0.797 save percentage.",
@@ -109,7 +121,7 @@
       "programme": "azusa-pacific",
       "position": "FWD",
       "class": "5Y",
-      "line": "22 G · 4 A · 84 shots"
+      "line": "26 G · 5 A · 94 shots"
     },
     {
       "player": "Zachary Darmanyan",
@@ -128,16 +140,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-19 azusa-pacific v justice",
+      "fixture_ref": "2026-12-01 ohio-christian v azusa-pacific",
       "line": "Azusa Pacific has won every match it has played since the start of October."
     },
     "next_match": {
-      "fixture_ref": "2026-12-01 ohio-christian v azusa-pacific",
-      "line": "Azusa Pacific enters unbeaten since September and faces Judson the following day."
+      "fixture_ref": "2026-12-02 judson v azusa-pacific",
+      "line": "Azusa Pacific plays on consecutive days in the only remaining scheduled match involving a SCIAC program."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T17:17:02.325Z"
+    "validated_at": "2026-12-02T18:10:12.921Z"
   }
 }
