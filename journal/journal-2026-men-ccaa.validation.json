@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "CCAA",
-  "validated_at": "2026-11-24T19:15:46.543Z",
-  "data_collected_at": "2026-11-24T14:25:41+00:00",
+  "validated_at": "2026-12-04T16:00:25.981Z",
+  "data_collected_at": "2026-12-04T14:26:04+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -85,7 +85,7 @@
     {
       "path": "findings[4]",
       "label": "observed",
-      "text": "Donovan Palomares has kept eight shutouts in goal for Cal State San Bernardino.",
+      "text": "Donovan Palomares has kept nine shutouts in goal for Cal State San Bernardino.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -103,7 +103,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Diego Lopez — 9 G · 4 A · 59 shots",
+      "text": "Marvin Gamez — 11 G · 3 A · 59 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -112,7 +112,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Angel Sandres — 5 G · 10 A · 30 shots",
+      "text": "Diego Lopez — 10 G · 4 A · 63 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -121,7 +121,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 cal-state-la v cal-state-san-bernardino",
+      "text": "2026-12-03 cal-state-san-bernardino v charleston",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -130,7 +130,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-03 charleston v cal-state-san-bernardino",
+      "text": "2026-12-05 fort-hays-state v cal-state-san-bernardino",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -138,10 +138,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:14:05.855Z",
-    "generate_ms": 100677,
-    "validate_ms": 11,
-    "wall_ms": 100689,
-    "concurrency": 4
+    "started_at": "2026-12-04T15:53:30.211Z",
+    "generate_ms": 415759,
+    "validate_ms": 10,
+    "wall_ms": 415770,
+    "concurrency": 5
   }
 }

@@ -3,27 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "LSC",
-  "generated_at": "2026-11-23T16:30:00+00:00",
-  "data_collected_at": "2026-11-23T16:26:10+00:00",
-  "headline": "Dallas Baptist beats Texas Woman's and Western Washington",
-  "dek": "The victories have lifted Dallas Baptist to twenty wins and two draws without a loss, scoring 70 goals and conceding ten across all matches. No other Lone Star program has a match left on the schedule, leaving North Georgia as the next opponent for the conference's only unbeaten side.",
+  "generated_at": "2026-12-04T14:35:00+00:00",
+  "data_collected_at": "2026-12-04T14:29:18+00:00",
+  "headline": "Dallas Baptist stretches unbeaten run past North Georgia",
+  "dek": "A shutout over North Georgia moved Dallas Baptist to 21 wins and two draws without a loss, lifting its season tally to 73 goals against ten conceded across all matches. Missouri-St. Louis awaits next for the Lone Star's sole remaining side.",
   "lede_basis": {
     "programme": "dallas-baptist",
-    "wins": 20,
+    "wins": 21,
     "draws": 2,
     "losses": 0,
-    "gf": 70,
+    "gf": 73,
     "ga": 10
   },
-  "lede_updated": "2026-11-23",
-  "displaced_by": "Dallas Baptist beat Texas Woman's and Western Washington to reach twenty wins",
+  "lede_updated": "2026-12-04",
+  "displaced_by": "Dallas Baptist shut out North Georgia to reach 21 wins and 73 goals",
   "pattern": {
     "label": "derived",
     "text": "Scoring is concentrated at the top: Dallas Baptist has more goals than Angelo State, UT Permian Basin, Texas A&M International, Sul Ross State, and Eastern New Mexico combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "dallas-baptist": 70,
+        "dallas-baptist": 73,
         "midwestern-state": 43,
         "texas-womans": 41,
         "lubbock-christian": 33,
@@ -52,18 +52,17 @@
         "sul-ross-state",
         "eastern-new-mexico"
       ],
-      "gf": 70
+      "gf": 73
     }
   },
   "wire": {
-    "line": "Dallas Baptist stands unbeaten at twenty wins and two draws, the only Lone Star program still playing.",
+    "line": "Dallas Baptist brings 73 goals and ten conceded into its match against Missouri-St. Louis, the Lone Star's final side.",
     "basis": {
       "programme": "dallas-baptist",
-      "wins": 20,
-      "draws": 2,
-      "losses": 0
+      "gf": 73,
+      "ga": 10
     },
-    "updated": "2026-11-23"
+    "updated": "2026-12-04"
   },
   "findings": [
     {
@@ -85,12 +84,12 @@
     },
     {
       "label": "observed",
-      "text": "Ashley Washburn has nineteen assists for Dallas Baptist.",
+      "text": "Ashley Washburn has twenty assists for Dallas Baptist.",
       "basis": {
         "source": "stats",
         "player": "Ashley Washburn",
         "programme": "dallas-baptist",
-        "assists": 19
+        "assists": 20
       }
     },
     {
@@ -121,7 +120,7 @@
       "programme": "dallas-baptist",
       "position": "FWD",
       "class": "SR",
-      "line": "14 G · 19 A · 92 shots"
+      "line": "14 G · 20 A · 94 shots"
     },
     {
       "player": "Helen Lazaro",
@@ -140,16 +139,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 western-washington v dallas-baptist",
-      "line": "Dallas Baptist remains unbeaten across the entire season and has won every match since its October draw with Oklahoma Christian."
+      "fixture_ref": "2026-12-03 dallas-baptist v north-georgia",
+      "line": "Dallas Baptist remains unbeaten across the season and has won every match since its October draw with Oklahoma Christian."
     },
     "next_match": {
-      "fixture_ref": "2026-12-03 dallas-baptist v north-georgia",
+      "fixture_ref": "2026-12-05 dallas-baptist v missouri-st-louis",
       "line": "Dallas Baptist is the last Lone Star program still playing and has yet to lose a match this season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-24T19:23:39.985Z"
+    "validated_at": "2026-12-04T17:23:44.584Z"
   }
 }

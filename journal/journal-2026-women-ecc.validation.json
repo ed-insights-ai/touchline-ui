@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "ECC",
-  "validated_at": "2026-12-02T17:12:01.218Z",
-  "data_collected_at": "2026-12-01T15:00:31+00:00",
+  "validated_at": "2026-12-04T17:29:44.195Z",
+  "data_collected_at": "2026-12-03T15:01:02+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 12,
-    "verified": 12,
+    "checked": 13,
+    "verified": 13,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Roberts Wesleyan has won ten matches on 24 goals, a record built on conceding only fifteen.",
+      "text": "Roberts Wesleyan has won eleven matches on 26 goals, a record built on conceding only sixteen.",
       "checker": "team_goals+team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -81,6 +81,15 @@
       "dropped": false
     },
     {
+      "path": "findings[4]",
+      "label": "observed",
+      "text": "Sam Cipolla has eleven goals and three assists from 58 shots for Roberts Wesleyan.",
+      "checker": "player_stat",
+      "verdict": "verified",
+      "mismatches": [],
+      "dropped": false
+    },
+    {
       "path": "players_to_watch[0]",
       "label": "observed",
       "text": "Astrid Borglund — 12 G · 3 A · 37 shots",
@@ -92,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Ashley Kieblesz — 11 G · 2 A · 65 shots",
+      "text": "Sam Cipolla — 11 G · 3 A · 58 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +110,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Sam Cipolla — 10 G · 3 A · 55 shots",
+      "text": "Ashley Kieblesz — 11 G · 2 A · 65 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -110,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-30 roberts-wesleyan v redeemer",
+      "text": "2026-12-02 roberts-wesleyan v bethel",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-02 roberts-wesleyan v bethel",
+      "text": "2026-12-04 roberts-wesleyan v northwestern",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T17:05:14.522Z",
-    "generate_ms": 406692,
-    "validate_ms": 4,
-    "wall_ms": 406696,
-    "concurrency": 3
+    "started_at": "2026-12-04T17:17:14.864Z",
+    "generate_ms": 749328,
+    "validate_ms": 3,
+    "wall_ms": 749332,
+    "concurrency": 8
   }
 }

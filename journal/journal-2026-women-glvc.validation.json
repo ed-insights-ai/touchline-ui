@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "GLVC",
-  "validated_at": "2026-11-24T19:23:58.021Z",
-  "data_collected_at": "2026-11-24T14:28:24+00:00",
+  "validated_at": "2026-12-04T17:23:48.301Z",
+  "data_collected_at": "2026-12-04T14:28:48+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Missouri-St. Louis reaches eighteen wins with thirteen goals conceded all season, and faces Franklin Pierce next.",
-      "checker": "team_goals+team_record",
+      "text": "Missouri-St. Louis is the last side still playing, taking 55 goals scored and thirteen conceded against Dallas Baptist.",
+      "checker": "team_goals",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -119,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 missouri-st-louis v pittsburg-state",
+      "text": "2026-12-03 missouri-st-louis v franklin-pierce",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -128,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-03 franklin-pierce v missouri-st-louis",
+      "text": "2026-12-05 dallas-baptist v missouri-st-louis",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:22:14.479Z",
-    "generate_ms": 103537,
-    "validate_ms": 4,
-    "wall_ms": 103541,
-    "concurrency": 4
+    "started_at": "2026-12-04T17:17:14.841Z",
+    "generate_ms": 393456,
+    "validate_ms": 3,
+    "wall_ms": 393460,
+    "concurrency": 8
   }
 }

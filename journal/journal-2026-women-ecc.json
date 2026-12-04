@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "ECC",
-  "generated_at": "2026-12-01T15:05:00+00:00",
-  "data_collected_at": "2026-12-01T15:00:31+00:00",
+  "generated_at": "2026-12-03T15:05:00+00:00",
+  "data_collected_at": "2026-12-03T15:01:02+00:00",
   "headline": "Mercy scores its way to the top of the table",
   "dek": "Mercy has scored 42 goals this season, more than any other program, and conceded seventeen while losing only three times. Twelve different players have put their names on the scoresheet.",
   "lede_basis": {
@@ -28,7 +28,6 @@
     ]
   },
   "lede_updated": "2026-12-01",
-  "displaced_by": "form",
   "pattern": {
     "label": "signal",
     "text": "Goals and standing run in step here: the order of the chart is, near enough, the order of the table, with Queens and Molloy the only neighbors to swap places.",
@@ -38,7 +37,7 @@
         "mercy": 42,
         "molloy": 30,
         "queens": 27,
-        "roberts-wesleyan": 24,
+        "roberts-wesleyan": 26,
         "d-youville": 18,
         "daemen": 18,
         "staten-island": 9,
@@ -85,14 +84,14 @@
     },
     {
       "label": "observed",
-      "text": "Roberts Wesleyan has won ten matches on 24 goals, a record built on conceding only fifteen.",
+      "text": "Roberts Wesleyan has won eleven matches on 26 goals, a record built on conceding only sixteen.",
       "basis": {
         "programme": "roberts-wesleyan",
-        "wins": 10,
+        "wins": 11,
         "draws": 6,
         "losses": 4,
-        "gf": 24,
-        "ga": 15
+        "gf": 26,
+        "ga": 16
       }
     },
     {
@@ -119,6 +118,18 @@
         "assists": 3,
         "shots": 37
       }
+    },
+    {
+      "label": "observed",
+      "text": "Sam Cipolla has eleven goals and three assists from 58 shots for Roberts Wesleyan.",
+      "basis": {
+        "source": "stats",
+        "player": "Sam Cipolla",
+        "programme": "roberts-wesleyan",
+        "goals": 11,
+        "assists": 3,
+        "shots": 58
+      }
     }
   ],
   "players_to_watch": [
@@ -130,32 +141,32 @@
       "line": "12 G · 3 A · 37 shots"
     },
     {
+      "player": "Sam Cipolla",
+      "programme": "roberts-wesleyan",
+      "position": "FWD",
+      "class": "JR",
+      "line": "11 G · 3 A · 58 shots"
+    },
+    {
       "player": "Ashley Kieblesz",
       "programme": "queens",
       "position": "MID",
       "class": "SR",
       "line": "11 G · 2 A · 65 shots"
-    },
-    {
-      "player": "Sam Cipolla",
-      "programme": "roberts-wesleyan",
-      "position": "FWD",
-      "class": "JR",
-      "line": "10 G · 3 A · 55 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-30 roberts-wesleyan v redeemer",
-      "line": "Roberts Wesleyan answered its defeat at Mercy with its biggest win of the season."
+      "fixture_ref": "2026-12-02 roberts-wesleyan v bethel",
+      "line": "The win drew Roberts Wesleyan level with Mercy for the most victories in the conference."
     },
     "next_match": {
-      "fixture_ref": "2026-12-02 roberts-wesleyan v bethel",
-      "line": "Roberts Wesleyan enters the final match of the conference season unbeaten at home."
+      "fixture_ref": "2026-12-04 roberts-wesleyan v northwestern",
+      "line": "Roberts Wesleyan enters the final match of the season unbeaten at home."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T17:12:01.218Z"
+    "validated_at": "2026-12-04T17:29:44.195Z"
   }
 }

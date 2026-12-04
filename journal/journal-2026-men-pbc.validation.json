@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "PBC",
-  "validated_at": "2026-12-02T16:02:54.089Z",
-  "data_collected_at": "2026-12-01T14:31:29+00:00",
+  "validated_at": "2026-12-04T16:04:42.959Z",
+  "data_collected_at": "2026-12-04T14:27:44+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Twelve different players have scored Flagler's 52 goals, spreading the conference's leading attack across the roster rather than leaning on a single scorer.",
+      "text": "Twelve different players scored Flagler's 53 goals, spreading the conference's leading attack across the roster rather than leaning on a single scorer.",
       "checker": "distinct_scorers+team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Finn Weigelt has reached twelve goals as Flagler stands as the conference's last program still playing.",
-      "checker": "player_stat",
+      "text": "Programs finished with eighteen wins, ten draws, and eleven losses outside the conference, scoring 77 goals and conceding 65.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "derived",
-      "text": "Finn Weigelt has scored twelve of Flagler's 52 goals from 41 shots.",
+      "text": "Finn Weigelt has scored twelve of Flagler's 53 goals from 42 shots.",
       "checker": "player_stat+team_goals",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Finn Weigelt — 12 G · 1 A · 41 shots",
+      "text": "Finn Weigelt — 12 G · 1 A · 42 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +119,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-23 flagler v emory-henry",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-12-03 flagler v fort-hays-state",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T15:56:17.738Z",
-    "generate_ms": 396345,
-    "validate_ms": 5,
-    "wall_ms": 396350,
-    "concurrency": 3
+    "started_at": "2026-12-04T15:53:30.204Z",
+    "generate_ms": 672751,
+    "validate_ms": 4,
+    "wall_ms": 672755,
+    "concurrency": 5
   }
 }

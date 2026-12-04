@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "GAC",
-  "validated_at": "2026-11-25T15:59:41.182Z",
-  "data_collected_at": "2026-11-25T14:25:36+00:00",
+  "validated_at": "2026-12-04T16:25:36.583Z",
+  "data_collected_at": "2026-12-04T14:26:19+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Fort Hays State holds eighteen wins, three draws, and two losses as its season continues.",
-      "checker": "team_record",
+      "text": "Fort Hays State has scored 54 goals and conceded thirteen, the only side still playing.",
+      "checker": "team_goals",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -83,7 +83,7 @@
     {
       "path": "findings[4]",
       "label": "observed",
-      "text": "Payton Roehrich has made 58 saves and conceded nine goals for Fort Hays State.",
+      "text": "Payton Roehrich has made 59 saves and conceded ten goals for Fort Hays State.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Juan Linares — 11 G · 10 A · 40 shots",
+      "text": "Juan Linares — 11 G · 10 A · 41 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Len Valkema — 13 G · 4 A · 50 shots",
+      "text": "Len Valkema — 13 G · 4 A · 51 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 lincoln v fort-hays-state",
+      "text": "2026-12-03 fort-hays-state v flagler",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -128,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-03 flagler v fort-hays-state",
+      "text": "2026-12-05 fort-hays-state v cal-state-san-bernardino",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-25T15:53:56.124Z",
-    "generate_ms": 345055,
-    "validate_ms": 3,
-    "wall_ms": 345058,
-    "concurrency": 7
+    "started_at": "2026-12-04T15:53:30.171Z",
+    "generate_ms": 1926409,
+    "validate_ms": 2,
+    "wall_ms": 1926412,
+    "concurrency": 5
   }
 }

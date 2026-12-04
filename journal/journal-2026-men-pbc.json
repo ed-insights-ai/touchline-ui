@@ -3,19 +3,19 @@
   "season": 2026,
   "gender": "men",
   "conference": "PBC",
-  "generated_at": "2026-12-01T14:35:00+00:00",
-  "data_collected_at": "2026-12-01T14:31:29+00:00",
-  "headline": "Flagler takes the scoring lead into Fort Hays State",
-  "dek": "Flagler beat Emory & Henry after drawing Francis Marion, leaving the program as the conference's lone side still playing. Sixteen wins, five draws, and one loss carry Flagler into Fort Hays State, backed by 52 goals scored against 24 conceded.",
+  "generated_at": "2026-12-04T14:30:00+00:00",
+  "data_collected_at": "2026-12-04T14:27:44+00:00",
+  "headline": "Flagler closes the season with one defeat",
+  "dek": "Flagler drew Fort Hays State in the conference's final scheduled match, finishing with sixteen wins and six draws beside a September loss at Florida Southern. No other program in the conference matched that win total, built on 53 goals scored and 25 conceded.",
   "lede_basis": {
     "programme": "flagler",
     "wins": 16,
-    "draws": 5,
+    "draws": 6,
     "losses": 1,
-    "gf": 52,
-    "ga": 24,
+    "gf": 53,
+    "ga": 25,
     "comparative": "greater_than_each",
-    "metric": "gf",
+    "metric": "wins",
     "of": [
       "clayton-state",
       "georgia-southwestern",
@@ -25,14 +25,15 @@
       "usc-aiken"
     ]
   },
-  "lede_updated": "2026-11-24",
+  "lede_updated": "2026-12-04",
+  "displaced_by": "Flagler drew Fort Hays State and no upcoming matches remain on the schedule",
   "pattern": {
     "label": "derived",
-    "text": "Twelve different players have scored Flagler's 52 goals, spreading the conference's leading attack across the roster rather than leaning on a single scorer.",
+    "text": "Twelve different players scored Flagler's 53 goals, spreading the conference's leading attack across the roster rather than leaning on a single scorer.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "flagler": 52,
+        "flagler": 53,
         "north-georgia": 48,
         "clayton-state": 40,
         "middle-georgia-state": 29,
@@ -44,8 +45,8 @@
     },
     "basis": {
       "programme": "flagler",
-      "gf": 52,
-      "ga": 24,
+      "gf": 53,
+      "ga": 25,
       "distinct_scorers_min": 12,
       "comparative": "greater_than_each",
       "metric": "gf",
@@ -60,14 +61,16 @@
     }
   },
   "wire": {
-    "line": "Finn Weigelt has reached twelve goals as Flagler stands as the conference's last program still playing.",
+    "line": "Programs finished with eighteen wins, ten draws, and eleven losses outside the conference, scoring 77 goals and conceding 65.",
     "basis": {
-      "source": "stats",
-      "player": "Finn Weigelt",
-      "programme": "flagler",
-      "goals": 12
+      "derived_from": "fixtures",
+      "wins": 18,
+      "draws": 10,
+      "losses": 11,
+      "gf": 77,
+      "ga": 65
     },
-    "updated": "2026-11-24"
+    "updated": "2026-12-04"
   },
   "findings": [
     {
@@ -100,15 +103,15 @@
     },
     {
       "label": "derived",
-      "text": "Finn Weigelt has scored twelve of Flagler's 52 goals from 41 shots.",
+      "text": "Finn Weigelt has scored twelve of Flagler's 53 goals from 42 shots.",
       "basis": {
         "source": "stats",
         "player": "Finn Weigelt",
         "programme": "flagler",
         "goals": 12,
-        "shots": 41,
-        "gf": 52,
-        "ga": 24
+        "shots": 42,
+        "gf": 53,
+        "ga": 25
       }
     },
     {
@@ -151,7 +154,7 @@
       "programme": "flagler",
       "position": "FWD",
       "class": "SR",
-      "line": "12 G · 1 A · 41 shots"
+      "line": "12 G · 1 A · 42 shots"
     },
     {
       "player": "Arttu Leivonen",
@@ -163,16 +166,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-23 flagler v emory-henry",
-      "line": "Flagler has gone unbeaten since its September defeat at Florida Southern."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-03 flagler v fort-hays-state",
-      "line": "Flagler has not lost a home match all season."
+      "line": "Flagler finished the season unbeaten at home and without a defeat since September."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T16:02:54.089Z"
+    "validated_at": "2026-12-04T16:04:42.959Z"
   }
 }

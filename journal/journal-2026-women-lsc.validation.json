@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "LSC",
-  "validated_at": "2026-11-24T19:23:39.985Z",
-  "data_collected_at": "2026-11-23T16:26:10+00:00",
+  "validated_at": "2026-12-04T17:23:44.584Z",
+  "data_collected_at": "2026-12-04T14:29:18+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -44,8 +44,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Dallas Baptist stands unbeaten at twenty wins and two draws, the only Lone Star program still playing.",
-      "checker": "team_record",
+      "text": "Dallas Baptist brings 73 goals and ten conceded into its match against Missouri-St. Louis, the Lone Star's final side.",
+      "checker": "team_goals",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -71,7 +71,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Ashley Washburn has nineteen assists for Dallas Baptist.",
+      "text": "Ashley Washburn has twenty assists for Dallas Baptist.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -98,7 +98,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Ashley Washburn — 14 G · 19 A · 92 shots",
+      "text": "Ashley Washburn — 14 G · 20 A · 94 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -125,7 +125,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 western-washington v dallas-baptist",
+      "text": "2026-12-03 dallas-baptist v north-georgia",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -134,7 +134,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-03 dallas-baptist v north-georgia",
+      "text": "2026-12-05 dallas-baptist v missouri-st-louis",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -142,10 +142,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-24T19:22:14.454Z",
-    "generate_ms": 85522,
-    "validate_ms": 8,
-    "wall_ms": 85531,
-    "concurrency": 4
+    "started_at": "2026-12-04T17:17:14.821Z",
+    "generate_ms": 389754,
+    "validate_ms": 9,
+    "wall_ms": 389764,
+    "concurrency": 8
   }
 }

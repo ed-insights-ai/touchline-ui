@@ -3,20 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "MEC",
-  "generated_at": "2026-11-25T14:30:00+00:00",
-  "data_collected_at": "2026-11-25T14:26:26+00:00",
-  "headline": "Charleston extends its season against Cal State San Bernardino",
-  "dek": "Charleston heads to Cal State San Bernardino after shutting out Davis & Elkins in its previous outing. The conference leader brings nineteen wins, one draw, and two losses into the road trip, having scored 60 goals against fourteen conceded.",
+  "generated_at": "2026-12-04T14:30:00+00:00",
+  "data_collected_at": "2026-12-04T14:27:17+00:00",
+  "headline": "Charleston closes its season with a road loss",
+  "dek": "Cal State San Bernardino shut out Charleston in the last match left on the conference calendar. The road defeat closes the MEC leader's campaign with nineteen wins, one draw, and three losses, having scored 60 goals while allowing fifteen.",
   "lede_basis": {
     "programme": "charleston",
     "wins": 19,
     "draws": 1,
-    "losses": 2,
+    "losses": 3,
     "gf": 60,
-    "ga": 14
+    "ga": 15
   },
-  "lede_updated": "2026-11-25",
-  "displaced_by": "An upcoming match at Cal State San Bernardino was added to Charleston's schedule, making the previous dek's claim that the calendar had ended untrue.",
+  "lede_updated": "2026-12-04",
+  "displaced_by": "Charleston lost at Cal State San Bernardino, closing the conference calendar and updating its season record.",
   "pattern": {
     "label": "derived",
     "text": "Charleston has scored more goals than West Liberty and Wheeling together, and seventeen different players have shared its 60; the scoring is spread, not carried.",
@@ -46,28 +46,25 @@
     }
   },
   "wire": {
-    "line": "Conference programs won 21 matches, drew twelve, and lost ten against outside opponents, scoring 69 goals and allowing 59.",
+    "line": "Charleston's loss at Cal State San Bernardino ends the MEC calendar; the conference leader finishes with 60 goals and fifteen allowed.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 21,
-      "draws": 12,
-      "losses": 10,
-      "gf": 69,
-      "ga": 59
+      "programme": "charleston",
+      "gf": 60,
+      "ga": 15
     },
-    "updated": "2026-11-24"
+    "updated": "2026-12-04"
   },
   "findings": [
     {
       "label": "observed",
-      "text": "Martin Echarren has twelve goals and four assists for Charleston from 47 shots.",
+      "text": "Martin Echarren has twelve goals and four assists for Charleston from 48 shots.",
       "basis": {
         "source": "stats",
         "player": "Martin Echarren",
         "programme": "charleston",
         "goals": 12,
         "assists": 4,
-        "shots": 47
+        "shots": 48
       }
     },
     {
@@ -123,7 +120,7 @@
       "programme": "charleston",
       "position": "FWD",
       "class": "SO",
-      "line": "12 G · 4 A · 47 shots"
+      "line": "12 G · 4 A · 48 shots"
     },
     {
       "player": "Frank Stare",
@@ -142,16 +139,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 charleston v davis-elkins",
-      "line": "It is the most Davis & Elkins has conceded in any match this season."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-03 cal-state-san-bernardino v charleston",
-      "line": "Charleston has yet to lose an away match this season."
+      "line": "Charleston had gone unbeaten on the road until this match."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-25T16:00:07.934Z"
+    "validated_at": "2026-12-04T16:17:03.437Z"
   }
 }
