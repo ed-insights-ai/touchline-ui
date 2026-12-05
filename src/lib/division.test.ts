@@ -595,7 +595,9 @@ describeFullD2("a forfeit final folds like any final, and the fold keeps the awa
   // The rib (PR #93) stores the GLVC row as final 2-2 with forfeit "home";
   // this data home still holds the row from before that fix, so the test
   // patches it to the rib's shape, and the patch is a no-op the day the
-  // re-collect lands.
+  // re-collect lands. Since the 2026-11-29 settle (d2-soccer #1, rib #201
+  // "carry forfeits across twins") the GLIAC twin carries the award too, so
+  // the plain 2-2 this ruling was measured on is now a patch of its own.
   const glvc = loadFixtures(2024, "men", "glvc");
   const gliac = loadFixtures(2024, "men", "gliac");
   const uiu = glvc.fixtures.find((f) => f.id === "sidearm:upper-iowa:9017") as Fixture;
@@ -607,8 +609,9 @@ describeFullD2("a forfeit final folds like any final, and the fold keeps the awa
     away_score: 2,
     forfeit: "home",
   };
+  const plain: Fixture = { ...rsu, forfeit: undefined };
   const home = seasonOf("glvc", { ...glvc, fixtures: [awarded] });
-  const peer = seasonOf("gliac", { ...gliac, fixtures: [rsu] });
+  const peer = seasonOf("gliac", { ...gliac, fixtures: [plain] });
 
   test("the rows are the ones the data home holds", () => {
     expect(uiu).toMatchObject({ date: "2024-09-05", home: "upper-iowa", away: "roosevelt" });
@@ -619,15 +622,15 @@ describeFullD2("a forfeit final folds like any final, and the fold keeps the awa
       status: "final",
       home_score: 2,
       away_score: 2,
+      forfeit: "home",
     });
-    expect(rsu.forfeit).toBeUndefined();
     expect(matchIdentity(uiu)).toBe(matchIdentity(rsu));
   });
 
   test("forfeit 2-2 beside a plain 2-2 folds to the forfeit version, undisputed, in either order", () => {
     for (const order of [
-      [sightingOf(home, awarded), sightingOf(peer, rsu)],
-      [sightingOf(peer, rsu), sightingOf(home, awarded)],
+      [sightingOf(home, awarded), sightingOf(peer, plain)],
+      [sightingOf(peer, plain), sightingOf(home, awarded)],
     ]) {
       const out = foldToMatches(order);
       expect(out).toHaveLength(1);
