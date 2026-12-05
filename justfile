@@ -79,10 +79,13 @@ default: all
 all: collect journal build publish
 
 # Where the gate's tests are. Named by path, not found by a scan: every test
-# file lives under src/ or scripts/, and a scanning `bun test` (Bun 1.3.10) in
-# some agent sessions hands spawned processes no stdout, which fails the
-# tiers' --require-clean test on a clean tree (tui bead filed 2026-11-21).
-# The paths run the same files.
+# file lives under src/ or scripts/. A scanning `bun test` (Bun 1.3.10 and
+# 1.3.13) walks the whole tree, and past roughly 10,000 directories it hands
+# every process a test spawns a broken stdout: /bin/echo exits 1, git prints
+# nothing, and the tiers' --require-clean test fails on a clean tree. A local
+# dist/ (15,000 directories) is enough; 16,000 empty folders reproduce it
+# anywhere (tui-3kin). The paths run the same files, and `bun run test` uses
+# them too.
 test_paths := "./src ./scripts"
 
 # The tests, standing between the model-composed journal and any publish.

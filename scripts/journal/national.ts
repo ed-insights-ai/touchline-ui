@@ -15,7 +15,6 @@
 import {
   boxScoreGaps,
   canonicalFixtureRef,
-  conferenceOpensOn,
   DISPUTED_MARK,
   FORFEIT_MARK,
   formOf,
