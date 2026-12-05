@@ -171,6 +171,7 @@ describe("the season page's middle, by the numbers", () => {
     expect(page).not.toContain("story-dots");
     expect(page).not.toContain("seasonWindow");
     const spine = readFileSync(join(root, "components/SeasonSpine.astro"), "utf8");
+    // biome-ignore lint/suspicious/noTemplateCurlyInString: matches the component's source text
     expect(spine).toContain("`TODAY · WEEK ${window.weekIndex} OF ${window.weekCount}`");
     expect(spine).toContain(">{todayFlag}</div>");
     // Two flags take two rows, so a long TODAY never overprints LEAGUE OPENS.
@@ -201,6 +202,7 @@ describe("the season page's middle, by the numbers", () => {
     );
     expect(docket).toContain(".wk-league::before");
     expect(docket).toContain("background: var(--accent);");
+    // biome-ignore lint/suspicious/noTemplateCurlyInString: matches the component's source text
     expect(docket).toContain("` · ${week.leagueMatches} LEAGUE`");
     expect(docket).toContain('<span class="vh">League match. </span>');
   });

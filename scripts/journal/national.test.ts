@@ -18,6 +18,7 @@ import { describe, expect, test } from "bun:test";
 import { hasScore, isScored, type Season } from "../../src/lib/derive.ts";
 import { allSightings, divisionCounts, foldToMatches } from "../../src/lib/division.ts";
 import { spansConferences } from "../../src/lib/fixtures/facts.ts";
+import { daysBetween } from "../../src/lib/format.ts";
 import {
   homeColumns,
   homeSeasons,
@@ -26,7 +27,6 @@ import {
   nationalLede,
 } from "../../src/lib/home.ts";
 import { editorial, loadJournal } from "../../src/lib/journal.ts";
-import { daysBetween } from "../../src/lib/format.ts";
 import {
   buildNationalBrief,
   FIXTURE_WINDOW_DAYS,

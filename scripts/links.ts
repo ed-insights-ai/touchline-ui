@@ -63,7 +63,7 @@ for (const page of pages) {
   for (const [pattern, kind] of REFS) {
     for (const m of html.matchAll(pattern)) {
       const url = (m[1] ?? "").trim();
-      if (!url || !url.startsWith("/")) continue;
+      if (!url.startsWith("/")) continue;
       checked++;
       if (!served.has(url)) broken.push({ page: where, url, kind });
     }

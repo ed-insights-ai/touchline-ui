@@ -68,6 +68,10 @@ claim only this page can make; spend it.
 "conference_opens" MUST NAME ITS CONFERENCE. There are three conferences and
 three opening dates, and the page prints all three.`;
 
+/** Where NATIONAL_SURFACES takes the strip's cells; the prompt fills it per run. */
+// biome-ignore lint/suspicious/noTemplateCurlyInString: a literal slot, replaced in the prompt
+const STRIP_SLOT = "${strip}";
+
 export const NATIONAL_SURFACES = `SURFACES — what this page already prints, and
 therefore what the lede may not say.
 
@@ -75,7 +79,7 @@ You are writing the two lines at the top of the national page. Directly beneath
 them, in this order, the page prints:
 
   THE STRIP        the division's own counts, drawn as figures:
-                   ${"${strip}"}
+                   ${STRIP_SLOT}
   LAST NIGHT       every result from last night, with its scoreline, one row
                    per match
   THREE CARDS      each conference's code, its full name, the date its
@@ -265,7 +269,7 @@ ${VOICE}
 
 ${NATIONAL_GRAMMAR}
 
-${NATIONAL_SURFACES.replace("${strip}", strip)}
+${NATIONAL_SURFACES.replace(STRIP_SLOT, strip)}
 
 THE THREE CARDS, exactly as they read today:
 ${cards}
