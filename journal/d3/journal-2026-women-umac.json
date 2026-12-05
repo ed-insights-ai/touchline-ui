@@ -3,29 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "UMAC",
-  "generated_at": "2026-11-26T02:50:00+00:00",
-  "data_collected_at": "2026-11-26T02:49:48+00:00",
-  "headline": "Northwestern (Minn.) runs away with UMAC scoring",
-  "dek": "Northwestern (Minn.) has scored 70 goals and conceded twelve across all matches, compiling thirteen wins, two draws, and three losses while outscoring Martin Luther and Crown combined. UW-Superior still leads the conference table without a league defeat after winning their November meeting.",
+  "generated_at": "2026-12-05T14:32:00+00:00",
+  "data_collected_at": "2026-12-05T14:31:28+00:00",
+  "headline": "Northwestern (Minn.) closes the UMAC season with a loss",
+  "dek": "Northwestern (Minn.) closed the UMAC schedule with an overall record of fourteen wins, three draws, and four losses, scoring 75 goals while conceding 21 across all matches. Despite that attacking output, UW-Superior remained unbeaten in league play to finish atop the conference table.",
   "lede_basis": {
     "programme": "northwestern-mn",
-    "wins": 13,
-    "draws": 2,
-    "losses": 3,
-    "gf": 70,
-    "ga": 12,
-    "comparative": "greater_than_sum",
-    "metric": "gf",
-    "of": ["martin-luther", "crown"]
+    "wins": 14,
+    "draws": 3,
+    "losses": 4,
+    "gf": 75,
+    "ga": 21
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-05",
+  "displaced_by": "Northwestern (Minn.) completed its December schedule, updating its season record and closing UMAC play",
   "pattern": {
     "label": "derived",
     "text": "Scoring in the conference splits sharply between the top tier and the rest: UW-Superior's 47 goals alone exceed the combined output of Bethany Lutheran, North Central (Minn.), and Minnesota Morris.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "northwestern-mn": 70,
+        "northwestern-mn": 75,
         "uw-superior": 47,
         "martin-luther": 31,
         "crown": 25,
@@ -52,6 +50,18 @@
     "updated": "2026-11-26"
   },
   "findings": [
+    {
+      "label": "observed",
+      "text": "Northwestern (Minn.) sophomore midfielder Marie Kendall finished with 28 goals and eleven assists on 223 shots.",
+      "basis": {
+        "source": "stats",
+        "player": "Marie Kendall",
+        "programme": "northwestern-mn",
+        "goals": 28,
+        "assists": 11,
+        "shots": 223
+      }
+    },
     {
       "label": "observed",
       "text": "Crown goalkeeper Rachel Fuller has recorded 157 saves against 40 goals conceded, posting a 0.797 save percentage with five shutouts.",
@@ -108,14 +118,14 @@
       "programme": "northwestern-mn",
       "position": "MID",
       "class": "SO",
-      "line": "27 G · 11 A · 209 shots"
+      "line": "28 G · 11 A · 223 shots"
     },
     {
       "player": "Naomi Meehan",
       "programme": "northwestern-mn",
       "position": "MID",
       "class": "JR",
-      "line": "16 G · 14 A · 107 shots"
+      "line": "18 G · 14 A · 112 shots"
     },
     {
       "player": "Niamh Larson",
@@ -127,16 +137,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-17 randall v crown",
-      "line": "Crown closed its schedule with consecutive scoreless defeats away from home."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-01 northwestern-mn v houghton",
-      "line": "Northwestern (Minn.) is the only UMAC program still playing, returning from its November defeat at UW-Superior."
+      "fixture_ref": "2026-12-04 northwestern-mn v roberts-wesleyan",
+      "line": "Northwestern (Minn.) closed the UMAC season after going unbeaten across its earlier December matches against Houghton and Warner."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T18:42:28.172Z"
+    "validated_at": "2026-12-05T22:36:55.530Z"
   }
 }

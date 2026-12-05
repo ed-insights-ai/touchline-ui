@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "SCIAC",
-  "validated_at": "2026-11-26T18:25:30.466Z",
-  "data_collected_at": "2026-11-26T02:49:23+00:00",
+  "validated_at": "2026-12-05T22:28:54.066Z",
+  "data_collected_at": "2026-12-05T14:31:11+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 12,
-    "verified": 12,
+    "checked": 13,
+    "verified": 13,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Redlands goalkeeper Nicole Immoos has made 162 saves with a 0.786 save percentage while conceding 44 goals.",
+      "text": "Azusa Pacific forward Lauren Grissom has produced seven goals and four assists on 46 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -73,6 +73,15 @@
     },
     {
       "path": "findings[3]",
+      "label": "observed",
+      "text": "Redlands goalkeeper Nicole Immoos has made 162 saves with a 0.786 save percentage while conceding 44 goals.",
+      "checker": "player_stat",
+      "verdict": "verified",
+      "mismatches": [],
+      "dropped": false
+    },
+    {
+      "path": "findings[4]",
       "label": "observed",
       "text": "Ten August matches involving Redlands, Chapman, California Lutheran, La Verne, and Whittier remain past their dates with no published result.",
       "checker": "unresolved",
@@ -110,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-15 north-central-il v california-lutheran",
+      "text": "2026-12-04 warner v azusa-pacific",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-11-30 wayland-baptist v azusa-pacific",
+      "text": "2026-12-05 roberts-wesleyan v azusa-pacific",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:23:01.205Z",
-    "generate_ms": 149259,
-    "validate_ms": 2,
-    "wall_ms": 149261,
+    "started_at": "2026-12-05T22:27:44.617Z",
+    "generate_ms": 69446,
+    "validate_ms": 3,
+    "wall_ms": 69449,
     "concurrency": 8
   }
 }

@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "CC",
-  "validated_at": "2026-11-20T12:58:20.040Z",
-  "data_collected_at": "2026-11-20T12:48:32+00:00",
+  "validated_at": "2026-12-05T21:31:35.574Z",
+  "data_collected_at": "2026-12-04T14:28:15+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 11,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "The table and the scoring agree at the top: Young Harris, Francis Marion and UNC Pembroke lead both, and the lowest of their totals is still above every other programme's.",
+      "text": "The table and the scoring agree at the top: Young Harris, Francis Marion and UNC Pembroke lead both, and the lowest of their totals is still above every other program's.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,7 +38,7 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "UNC Pembroke went unbeaten in conference play and still sit behind Young Harris.",
+      "text": "UNC Pembroke went unbeaten in conference play and still sits behind Young Harris.",
       "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "derived",
-      "text": "Breanna Herlihy has scored 13 of Ferrum's 17 goals.",
+      "text": "Breanna Herlihy has scored thirteen of Ferrum's seventeen goals.",
       "checker": "player_stat+team_goals",
       "verdict": "verified",
       "mismatches": [],
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Shorter have scored seven goals and conceded 59.",
+      "text": "Shorter has scored seven goals and conceded 59.",
       "checker": "team_goals",
       "verdict": "verified",
       "mismatches": [],
@@ -74,7 +74,7 @@
     {
       "path": "findings[3]",
       "label": "observed",
-      "text": "Tehya Dave' has provided 15 assists for Francis Marion.",
+      "text": "Tehya Dave' has provided fifteen assists for Francis Marion.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -118,10 +118,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-20T12:57:46.668Z",
-    "generate_ms": 33371,
-    "validate_ms": 2,
-    "wall_ms": 33373,
+    "started_at": "2026-12-05T21:30:43.953Z",
+    "generate_ms": 51615,
+    "validate_ms": 6,
+    "wall_ms": 51621,
     "concurrency": 4
   }
 }

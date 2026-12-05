@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "PAC12",
-  "validated_at": "2026-12-02T17:24:31.776Z",
-  "data_collected_at": "2026-12-01T14:34:18+00:00",
+  "validated_at": "2026-12-05T21:33:46.796Z",
+  "data_collected_at": "2026-12-05T14:28:58+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Oregon State's 52 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
+      "text": "Oregon State's 54 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Fourteen different players have scored for Oregon State.",
+      "text": "Fifteen different players have scored for Oregon State.",
       "checker": "distinct_scorers",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Wyatt Borso — 15 G · 1 A · 52 shots",
+      "text": "Wyatt Borso — 15 G · 2 A · 52 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-29 oregon-state v nc-state",
+      "text": "2026-12-04 indiana v oregon-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -128,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-04 indiana v oregon-state",
+      "text": "2026-12-11 smu v oregon-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T17:18:33.210Z",
-    "generate_ms": 358563,
+    "started_at": "2026-12-05T21:32:34.972Z",
+    "generate_ms": 71821,
     "validate_ms": 3,
-    "wall_ms": 358566,
+    "wall_ms": 71825,
     "concurrency": 8
   }
 }

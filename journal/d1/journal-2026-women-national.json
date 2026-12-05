@@ -2,20 +2,22 @@
   "schema": "touchline.national/1",
   "season": 2026,
   "gender": "women",
-  "generated_at": "2026-12-02T15:00:00+00:00",
+  "generated_at": "2026-12-05T15:00:00+00:00",
   "data_collected_at": "2026-11-29T14:29:47+00:00",
-  "headline": "Purdue outscores every program in the division",
-  "dek": "The Big Ten side carries 85 goals scored and 27 conceded into its match at Wake Forest. Vanderbilt and North Carolina sit nearest in the scoring table, with Purdue well clear of both.",
+  "headline": "Division programs win 82 matches against outside opponents",
+  "dek": "Across the national schedule, sides lost only three matches and drew nine against opponents outside the division. They scored 405 goals in those meetings and conceded 46.",
   "basis": {
-    "programme": "purdue",
-    "gf": 85,
-    "ga": 27
+    "derived_from": "division",
+    "wins": 82,
+    "draws": 9,
+    "losses": 3,
+    "gf": 405,
+    "ga": 46
   },
-  "fixture_ref": "2026-12-05 wake-forest v purdue",
-  "updated": "2026-12-02",
+  "updated": "2026-12-05",
   "displaced_by": "age",
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T18:07:21.076Z"
+    "validated_at": "2026-12-05T22:24:33.964Z"
   }
 }

@@ -3,13 +3,13 @@
   "season": 2026,
   "gender": "men",
   "conference": "PAC12",
-  "generated_at": "2026-12-01T15:00:00+00:00",
-  "data_collected_at": "2026-12-01T14:34:18+00:00",
-  "headline": "Oregon State stays unbeaten in NC State draw",
-  "dek": "Oregon State drew at home with NC State, stretching its unbeaten run since an October loss at Utah Valley. The result moves Oregon State to thirteen wins, five draws, and four losses across all matches, keeping it ahead of every other conference program in victories.",
+  "generated_at": "2026-12-05T15:00:00+00:00",
+  "data_collected_at": "2026-12-05T14:28:58+00:00",
+  "headline": "Oregon State shuts out Indiana on the road",
+  "dek": "The road victory at Indiana gave Oregon State fourteen wins against four losses and five draws across all matches, keeping it ahead of every other conference program in victories. Having beaten Louisville away in November and now shut out Indiana, Oregon State turns next to a trip to SMU.",
   "lede_basis": {
     "programme": "oregon-state",
-    "wins": 13,
+    "wins": 14,
     "draws": 5,
     "losses": 4,
     "comparative": "greater_than_each",
@@ -23,14 +23,15 @@
       "uc-san-diego"
     ]
   },
-  "lede_updated": "2026-11-30",
+  "lede_updated": "2026-12-05",
+  "displaced_by": "Oregon State won away at Indiana to reach fourteen wins, displacing the standing NC State draw lede.",
   "pattern": {
     "label": "derived",
-    "text": "Oregon State's 52 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
+    "text": "Oregon State's 54 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "oregon-state": 52,
+        "oregon-state": 54,
         "california-baptist": 33,
         "san-diego-state": 29,
         "uc-san-diego": 29,
@@ -52,7 +53,7 @@
         "uc-riverside",
         "uc-san-diego"
       ],
-      "gf": 52
+      "gf": 54
     }
   },
   "wire": {
@@ -97,10 +98,10 @@
     },
     {
       "label": "observed",
-      "text": "Fourteen different players have scored for Oregon State.",
+      "text": "Fifteen different players have scored for Oregon State.",
       "basis": {
         "programme": "oregon-state",
-        "distinct_scorers_min": 14
+        "distinct_scorers_min": 15
       }
     },
     {
@@ -130,7 +131,7 @@
       "programme": "oregon-state",
       "position": "FWD",
       "class": "SR",
-      "line": "15 G · 1 A · 52 shots"
+      "line": "15 G · 2 A · 52 shots"
     },
     {
       "player": "Blake D'Agostino",
@@ -149,16 +150,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-29 oregon-state v nc-state",
-      "line": "The draw ended Oregon State's home winning run since October while keeping it unbeaten since its defeat at Utah Valley."
+      "fixture_ref": "2026-12-04 indiana v oregon-state",
+      "line": "Oregon State extended its unbeaten run since October and earned consecutive away shutouts after winning at Louisville."
     },
     "next_match": {
-      "fixture_ref": "2026-12-04 indiana v oregon-state",
-      "line": "Indiana beat Cal Poly at home in September; Oregon State won its previous away match at Louisville."
+      "fixture_ref": "2026-12-11 smu v oregon-state",
+      "line": "SMU has yet to face a conference opponent this season; Oregon State arrives unbeaten since its October loss at Utah Valley."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T17:24:31.776Z"
+    "validated_at": "2026-12-05T21:33:46.796Z"
   }
 }

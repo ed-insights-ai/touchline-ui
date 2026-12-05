@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "MACC",
-  "validated_at": "2026-11-26T18:07:13.651Z",
-  "data_collected_at": "2026-11-26T02:47:43+00:00",
+  "validated_at": "2026-12-05T22:33:39.871Z",
+  "data_collected_at": "2026-12-05T14:30:08+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Against non-conference opponents, league programs posted 40 wins, eleven draws, and 41 losses, scoring 130 goals and conceding 120.",
-      "checker": "outside_record",
+      "text": "York (Pa.) finished with thirteen wins, five draws, and two losses as the conference's season came to a close.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -47,8 +47,8 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "York (Pa.) finished with thirteen wins, five draws, and two losses, scoring 39 goals and conceding fourteen across the season.",
-      "checker": "team_goals+team_record",
+      "text": "Messiah midfielder Addi Martin finished with 21 goals and nine assists on 117 shots.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Messiah midfielder Addi Martin has recorded 21 goals and nine assists on 116 shots.",
+      "text": "Messiah forward Hannah Lashley recorded fifteen assists alongside four goals on 64 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Addi Martin — 21 G · 9 A · 116 shots",
+      "text": "Addi Martin — 21 G · 9 A · 117 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Alayna Williams — 15 G · 9 A · 69 shots",
+      "text": "Alayna Williams — 16 G · 9 A · 71 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,16 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 messiah v vassar",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-12-03 washu v messiah",
+      "text": "2026-12-03 messiah v washu",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T18:04:28.980Z",
-    "generate_ms": 164668,
-    "validate_ms": 2,
-    "wall_ms": 164671,
+    "started_at": "2026-12-05T22:27:06.503Z",
+    "generate_ms": 393364,
+    "validate_ms": 3,
+    "wall_ms": 393367,
     "concurrency": 8
   }
 }

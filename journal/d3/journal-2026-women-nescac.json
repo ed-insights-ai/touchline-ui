@@ -3,19 +3,20 @@
   "season": 2026,
   "gender": "women",
   "conference": "NESCAC",
-  "generated_at": "2026-11-27T15:05:00+00:00",
-  "data_collected_at": "2026-11-27T15:03:01+00:00",
-  "headline": "Middlebury carries the conference alone into December",
-  "dek": "With Williams, Tufts, Hamilton, and Colby all eliminated from postseason play, Middlebury heads into its December meeting with Calvin as the conference's sole remaining side. Across all competitions, Middlebury has earned thirteen wins against four draws and four losses, producing 38 goals while allowing eighteen.",
+  "generated_at": "2026-12-05T14:35:00+00:00",
+  "data_collected_at": "2026-12-05T14:30:38+00:00",
+  "headline": "Calvin ends Middlebury's postseason run",
+  "dek": "Middlebury's defeat against Calvin brought the NESCAC season to a close after every other conference side had already exited the postseason. Across all competitions, Middlebury finishes with thirteen wins, four draws, and five losses, having scored 39 goals while conceding 21.",
   "lede_basis": {
     "programme": "middlebury",
     "wins": 13,
     "draws": 4,
-    "losses": 4,
-    "gf": 38,
-    "ga": 18
+    "losses": 5,
+    "gf": 39,
+    "ga": 21
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-05",
+  "displaced_by": "Middlebury's December 3 loss to Calvin ended the conference's postseason.",
   "pattern": {
     "label": "derived",
     "text": "Scoring separates cleanly at the top and bottom of the conference: Tufts's 51 goals exceed the combined output of Bowdoin and Trinity (Conn.), while the middle of the league clusters tightly behind the leaders.",
@@ -26,7 +27,7 @@
         "williams": 44,
         "wesleyan-ct": 43,
         "hamilton": 39,
-        "middlebury": 38,
+        "middlebury": 39,
         "colby": 35,
         "amherst": 33,
         "bates": 32,
@@ -46,16 +47,16 @@
     }
   },
   "wire": {
-    "line": "Williams has allowed just nine goals while winning fifteen matches, yet Middlebury is the last conference side still playing.",
+    "line": "Middlebury's exit ends a season of 52 wins, six draws, and nine losses outside the league, scoring 200 goals and allowing 41.",
     "basis": {
-      "programme": "williams",
-      "wins": 15,
-      "draws": 1,
-      "losses": 3,
-      "gf": 44,
-      "ga": 9
+      "derived_from": "fixtures",
+      "wins": 52,
+      "draws": 6,
+      "losses": 9,
+      "gf": 200,
+      "ga": 41
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-05"
   },
   "findings": [
     {
@@ -103,6 +104,18 @@
         "gf": 51,
         "ga": 13
       }
+    },
+    {
+      "label": "observed",
+      "text": "Middlebury defender Mariana Rode finished the season with nine goals and one assist on 56 shots.",
+      "basis": {
+        "source": "stats",
+        "player": "Mariana Rode",
+        "programme": "middlebury",
+        "goals": 9,
+        "assists": 1,
+        "shots": 56
+      }
     }
   ],
   "players_to_watch": [
@@ -125,21 +138,17 @@
       "programme": "middlebury",
       "position": "DEF",
       "class": "SO",
-      "line": "9 G · 1 A · 54 shots"
+      "line": "9 G · 1 A · 56 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 middlebury v swarthmore",
-      "line": "The victory extended Middlebury's postseason winning streak and kept the conference's last remaining team alive."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-03 middlebury v calvin",
-      "line": "Middlebury carries an active winning streak into December as the sole NESCAC program still playing."
+      "line": "The defeat ended Middlebury's postseason winning streak and closed out the NESCAC season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-29T18:14:34.839Z"
+    "validated_at": "2026-12-05T22:28:11.050Z"
   }
 }

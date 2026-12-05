@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "ACC",
-  "validated_at": "2026-12-02T17:28:08.500Z",
-  "data_collected_at": "2026-12-01T14:30:44+00:00",
+  "validated_at": "2026-12-05T21:34:04.395Z",
+  "data_collected_at": "2026-12-05T14:25:11+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "SMU has scored 55 goals, more than Pitt and Notre Dame combined, while allowing only ten.",
+      "text": "SMU has scored 58 goals, more than Pitt and Notre Dame combined, while allowing only eleven.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "ACC programs have won 87 non-conference matches, drawn 21, and lost 25, scoring 304 goals while conceding 132.",
-      "checker": "outside_record",
+      "text": "North Carolina forward Joschi Schelb has eighteen goals on 85 shots, while SMU heads to Oregon State for the last match.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Joschi Schelb has eighteen goals for North Carolina from 85 shots.",
+      "text": "Clemson midfielder Ransford Gyan has scored fourteen goals from 56 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-29 north-carolina v south-carolina",
+      "text": "2026-12-04 smu v south-carolina",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -128,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-04 smu v south-carolina",
+      "text": "2026-12-11 oregon-state v smu",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T17:18:33.142Z",
-    "generate_ms": 575355,
-    "validate_ms": 3,
-    "wall_ms": 575358,
+    "started_at": "2026-12-05T21:32:34.908Z",
+    "generate_ms": 89484,
+    "validate_ms": 2,
+    "wall_ms": 89487,
     "concurrency": 8
   }
 }

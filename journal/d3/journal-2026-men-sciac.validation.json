@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "SCIAC",
-  "validated_at": "2026-12-02T18:10:12.921Z",
-  "data_collected_at": "2026-12-02T14:40:29+00:00",
+  "validated_at": "2026-12-05T22:25:45.627Z",
+  "data_collected_at": "2026-12-05T14:28:58+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring splits into a runaway leader and a tightly packed field, with Azusa Pacific's 70 goals exceeding the combined totals of Redlands and California Lutheran. Most of the conference sits within a narrow band rather than matching that output.",
+      "text": "Scoring splits into a runaway leader and a tightly packed field, with Azusa Pacific's 75 goals exceeding the combined totals of La Verne and California Lutheran. Most of the conference sits within a narrow band rather than matching that output.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Member programs hold 27 wins, ten draws, and thirteen losses outside the conference, scoring 128 goals while conceding 55.",
-      "checker": "outside_record",
+      "text": "Leke Ademola has scored 29 goals and recorded five assists on 104 shots for Azusa Pacific.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -47,7 +47,7 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "Azusa Pacific forward Leke Ademola has scored 26 goals and added five assists on 94 shots.",
+      "text": "Azusa Pacific midfielder Mario Shuteriqi has recorded twelve assists and nine goals on 44 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Leke Ademola — 26 G · 5 A · 94 shots",
+      "text": "Leke Ademola — 29 G · 5 A · 104 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,16 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-01 ohio-christian v azusa-pacific",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-12-02 judson v azusa-pacific",
+      "text": "2026-12-04 southwestern-christian v azusa-pacific",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T18:07:25.351Z",
-    "generate_ms": 167568,
-    "validate_ms": 3,
-    "wall_ms": 167571,
-    "concurrency": 6
+    "started_at": "2026-12-05T22:24:38.533Z",
+    "generate_ms": 67092,
+    "validate_ms": 2,
+    "wall_ms": 67094,
+    "concurrency": 7
   }
 }

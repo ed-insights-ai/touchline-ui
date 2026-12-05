@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "validated_at": "2026-11-26T16:54:16.952Z",
-  "data_collected_at": "2026-11-26T02:44:39+00:00",
+  "validated_at": "2026-12-05T22:26:04.544Z",
+  "data_collected_at": "2026-12-05T14:28:11+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Attacking output splits sharply across the conference: Amherst has paired 48 goals with 25 conceded, outscoring Colby and Bates combined.",
+      "text": "Attacking output splits sharply across the conference: Amherst has paired 50 goals with 26 conceded, outscoring Colby and Bates combined.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Conference sides have 57 wins, ten draws, and six defeats against non-conference opponents, scoring 202 goals and conceding 51.",
-      "checker": "outside_record",
+      "text": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats and meets NYU as the lone NESCAC side still playing.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -75,7 +75,7 @@
     {
       "path": "findings[3]",
       "label": "observed",
-      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 28 shots.",
+      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 30 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -111,7 +111,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Edward Wilkey — 8 G · 1 A · 28 shots",
+      "text": "Edward Wilkey — 8 G · 1 A · 30 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -120,7 +120,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 williams v amherst",
+      "text": "2026-12-04 amherst v st-olaf",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -129,7 +129,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-04 amherst v st-olaf",
+      "text": "2026-12-06 amherst v nyu",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -137,10 +137,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T16:52:34.146Z",
-    "generate_ms": 102802,
-    "validate_ms": 3,
-    "wall_ms": 102806,
-    "concurrency": 8
+    "started_at": "2026-12-05T22:24:38.508Z",
+    "generate_ms": 86032,
+    "validate_ms": 4,
+    "wall_ms": 86036,
+    "concurrency": 7
   }
 }

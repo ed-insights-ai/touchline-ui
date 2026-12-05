@@ -3,19 +3,20 @@
   "season": 2026,
   "gender": "women",
   "conference": "SCIAC",
-  "generated_at": "2026-11-26T02:55:00+00:00",
-  "data_collected_at": "2026-11-26T02:49:23+00:00",
-  "headline": "California Lutheran sets the SCIAC pace",
-  "dek": "California Lutheran has won eighteen matches across all competitions, drawing three and losing two while scoring 59 goals and conceding fourteen. Pomona-Pitzer sits just behind at the top of the table, with the rest of the conference well off the pace. Only Azusa Pacific still has matches left on the schedule.",
+  "generated_at": "2026-12-05T14:35:00+00:00",
+  "data_collected_at": "2026-12-05T14:31:11+00:00",
+  "headline": "Azusa Pacific extends its season with late scoring run",
+  "dek": "With the rest of the SCIAC finished, Azusa Pacific has reached twelve wins, two draws, and five losses, scoring 47 goals while conceding thirteen. Victories over Wayland Baptist, Judson, and Warner have carried the program into its final scheduled match against Roberts Wesleyan.",
   "lede_basis": {
-    "programme": "california-lutheran",
-    "wins": 18,
-    "draws": 3,
-    "losses": 2,
-    "gf": 59,
-    "ga": 14
+    "programme": "azusa-pacific",
+    "wins": 12,
+    "draws": 2,
+    "losses": 5,
+    "gf": 47,
+    "ga": 13
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-05",
+  "displaced_by": "Azusa Pacific won three matches since Nov 26, reaching 47 goals ahead of its final scheduled match.",
   "pattern": {
     "label": "derived",
     "text": "Scoring across the SCIAC is sharply top-heavy: California Lutheran has 59 goals in all matches, more than Chapman, Whittier, Redlands, and Caltech combined.",
@@ -23,8 +24,8 @@
       "kind": "goals-for-by-team",
       "values": {
         "california-lutheran": 59,
+        "azusa-pacific": 47,
         "pomona-pitzer": 42,
-        "azusa-pacific": 34,
         "claremont-mudd-scripps": 32,
         "la-verne": 24,
         "occidental": 19,
@@ -82,6 +83,18 @@
     },
     {
       "label": "observed",
+      "text": "Azusa Pacific forward Lauren Grissom has produced seven goals and four assists on 46 shots.",
+      "basis": {
+        "source": "stats",
+        "player": "Lauren Grissom",
+        "programme": "azusa-pacific",
+        "goals": 7,
+        "assists": 4,
+        "shots": 46
+      }
+    },
+    {
+      "label": "observed",
       "text": "Redlands goalkeeper Nicole Immoos has made 162 saves with a 0.786 save percentage while conceding 44 goals.",
       "basis": {
         "source": "stats",
@@ -127,16 +140,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-15 north-central-il v california-lutheran",
-      "line": "The loss snapped California Lutheran's unbeaten run that had stretched since September."
+      "fixture_ref": "2026-12-04 warner v azusa-pacific",
+      "line": "Azusa Pacific extended its winning streak with back-to-back shutouts after beating Judson."
     },
     "next_match": {
-      "fixture_ref": "2026-11-30 wayland-baptist v azusa-pacific",
-      "line": "Azusa Pacific is the only SCIAC program still playing, returning from a win at Redlands."
+      "fixture_ref": "2026-12-05 roberts-wesleyan v azusa-pacific",
+      "line": "Azusa Pacific is the only SCIAC program still playing and enters on a winning streak away from home."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T18:25:30.466Z"
+    "validated_at": "2026-12-05T22:28:54.066Z"
   }
 }

@@ -3,29 +3,30 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "generated_at": "2026-11-26T02:45:00+00:00",
-  "data_collected_at": "2026-11-26T02:44:39+00:00",
-  "headline": "Amherst outscores the conference and stands alone",
-  "dek": "Amherst has scored 48 goals across all matches, more than any other NESCAC program, while conceding 25. Its eleven wins, seven draws, and four defeats have carried it past Williams and left it as the lone conference side with a match still to come.",
+  "generated_at": "2026-12-05T14:30:00+00:00",
+  "data_collected_at": "2026-12-05T14:28:11+00:00",
+  "headline": "Amherst beats St. Olaf to meet NYU",
+  "dek": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats across all matches, leaving it as the lone NESCAC program still on the schedule. Its 50 goals outscore every other conference side, even with 26 conceded along the way.",
   "lede_basis": {
     "programme": "amherst",
-    "wins": 11,
+    "wins": 12,
     "draws": 7,
     "losses": 4,
-    "gf": 48,
-    "ga": 25,
+    "gf": 50,
+    "ga": 26,
     "comparative": "greater_than_each",
     "metric": "gf",
     "of_any": 1
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-05",
+  "displaced_by": "Amherst beat St. Olaf to reach twelve wins and 50 goals, setting up a match with NYU",
   "pattern": {
     "label": "derived",
-    "text": "Attacking output splits sharply across the conference: Amherst has paired 48 goals with 25 conceded, outscoring Colby and Bates combined.",
+    "text": "Attacking output splits sharply across the conference: Amherst has paired 50 goals with 26 conceded, outscoring Colby and Bates combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "amherst": 48,
+        "amherst": 50,
         "middlebury": 42,
         "williams": 42,
         "tufts": 41,
@@ -41,24 +42,22 @@
     },
     "basis": {
       "programme": "amherst",
-      "gf": 48,
-      "ga": 25,
+      "gf": 50,
+      "ga": 26,
       "comparative": "greater_than_sum",
       "metric": "gf",
       "of": ["colby", "bates"]
     }
   },
   "wire": {
-    "line": "Conference sides have 57 wins, ten draws, and six defeats against non-conference opponents, scoring 202 goals and conceding 51.",
+    "line": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats and meets NYU as the lone NESCAC side still playing.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 57,
-      "draws": 10,
-      "losses": 6,
-      "gf": 202,
-      "ga": 51
+      "programme": "amherst",
+      "wins": 12,
+      "draws": 7,
+      "losses": 4
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-05"
   },
   "findings": [
     {
@@ -95,14 +94,14 @@
     },
     {
       "label": "observed",
-      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 28 shots.",
+      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 30 shots.",
       "basis": {
         "source": "stats",
         "player": "Edward Wilkey",
         "programme": "amherst",
         "goals": 8,
         "assists": 1,
-        "shots": 28
+        "shots": 30
       }
     },
     {
@@ -138,21 +137,21 @@
       "programme": "amherst",
       "position": "DEF",
       "class": "FR",
-      "line": "8 G · 1 A · 28 shots"
+      "line": "8 G · 1 A · 30 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 williams v amherst",
-      "line": "Amherst took the result after a loss and a draw in earlier meetings, and remains the lone NESCAC program still on the schedule."
+      "fixture_ref": "2026-12-04 amherst v st-olaf",
+      "line": "St. Olaf had already won at Tufts, while Amherst won again to remain the lone NESCAC program still on the schedule."
     },
     "next_match": {
-      "fixture_ref": "2026-12-04 amherst v st-olaf",
-      "line": "St. Olaf already won at Tufts, while Amherst enters as the conference's highest-scoring program."
+      "fixture_ref": "2026-12-06 amherst v nyu",
+      "line": "Amherst enters as the conference's highest-scoring program, unbeaten since its November defeat to Tufts."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T16:54:16.952Z"
+    "validated_at": "2026-12-05T22:26:04.544Z"
   }
 }
