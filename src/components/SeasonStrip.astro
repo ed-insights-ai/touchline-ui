@@ -209,8 +209,19 @@ const keyChips = [...new Map(cells.flatMap((c) => (c.stage ? [[c.stage.competiti
   .key-ahead { border-bottom: 2px dashed var(--outline-quiet); border-radius: 0; }
   .key-chips { display: inline-flex; }
 
+  /* Narrower than a season fits on one line, the strip wraps six to a row.
+     A run's heading can no longer sit over its own cells, which now span
+     rows, so it takes a line of its own above the strip, with no rule; the
+     cells' own NCAA chips say which they are. The `style` column span is
+     overridden here, which is why these rules carry !important. */
   @media (max-width: 1180px) {
-    .strip { flex-wrap: wrap; }
-    .cell { flex: 0 0 calc(16.66% - 6px); }
+    .strip { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .strip-has-run .cell { grid-row: auto; }
+    .strip-run {
+      grid-column: 1 / -1 !important;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+    .strip-run-label { flex: 0 1 auto; white-space: normal; text-align: right; }
   }
 </style>
