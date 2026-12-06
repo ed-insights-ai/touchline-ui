@@ -13,6 +13,9 @@ import BasisPanel from "../../components/BasisPanel.astro";
 import FormBadges from "../../components/FormBadges.astro";
 import NeutralMark from "../../components/NeutralMark.astro";
 import StageChip from "../../components/StageChip.astro";
+import ChampionCard from "../../components/ChampionCard.astro";
+import { nationalFinal } from "../../lib/crown.ts";
+import { divisionPostseason } from "../../lib/postseason-division.ts";
 import { stageChipOf } from "../../lib/stage.ts";
 import {
   boxScoreGaps,
@@ -49,6 +52,7 @@ import {
   fallbackPattern,
   isStale,
   loadJournal,
+  PHASE_DECIDED,
   seasonStrip,
 } from "../../lib/journal.ts";
 import {
@@ -182,6 +186,26 @@ const emphasis = (f: Fixture): "home" | "away" =>
       ? "home"
       : "away";
 
+// The national final, when a member played it. The kicker's phase names
+// what the season ended in: the conference holds the national champion, or
+// its runner-up, in place of the tournament it decided before. The last-match
+// card, when it is that final, is the champion card (ChampionCard.astro),
+// following this conference's own finalist's road.
+const post = divisionPostseason();
+const crowned = nationalFinal(post.ncaa);
+const finalist = crowned
+  ? names.isMember(crowned.champion)
+    ? crowned.champion
+    : names.isMember(crowned.runnerUp)
+      ? crowned.runnerUp
+      : null
+  : null;
+const crownPhase =
+  crowned && finalist ? (finalist === crowned.champion ? "NATIONAL CHAMPION" : "NATIONAL RUNNER-UP") : null;
+const kicker = crownPhase ? lede.kicker.replace(PHASE_DECIDED, crownPhase) : lede.kicker;
+const lastIsFinal =
+  crowned !== null && featuredLast !== null && featuredLast !== undefined && matchIdentity(featuredLast) === crowned.tie.identity;
+
 const lastStage = featuredLast ? stageChipOf(featuredLast) : null;
 const nextStage = featuredNext ? stageChipOf(featuredNext) : null;
 
@@ -203,7 +227,7 @@ const nextLabel = (f: Fixture): string => {
     <SiteHeader season={season} />
 
     <SeasonMasthead
-      kicker={lede.kicker}
+      kicker={kicker}
       headline={lede.headline}
       dek={lede.dek}
       stamp={lede.stamp}
@@ -221,7 +245,17 @@ const nextLabel = (f: Fixture): string => {
         matches folded beneath them. The analysis, By the Numbers and The
         Table, reads after the news (owner's ruling, 2026-09-01). */}
     <section class="featured">
-      {featuredLast && (
+      {crowned && lastIsFinal && (
+        <ChampionCard
+          final={crowned}
+          post={post}
+          dated
+          focus={finalist ?? undefined}
+          line={journal?.featured?.last_match?.line}
+          class="featured-wide"
+        />
+      )}
+      {featuredLast && !lastIsFinal && (
         <a class="card" href={matchHref(season.key, featuredLast.id)}>
           <div class="label card-label">
             <span>LAST MATCH · {stampDate(featuredLast.date)}</span>
@@ -355,7 +389,7 @@ const nextLabel = (f: Fixture): string => {
                       </span>
                       <i class="caret" aria-hidden="true"></i>
                     </summary>
-                    <BasisPanel basis={pattern.basis} resolveName={(slug) => names.name(slug)} />
+                    <BasisPanel basis={"basis" in pattern ? pattern.basis : undefined} resolveName={(slug) => names.name(slug)} />
                   </details>
                 </figcaption>
               </figure>
@@ -576,6 +610,9 @@ const nextLabel = (f: Fixture): string => {
   /* ── The table ──────────────────────────────────────────────────────────── */
 
   /* ── Featured ───────────────────────────────────────────────────────────── */
+  /* The champion card takes the row: the final is the season's last match,
+     and there is no next one beside it. */
+  .featured :global(.featured-wide) { grid-column: 1 / -1; }
   .featured {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -30,6 +30,8 @@ import {
   flagHref,
 } from "../../../lib/derive.ts";
 import { aboutTiersHref, type Fixture, type Season } from "../../../lib/derive.ts";
+import { finalGoals, finalistRole, finalPlace, nationalFinal, roadOf } from "../../../lib/crown.ts";
+import { divisionPostseason } from "../../../lib/postseason-division.ts";
 import { displayNameOf, identityLine } from "../../../lib/programmes.ts";
 import { countOrigins, originOf } from "../../../lib/origin.ts";
 import { returnedShare, tenureGrid } from "../../../lib/tenure.ts";
@@ -224,8 +226,9 @@ const openerPanel = (() => {
   // "13–3–2 regular season · 2–0 GAC tournament". A match no page placed in
   // a phase counts in the record above and in neither split, and is named.
   const split = splitOf(results);
+  // Word joiners hold a split's figures on one line: "3–\n1–1" reads as two.
   const wdl = (r: { won: number; drawn: number; lost: number }): string =>
-    `${r.won}–${r.drawn}–${r.lost}`;
+    `${r.won}–\u2060${r.drawn}–\u2060${r.lost}`;
   const n = (r: { won: number; drawn: number; lost: number }): number => r.won + r.drawn + r.lost;
   const parts =
     n(split.conference) + n(split.ncaa) > 0
@@ -259,6 +262,44 @@ const openerPanel = (() => {
 // the tiers gate says.
 const titles = titleMarks(seasonTitles(season), slug);
 
+// The national final, when this side played it (lib/crown.ts). The title
+// leaves the crest's list of marks for a line of its own above the name: the
+// season's last result outranks a badge the site awards. The champion's
+// initials tile carries the trophy wherever the crest is drawn; the
+// runner-up's line wears the outlined trophy in the quiet ink.
+const post = divisionPostseason();
+const crowned = nationalFinal(post.ncaa);
+const role = finalistRole(crowned, slug);
+const crestTitles = role ? titles.filter((t) => t.kind === "ribbon") : titles;
+const crownLine = role
+  ? `${season.fixtures.season} ${site.division} · ${role === "champion" ? "National champion" : "National runner-up"}`.toUpperCase()
+  : null;
+
+// The NCAA run in the season strip: the side's NCAA cells under one heading
+// with its record there (a shootout stays a draw, and is counted beside it),
+// when the run is two cells or more and unbroken. The final's cell carries
+// the trophy, or the runner-up's outline.
+const ncaaAt = strip.flatMap((c, i) => (c.stage?.competition === "ncaa" ? [i] : []));
+const ncaaRoad = roadOf(post.ncaa, slug);
+const ncaaRun = (() => {
+  const first = ncaaAt[0];
+  const last = ncaaAt.at(-1);
+  if (first === undefined || last === undefined || ncaaAt.length < 2) return null;
+  if (last - first + 1 !== ncaaAt.length || ncaaRoad.length === 0) return null;
+  const count = (r: "W" | "D" | "L") => ncaaRoad.filter((step) => step.result === r).length;
+  const shootouts = ncaaRoad.filter((step) => step.pens !== null).length;
+  return {
+    start: first,
+    end: last,
+    label: [
+      `NCAA CHAMPIONSHIP · ${count("W")}–${count("D")}–${count("L")}`,
+      shootouts > 0 ? `${shootouts} ${shootouts === 1 ? "SHOOTOUT" : "SHOOTOUTS"}` : null,
+    ]
+      .filter(Boolean)
+      .join(" · "),
+    title: role === "champion" ? ("trophy" as const) : role === "runner-up" ? ("runner" as const) : null,
+  };
+})();
 // The keeper is the one who kept goal (leadKeeper: most minutes), and the
 // note carries the sample the rate is over, so a reader can weigh it.
 const thousands = (n: number): string => n.toLocaleString("en-US");
@@ -311,6 +352,33 @@ const nextNote = nextMatch
       .filter(Boolean)
       .join(" ")
   : "No match inside the fortnight.";
+
+// Once the season is over for a finalist, the panel that looked ahead looks
+// back at the final: the opponent, the result and the date, the side's own
+// goals as the box score printed them, and the place.
+const theFinal =
+  !nextMatch && crowned && role
+    ? (() => {
+        const ff = crowned.tie.fixture;
+        const home = ff.home === slug;
+        const own = (home ? ff.home_score : ff.away_score) as number;
+        const other = (home ? ff.away_score : ff.home_score) as number;
+        const sh = crowned.tie.shootout;
+        const pens = sh ? ` (${home ? sh.home : sh.away}–${home ? sh.away : sh.home} pens)` : "";
+        const letter = own > other ? "W" : own < other ? "L" : "D";
+        const goals = (finalGoals(crowned.tie) ?? []).filter((g) => g.side === slug);
+        const place = finalPlace(crowned.tie).venue;
+        const scorers = goals.map((g) => (g.minute === null ? g.scorer : `${g.scorer} ${g.minute}′`)).join(", ");
+        return {
+          href: matchHref(crowned.tie.match.key, ff.id),
+          opponent: home ? ff.away : ff.home,
+          when: `NCAA FINAL · ${dowShort(ff.date)}\u00a0${shortDate(ff.date).replace(/ /g, "\u00a0")} · ${letter} ${own}–${other}${pens}`,
+          note: [scorers ? `${scorers}.` : null, place ? `${place}${place.endsWith(".") ? "" : "."}` : null]
+            .filter(Boolean)
+            .join(" "),
+        };
+      })()
+    : null;
 
 // The player sheet's MATCH BY MATCH runs over this programme's scored
 // fixtures in the fixtures file's order (player.ts, the log); each row's
@@ -414,11 +482,22 @@ const anyOpen = grid.rows.some((r) => [...r.returners, ...r.newcomers].some((sq)
     <SiteHeader season={season} currentTeam={slug} />
 
     <section class="crest">
-      <div class="crest-mark" style={`--mark-len: ${names.abbr(slug).length}`}>{names.abbr(slug)}</div>
+      <div class="crest-mark" style={`--mark-len: ${names.abbr(slug).length}`}>
+        {names.abbr(slug)}
+        {role === "champion" && (
+          <span class="crest-trophy" title="National champion"><TitleMark kind="trophy" size={14} /></span>
+        )}
+      </div>
       <div class="crest-id">
+        {crownLine && (
+          <div class:list={["crest-crown", "num", { "crest-crown-runner": role === "runner-up" }]}>
+            <TitleMark kind={role === "champion" ? "trophy" : "runner"} size={14} />
+            <span>{crownLine}</span>
+          </div>
+        )}
         <h1 class="crest-name serif">{title}</h1>
         {identity && <div class="crest-meta num">{identity}</div>}
-        {titles.map((t) => (
+        {crestTitles.map((t) => (
           <div class="crest-title"><TitleMark kind={t.kind} />{t.words}, {season.fixtures.season}</div>
         ))}{badge && (
           <div class={badge.line ? "crest-badge is-holder" : "crest-badge"}>
@@ -470,6 +549,7 @@ const anyOpen = grid.rows.some((r) => [...r.returners, ...r.newcomers].some((sq)
           stage: c.stage,
           ahead: c.fixture.status === "scheduled",
         }))}
+        run={ncaaRun}
       />
       {scheduleGap && <p class="empty schedule-gap">{scheduleGap}</p>}
     </section>
@@ -492,6 +572,16 @@ const anyOpen = grid.rows.some((r) => [...r.returners, ...r.newcomers].some((sq)
           </div>
           <div class="stat-note">{keeperNote}</div>
         </div>
+        {theFinal ? (
+        <div class="stat">
+          <div class="label">THE FINAL</div>
+          <a class="stat-figure stat-figure-sm stat-figure-name serif" href={theFinal.href}>
+            {names.name(theFinal.opponent)}
+          </a>
+          <div class="stat-when num">{theFinal.when}</div>
+          {theFinal.note && <div class="stat-note">{theFinal.note}</div>}
+        </div>
+        ) : (
         <div class="stat">
           <div class="label">NEXT UP</div>
           {nextMatch ? (
@@ -506,6 +596,7 @@ const anyOpen = grid.rows.some((r) => [...r.returners, ...r.newcomers].some((sq)
           )}
           <div class="stat-note">{nextNote}</div>
         </div>
+        )}
       </div>
     </section>
 
@@ -751,6 +842,20 @@ const anyOpen = grid.rows.some((r) => [...r.returners, ...r.newcomers].some((sq)
     flex: none; overflow: hidden;
   }
   .crest-id { display: flex; flex-direction: column; gap: 5px; }
+  /* The champion's tile wears the trophy in its corner, on the paper. */
+  .crest-mark { position: relative; }
+  .crest-trophy {
+    position: absolute; right: 5px; bottom: 5px;
+    display: flex; padding: 3px; border-radius: 50%;
+    background: var(--paper);
+  }
+  /* The title line above the name: the masthead kicker's register, the
+     accent for the champion and the quiet ink for the runner-up. */
+  .crest-crown {
+    display: flex; align-items: center; gap: 7px;
+    font-size: 11px; letter-spacing: 0.16em; font-weight: 600; color: var(--accent);
+  }
+  .crest-crown-runner { color: var(--secondary); }
   .crest-name { margin: 0; font-size: 40px; line-height: 1; }
   .crest-meta { font-size: 13px; color: var(--secondary); }
   .crest-title {

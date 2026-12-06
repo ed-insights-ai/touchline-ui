@@ -634,6 +634,42 @@ describeD2("a line that is another line with the words moved", () => {
   });
 });
 
+describeD2("a neutral-site match has no hosts", () => {
+  // The GAC journal of 2026-12-06: the national final at CPKC Stadium, and a
+  // featured line that gave it hosts.
+  const base = season.fixtures.fixtures[0];
+  const ref = base ? `${base.date} ${base.home} v ${base.away}` : "";
+  const line =
+    "The defeat snapped an unbeaten run; the hosts had not dropped a home decision since August.";
+  const onNeutral = (neutral: boolean) =>
+    ({
+      ...season,
+      fixtures: {
+        ...season.fixtures,
+        fixtures: season.fixtures.fixtures.map((f, i) => (i === 0 ? { ...f, neutral } : f)),
+      },
+    }) as typeof season;
+
+  test("a featured line giving a neutral-site match a host is dropped, and says why", () => {
+    const j = journal({ featured: { last_match: { fixture_ref: ref, line } } });
+    const { journal: out, report } = validateJournal(j, onNeutral(true), "test");
+    expect(out.featured?.last_match?.fixture_ref).toBe(ref);
+    expect(out.featured?.last_match?.line).toBeUndefined();
+    expect(report.claims.find((c) => c.checker === "neutral_site")).toMatchObject({
+      path: "featured.last_match.line",
+      verdict: "contradicted",
+      dropped: true,
+    });
+  });
+
+  test("the same line under a match with a home side stands", () => {
+    const j = journal({ featured: { last_match: { fixture_ref: ref, line } } });
+    const { journal: out, report } = validateJournal(j, onNeutral(false), "test");
+    expect(out.featured?.last_match?.line).toBe(line);
+    expect(report.claims.some((c) => c.checker === "neutral_site")).toBe(false);
+  });
+});
+
 describeD2("a disputed score is never read as a fact", () => {
   // Two conference files printing different final scores for one match
   // (division.ts foldToMatches). The site shows the home programme's figure

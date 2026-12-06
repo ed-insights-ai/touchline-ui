@@ -1,6 +1,7 @@
 // The titles a season has decided, for the marks beside a team's name: a
 // ribbon for a conference title (the regular season, the tournament, or both),
-// a trophy for the national championship. Titles are results, not tiers, so
+// a trophy for the national championship, an outlined trophy for its
+// runner-up. Titles are results, not tiers, so
 // they are drawn whether or not tiers are on.
 //
 // Nothing is decided here that the data does not decide. The regular-season
@@ -22,9 +23,15 @@ export interface Titles {
   tournament: string | null;
   /** The national champion's slug, or null. */
   national: string | null;
+  /** The national final's loser, named only beside a champion: the other
+   *  side of a decided NCAA final whose winner the records name. */
+  runnerUp: string | null;
 }
 
-export type TitleKind = "ribbon" | "trophy";
+/** A ribbon for a conference title, a trophy for the national title, and
+ *  the trophy drawn in outline, in the quiet ink, for the national final's
+ *  runner-up: an honour, visibly second, with no second accent. */
+export type TitleKind = "ribbon" | "trophy" | "runner";
 
 export interface TitleMark {
   kind: TitleKind;
@@ -67,6 +74,8 @@ export const titleMarks = (t: Titles, slug: string): TitleMark[] => {
   }
   if (t.national === slug) {
     marks.push({ kind: "trophy", words: "National champion", short: "NATIONAL CHAMPION" });
+  } else if (t.runnerUp === slug) {
+    marks.push({ kind: "runner", words: "NCAA runner-up", short: "NCAA RUNNER-UP" });
   }
   return marks;
 };

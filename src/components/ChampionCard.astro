@@ -1,0 +1,216 @@
+---
+// The national final, crowned: the champion's name and the score in the
+// headline's serif, the goals as the box score printed them, the place, and
+// the champion's road through the NCAA tournament. The home page and the
+// conference page carry it; the team page carries its own shorter panel.
+//
+// Restraint is the design: one accent (the trophy), ink for the champion,
+// the quiet ink for the runner-up, and no word the records did not support.
+// Every figure comes from the postseason fold (lib/crown.ts); a final the
+// fold does not crown never reaches this component.
+import { matchHref } from "../lib/derive.ts";
+import { dayOfMonth, dowLong, monShort } from "../lib/format.ts";
+import { finalGoals, finalPlace, type NationalFinal, roadOf } from "../lib/crown.ts";
+import type { Postseason } from "../lib/postseason.ts";
+import { site } from "../site.config.ts";
+import TitleMark from "./TitleMark.astro";
+
+interface Props {
+  final: NationalFinal;
+  post: Postseason;
+  /** The final's date beside the kicker, where no section head carries it. */
+  dated?: boolean;
+  /** Whose road the card follows: the champion's by default; a runner-up's
+   *  conference page follows its own side. */
+  focus?: string;
+  /** A line written for this match (the conference journal's featured line,
+   *  validated), printed under the place. */
+  line?: string;
+  class?: string;
+}
+const { final, post, dated = false, line, class: extra } = Astro.props;
+const tie = final.tie;
+const f = tie.fixture;
+const seasonOf = (slug: string) => post.seasonOf.get(slug) ?? tie.match.season;
+const name = (slug: string): string => seasonOf(slug).names.name(slug);
+const code = (slug: string): string | null => post.conferenceOf.get(slug) ?? null;
+const scoreOf = (slug: string): number => (slug === f.home ? f.home_score : f.away_score) as number;
+const champ = final.champion;
+const runner = final.runnerUp;
+const s = tie.shootout;
+const pens = s
+  ? { champ: champ === f.home ? s.home : s.away, runner: champ === f.home ? s.away : s.home }
+  : null;
+const goals = finalGoals(tie);
+const champGoals = goals?.filter((g) => g.side === champ) ?? [];
+const runnerGoals = goals?.filter((g) => g.side === runner) ?? [];
+const place = finalPlace(tie);
+const focus = Astro.props.focus === runner ? runner : champ;
+const road = roadOf(post.ncaa, focus);
+const roadHead = focus === champ ? "THE ROAD" : `THE ROAD · ${name(focus).toUpperCase()}`;
+const date = `${dowLong(f.date).toUpperCase()} ${monShort(f.date).toUpperCase()} ${dayOfMonth(f.date)}`;
+const goalText = (g: { scorer: string; minute: number | null }): string =>
+  g.minute === null ? g.scorer : `${g.scorer} ${g.minute}′`;
+const placeLine = [
+  place.venue,
+  place.attendance !== null ? `Attendance ${place.attendance.toLocaleString("en-US")}` : null,
+]
+  .filter(Boolean)
+  .join(" · ");
+---
+
+<article class:list={["crown", extra]}>
+  <div class="crown-kicker num">
+    <TitleMark kind="trophy" size={16} />
+    <span>NATIONAL CHAMPION · {site.division.toUpperCase()}</span>
+    {dated && <span class="crown-date">FINAL · {date}</span>}
+  </div>
+
+  <a class="crown-score hoverable" href={matchHref(tie.match.key, f.id)}>
+    <span class="crown-side crown-champ">
+      <span class="crown-name serif">{name(champ)}</span>
+      {code(champ) && <span class="crown-code num">{code(champ)}</span>}
+    </span>
+    <span class="crown-figure serif num">
+      <span class="crown-digits">{scoreOf(champ)}<span class="crown-dash">–</span>{scoreOf(runner)}</span>
+      {pens && <span class="crown-pens num">({pens.champ}–{pens.runner} pens)</span>}
+    </span>
+    <span class="crown-side crown-runner">
+      <span class="crown-name serif">{name(runner)}</span>
+      <span class="crown-code num">
+        <TitleMark kind="runner" size={11} />RUNNER-UP{code(runner) && ` · ${code(runner)}`}
+      </span>
+    </span>
+  </a>
+
+  {goals && goals.length > 0 && (
+    <div class="crown-goals">
+      <ul class="crown-goal-list" aria-label={`${name(champ)} goals`}>
+        {champGoals.map((g) => <li>{goalText(g)}</li>)}
+      </ul>
+      <ul class="crown-goal-list crown-goal-runner" aria-label={`${name(runner)} goals`}>
+        {runnerGoals.map((g) => <li>{goalText(g)}</li>)}
+      </ul>
+    </div>
+  )}
+  {placeLine && <p class="crown-place">{placeLine}</p>}
+  {line && <p class="crown-line">{line}</p>}
+
+  {road.length > 1 && (
+    <div class="crown-road">
+      <div class="crown-road-head num">{roadHead}</div>
+      <ol class="crown-road-list num">
+        {road.map((step) => (
+          <li>
+            <a class="crown-step hoverable" href={matchHref(step.tie.match.key, step.tie.fixture.id)}>
+              <span class="crown-step-round">{step.label || "—"}</span>
+              <span class:list={["crown-step-result", `crown-${step.result.toLowerCase()}`]}>{step.result}</span>
+              <span class="crown-step-score">
+                {step.for}–{step.against}
+                {step.pens && <span class="crown-step-pens"> ({step.pens.for}–{step.pens.against} pens)</span>}
+              </span>
+              <span class="crown-step-opp">{name(step.opponent)}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </div>
+  )}
+</article>
+
+<style>
+  .crown {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px 20px 16px;
+    background: var(--card);
+    border: 1px solid var(--hairline);
+    border-left: 3px solid var(--accent);
+    border-radius: 6px;
+  }
+  .crown-kicker {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .crown-date { margin-left: auto; color: var(--quiet); letter-spacing: 0.1em; }
+  .crown-score {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: 20px;
+    color: inherit;
+  }
+  .crown-side { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .crown-champ { text-align: right; align-items: flex-end; }
+  .crown-name { font-size: 28px; line-height: 1.1; }
+  .crown-champ .crown-name { color: var(--ink); font-weight: 600; }
+  .crown-runner .crown-name { color: var(--secondary); }
+  .crown-code {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    font-weight: 600;
+    color: var(--quiet);
+  }
+  .crown-figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 44px;
+    line-height: 1;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .crown-digits { display: flex; align-items: baseline; }
+  .crown-dash { padding: 0 10px; color: var(--quiet); }
+  .crown-pens { margin-top: 6px; font-family: var(--sans); font-size: 11px; color: var(--quiet); }
+  .crown-goals {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 20px;
+    font-size: 13px;
+    color: var(--secondary);
+  }
+  .crown-goal-list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 2px; text-align: right; }
+  .crown-goal-runner { text-align: left; color: var(--quiet); }
+  /* The goals sit under the two names, each side's under its own: the
+     middle column's width is the score's, so the halves meet beneath it. */
+  .crown-goals { padding: 0 calc(22px + 2ch); }
+  .crown-place { margin: 0; text-align: center; font-size: 12.5px; color: var(--quiet); }
+  .crown-line { margin: 0; text-align: center; font-size: 14px; line-height: 1.5; color: var(--secondary); }
+  .crown-road { border-top: 1px solid var(--hairline-soft); padding-top: 12px; display: flex; flex-direction: column; gap: 6px; }
+  .crown-road-head { font-size: 10px; letter-spacing: 0.16em; font-weight: 600; color: var(--quiet); }
+  .crown-road-list { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .crown-step {
+    display: inline-grid;
+    grid-template-columns: auto auto auto auto;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 12.5px;
+    color: var(--secondary);
+  }
+  .crown-step:hover { color: var(--ink); }
+  .crown-step-round { font-size: 9.5px; letter-spacing: 0.1em; font-weight: 600; color: var(--quiet); min-width: 3ch; }
+  .crown-step-result { font-weight: 600; }
+  .crown-w { color: var(--win); }
+  .crown-d { color: var(--draw); }
+  .crown-l { color: var(--loss); }
+  .crown-step-score { color: var(--ink); }
+  .crown-step-pens { color: var(--quiet); font-size: 11px; }
+  @media (max-width: 640px) {
+    .crown { padding: 16px 14px 14px; }
+    .crown-score { gap: 12px; }
+    .crown-name { font-size: 20px; }
+    .crown-figure { font-size: 32px; }
+    .crown-goals { padding: 0; gap: 12px; font-size: 12px; }
+  }
+</style>

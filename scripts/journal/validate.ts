@@ -915,6 +915,12 @@ export interface ValidationResult {
   report: ValidationReport;
 }
 
+/** The words that put one side of a match at home: the hosts, the visitors,
+ *  the home or away side. "Home" alone is left to the writer: "unbeaten at
+ *  home since August" is a claim about the season, not about this ground. */
+const SIDE_OF_A_GROUND =
+  /\b(hosts?|hosted|hosting|visitors|visiting side|the home side|the away side)\b/i;
+
 export function validateJournal(
   journal: JournalFile,
   season: Season,
@@ -1110,6 +1116,33 @@ export function validateJournal(
       ...(match.normalized ? { note: `rewritten to canonical form from "${original}"` } : {}),
     });
     if (!ok && out.featured) out.featured[key] = undefined;
+  }
+
+  // A neutral-site match has no host and no visitor. The GAC journal of
+  // 2026-12-06 said of the national final at CPKC Stadium that "the hosts
+  // had not dropped a home decision since August"; no checker read the
+  // sentence, because every figure in it was fine. A featured line that
+  // gives its own neutral-site match a host or a visitor is dropped, and the
+  // card stands on its computed figures as it does for any dropped line.
+  for (const key of ["last_match", "next_match"] as const) {
+    const feat = out.featured?.[key];
+    if (!feat?.line) continue;
+    const f = matchFixtureRef(season, feat.fixture_ref).fixture;
+    if (f?.neutral !== true) continue;
+    const word = SIDE_OF_A_GROUND.exec(feat.line);
+    if (!word) continue;
+    claims.push({
+      path: `featured.${key}.line`,
+      label: "observed",
+      text: feat.line,
+      checker: "neutral_site",
+      verdict: "contradicted",
+      mismatches: [
+        `featured.${key}.line says "${word[0]}" of a neutral-site match; neither side was at home`,
+      ],
+      dropped: true,
+    });
+    feat.line = undefined;
   }
 
   // Last, over what survived the checkers: a line that is another line with

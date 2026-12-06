@@ -106,10 +106,10 @@ const marks = (slug: string) => (tiers ? tableMarks(tiers, slug) : null);
     ) : null;
     const tiered = m ? tieredLine(m.tiered) : null;
     return live ? (
-      <a class:list={["trow", "trow-live", "hoverable", { "trow-cut": frozen && i === cutAt }]} href={teamHref(season.key, r.slug)}>
+      <a class:list={["trow", "trow-live", "hoverable", { "trow-cut": frozen && i === cutAt, "trow-crowned": titles.national === r.slug }]} href={teamHref(season.key, r.slug)}>
         <span class="tpos">{i + 1}</span>
         <span class="tname">{r.name}{shield}{titleMarks(titles, r.slug).map((t) => (
-          <span class="tchamp" title={t.words}><TitleMark kind={t.kind} /><span aria-hidden="true">{t.short}</span><span class="vh">, {t.words}</span></span>
+          <span class:list={["tchamp", { "tchamp-runner": t.kind === "runner" }]} title={t.words}><TitleMark kind={t.kind} /><span aria-hidden="true">{t.short}</span><span class="vh">, {t.words}</span></span>
         ))}</span>
         <span class="trec">{record(r)}</span>
         <span class="tpts">{r.points}</span>
@@ -163,6 +163,11 @@ const marks = (slug: string) => (tiers ? tableMarks(tiers, slug) : null);
     font-size: 9.5px; letter-spacing: 0.12em; font-weight: 600; line-height: 1.3; color: var(--ink);
   }
   .trow:hover { border-left-color: var(--accent); }
+  /* The national champion's row keeps the accent rule the hover lends any
+     row: the one row in the division that holds the season's last word. */
+  .trow.trow-crowned { border-left-color: var(--accent); }
+  /* The runner-up's words sit in the quiet ink, beside its outlined trophy. */
+  .tchamp-runner { color: var(--secondary); }
   .tpos { font-size: 11.5px; color: var(--quiet); }
   .tname { font-size: 13.5px; min-width: 0; }
   .trec { font-size: 12.5px; text-align: right; color: var(--quiet); white-space: nowrap; }

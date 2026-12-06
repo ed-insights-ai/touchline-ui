@@ -138,7 +138,7 @@ describe("the season page's middle, by the numbers", () => {
 
   test("once conference play opens, the loud line is conference record and points, the dim line all matches", () => {
     expect(table).toContain(
-      'class:list={["trow", "trow-live", "hoverable", { "trow-cut": frozen && i === cutAt }]}',
+      'class:list={["trow", "trow-live", "hoverable", { "trow-cut": frozen && i === cutAt, "trow-crowned": titles.national === r.slug }]}',
     );
     expect(table).toContain('class="tdim"');
     expect(table).toContain("all matches {record(o)}");
