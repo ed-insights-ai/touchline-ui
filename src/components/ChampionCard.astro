@@ -139,6 +139,9 @@ const placeLine = [
     font-weight: 600;
     color: var(--accent);
   }
+  /* The words keep the trophy's line and wrap beside it on a phone, rather
+     than dropping whole beneath a trophy left alone. */
+  .crown-kicker > span:not(.crown-date) { flex: 1 1 12em; min-width: 0; }
   .crown-date { margin-left: auto; color: var(--quiet); letter-spacing: 0.1em; }
   .crown-score {
     display: grid;
