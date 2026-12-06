@@ -3,19 +3,20 @@
   "season": 2026,
   "gender": "women",
   "conference": "GLVC",
-  "generated_at": "2026-12-05T14:30:00+00:00",
-  "data_collected_at": "2026-12-05T14:26:17+00:00",
-  "headline": "Missouri-St. Louis meets Dallas Baptist after Franklin Pierce draw",
-  "dek": "Keeping Franklin Pierce off the scoresheet gave Missouri-St. Louis four draws alongside eighteen wins and two losses, extending a shutout run that began against Saginaw Valley State. Having scored 55 goals while conceding thirteen across the season, the program now faces Dallas Baptist as the last GLVC side still playing.",
+  "generated_at": "2026-12-06T14:30:00+00:00",
+  "data_collected_at": "2026-12-06T14:28:10+00:00",
+  "headline": "Dallas Baptist ends the GLVC season",
+  "dek": "Missouri-St. Louis closed the conference's campaign with a defeat to Dallas Baptist that snapped a shutout run dating back to Saginaw Valley State. Even with the loss, the program finished with eighteen wins and four draws against three defeats, scoring 55 goals while conceding eighteen.",
   "lede_basis": {
     "programme": "missouri-st-louis",
     "wins": 18,
     "draws": 4,
-    "losses": 2,
+    "losses": 3,
     "gf": 55,
-    "ga": 13
+    "ga": 18
   },
-  "lede_updated": "2026-12-04",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Missouri-St. Louis lost to Dallas Baptist, ending the GLVC season",
   "pattern": {
     "label": "derived",
     "text": "Lincoln, Indianapolis, Upper Iowa and William Jewell scored fewer goals between them than McKendree did alone.",
@@ -49,13 +50,14 @@
     }
   },
   "wire": {
-    "line": "Missouri-St. Louis is the last side still playing, taking 55 goals scored and thirteen conceded against Dallas Baptist.",
+    "line": "Missouri-St. Louis fell to Dallas Baptist to close the season, finishing with eighteen wins, four draws and three losses.",
     "basis": {
       "programme": "missouri-st-louis",
-      "gf": 55,
-      "ga": 13
+      "wins": 18,
+      "draws": 4,
+      "losses": 3
     },
-    "updated": "2026-12-04"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -135,16 +137,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-03 missouri-st-louis v franklin-pierce",
-      "line": "Missouri-St. Louis extended its shutout run since the Maryville loss."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-05 dallas-baptist v missouri-st-louis",
-      "line": "Missouri-St. Louis is the only side in the conference with a match left to play."
+      "fixture_ref": "2026-12-05 missouri-st-louis v dallas-baptist",
+      "line": "The defeat ended Missouri-St. Louis's shutout run and closed the conference's season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T21:31:12.065Z"
+    "validated_at": "2026-12-06T16:10:03.128Z"
   }
 }

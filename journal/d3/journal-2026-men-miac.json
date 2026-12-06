@@ -3,19 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "MIAC",
-  "generated_at": "2026-11-26T03:10:00+00:00",
-  "data_collected_at": "2026-11-26T03:06:21+00:00",
-  "headline": "St. Olaf carries an unbeaten record into December",
-  "dek": "St. Olaf has won 21 matches and drawn four without a defeat, scoring 59 goals while conceding sixteen across the season. A road victory at Tufts kept the run alive, leaving St. Olaf as the lone MIAC program still playing as the schedule turns to Amherst.",
+  "generated_at": "2026-12-06T15:20:00+00:00",
+  "data_collected_at": "2026-12-06T15:16:45+00:00",
+  "headline": "Amherst ends St. Olaf's unbeaten season",
+  "dek": "St. Olaf closed its campaign at 21 wins and four draws against one loss after falling on the road at Amherst, leaving no MIAC program left to play. The program scored 60 goals while conceding eighteen across a season that included an unbeaten conference run.",
   "lede_basis": {
     "programme": "st-olaf",
     "wins": 21,
     "draws": 4,
-    "losses": 0,
-    "gf": 59,
-    "ga": 16
+    "losses": 1,
+    "gf": 60,
+    "ga": 18
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Amherst defeated St. Olaf on December 4, ending St. Olaf's unbeaten season and closing the MIAC schedule.",
   "pattern": {
     "label": "derived",
     "text": "Scoring across the MIAC concentrates sharply at the top: Saint John's (Minn.) alone produced 75 goals, more than St. Scholastica, Hamline, Saint Mary's (Minn.), and Concordia-Moorhead combined.",
@@ -23,7 +24,7 @@
       "kind": "goals-for-by-team",
       "values": {
         "saint-johns-mn": 75,
-        "st-olaf": 59,
+        "st-olaf": 60,
         "gustavus": 46,
         "carleton": 42,
         "augsburg": 35,
@@ -45,16 +46,14 @@
     }
   },
   "wire": {
-    "line": "MIAC programs posted 39 wins, fifteen draws, and 30 losses outside the conference, scoring 175 goals and conceding 118.",
+    "line": "St. Olaf's defeat at Amherst leaves every MIAC program with a loss and closes the conference's season.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 39,
-      "draws": 15,
-      "losses": 30,
-      "gf": 175,
-      "ga": 118
+      "programme": "st-olaf",
+      "wins": 21,
+      "draws": 4,
+      "losses": 1
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -68,13 +67,13 @@
     },
     {
       "label": "observed",
-      "text": "St. Olaf forward Jack Soares has scored thirteen goals on 44 shots, the highest goal total among the conference's published leaders.",
+      "text": "St. Olaf forward Jack Soares finished with thirteen goals on 46 shots, the highest goal total among the conference's published leaders.",
       "basis": {
         "source": "stats",
         "player": "Jack Soares",
         "programme": "st-olaf",
         "goals": 13,
-        "shots": 44
+        "shots": 46
       }
     },
     {
@@ -100,6 +99,18 @@
         "gf": 75,
         "ga": 14
       }
+    },
+    {
+      "label": "observed",
+      "text": "St. Olaf goalkeeper Beckett Carlson posted a 0.802 save percentage across 73 saves and eighteen goals conceded.",
+      "basis": {
+        "source": "stats",
+        "player": "Beckett Carlson",
+        "programme": "st-olaf",
+        "saves": 73,
+        "goals_against": 18,
+        "save_pct": 0.802
+      }
     }
   ],
   "players_to_watch": [
@@ -115,7 +126,7 @@
       "programme": "st-olaf",
       "position": "FWD",
       "class": "JR",
-      "line": "13 G · 2 A · 44 shots"
+      "line": "13 G · 2 A · 46 shots"
     },
     {
       "player": "Jacob Oliver",
@@ -127,16 +138,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-21 tufts v st-olaf",
-      "line": "St. Olaf extended its unbeaten season with a road victory to keep the MIAC's postseason run alive."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-04 amherst v st-olaf",
-      "line": "St. Olaf enters unbeaten all season and has won every match since its draw against Saint John's (Minn.)."
+      "line": "St. Olaf suffered its only defeat of the season, bringing the MIAC's postseason run to a close."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T16:59:12.194Z"
+    "validated_at": "2026-12-06T16:48:32.078Z"
   }
 }

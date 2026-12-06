@@ -3,27 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "SEC",
-  "generated_at": "2026-12-02T14:50:00+00:00",
-  "data_collected_at": "2026-12-02T14:45:52+00:00",
-  "headline": "Vanderbilt beats Florida State to reach nineteen wins",
-  "dek": "Vanderbilt carries one loss and one draw into its meeting with Baylor, the final match remaining on the SEC schedule. Its attack has produced 68 goals across the season while its defense has conceded fourteen.",
+  "generated_at": "2026-12-06T14:50:00+00:00",
+  "data_collected_at": "2026-12-06T14:44:22+00:00",
+  "headline": "Vanderbilt shuts out Baylor to close the SEC season",
+  "dek": "Vanderbilt finished its campaign with twenty wins, one draw, and one loss, producing 71 goals while conceding fourteen across all matches. With Baylor beaten, nothing remains on the conference schedule.",
   "lede_basis": {
     "programme": "vanderbilt",
-    "wins": 19,
+    "wins": 20,
     "draws": 1,
     "losses": 1,
-    "gf": 68,
+    "gf": 71,
     "ga": 14
   },
-  "lede_updated": "2026-12-02",
-  "displaced_by": "Vanderbilt beat Florida State to reach 19 wins and 68 goals, invalidating the standing dek's figures and leaving Baylor as its next opponent.",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Vanderbilt beat Baylor to reach 20 wins and 71 goals, completing the SEC schedule and invalidating the standing headline and dek.",
   "pattern": {
     "label": "observed",
     "text": "The short bars are not the soft sides: Auburn has scored 24 and conceded only six, and has drawn eight of its matches.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "vanderbilt": 68,
+        "vanderbilt": 71,
         "oklahoma": 54,
         "alabama": 50,
         "kentucky": 46,
@@ -116,7 +116,7 @@
       "programme": "vanderbilt",
       "position": "FWD",
       "class": "SR",
-      "line": "18 G · 6 A · 89 shots"
+      "line": "19 G · 6 A · 95 shots"
     },
     {
       "player": "Ireland Churchill",
@@ -128,16 +128,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-30 vanderbilt v florida-state",
-      "line": "Vanderbilt has scored in every match it has played this season."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-05 vanderbilt v baylor",
-      "line": "Baylor beat Texas A&M, Texas, and LSU earlier in the season."
+      "line": "Vanderbilt has scored in every match it has played this season."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T17:54:05.342Z"
+    "validated_at": "2026-12-06T16:27:29.841Z"
   }
 }

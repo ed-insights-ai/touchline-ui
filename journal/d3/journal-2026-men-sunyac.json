@@ -3,19 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNYAC",
-  "generated_at": "2026-11-26T03:15:00+00:00",
-  "data_collected_at": "2026-11-26T03:09:54+00:00",
-  "headline": "SUNY Cortland carries SUNYAC into December",
-  "dek": "SUNY Cortland is the sole conference side still playing, having won sixteen matches and lost only three across the season while drawing three more. Cortland has scored 46 goals and conceded twelve, following a win over Denison with an upcoming match against Carnegie Mellon.",
+  "generated_at": "2026-12-06T15:25:00+00:00",
+  "data_collected_at": "2026-12-06T15:20:22+00:00",
+  "headline": "SUNY Cortland shuts out Carnegie Mellon to reach Amherst",
+  "dek": "SUNY Cortland has reached seventeen wins against three draws and three losses, built on a defense that has allowed twelve goals while scoring 47. The sole conference program still playing has not lost since October.",
   "lede_basis": {
     "programme": "suny-cortland",
-    "wins": 16,
+    "wins": 17,
     "draws": 3,
     "losses": 3,
-    "gf": 46,
+    "gf": 47,
     "ga": 12
   },
-  "lede_updated": "2026-11-26",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "SUNY Cortland defeated Carnegie Mellon to reach seventeen wins and advance to face Amherst.",
   "pattern": {
     "label": "derived",
     "text": "Scoring across the conference is sharply stratified, with SUNY Oneonta's 50 goals surpassing the combined totals of SUNY Cobleskill, SUNY Canton, and SUNY Delhi.",
@@ -23,7 +24,7 @@
       "kind": "goals-for-by-team",
       "values": {
         "suny-oneonta": 50,
-        "suny-cortland": 46,
+        "suny-cortland": 47,
         "buffalo-state": 45,
         "plattsburgh": 40,
         "suny-potsdam": 30,
@@ -46,27 +47,26 @@
     }
   },
   "wire": {
-    "line": "Conference sides have scored 140 goals and conceded 124 outside league play despite 38 wins, seventeen draws, and 40 losses.",
+    "line": "SUNY Cortland goalkeeper Jordan Ott has recorded fifteen shutouts for the only conference program still playing.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 38,
-      "draws": 17,
-      "losses": 40,
-      "gf": 140,
-      "ga": 124
+      "source": "stats",
+      "player": "Jordan Ott",
+      "programme": "suny-cortland",
+      "shutouts": 15
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
       "label": "observed",
-      "text": "SUNY Cortland goalkeeper Jordan Ott has posted fourteen shutouts while conceding twelve goals across the season.",
+      "text": "Plattsburgh goalkeeper Matthew D'Ippolito has made 73 saves while allowing fourteen goals, posting a 0.839 save percentage.",
       "basis": {
         "source": "stats",
-        "player": "Jordan Ott",
-        "programme": "suny-cortland",
-        "shutouts": 14,
-        "goals_against": 12
+        "player": "Matthew D'Ippolito",
+        "programme": "plattsburgh",
+        "saves": 73,
+        "goals_against": 14,
+        "save_pct": 0.839
       }
     },
     {
@@ -123,16 +123,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-22 suny-cortland v denison",
-      "line": "SUNY Cortland handed Denison a defeat after Denison had beaten Plattsburgh, extending Cortland's unbeaten run since October."
+      "fixture_ref": "2026-12-04 suny-cortland v carnegie-mellon",
+      "line": "SUNY Cortland kept another shutout to extend its unbeaten run since October."
     },
     "next_match": {
-      "fixture_ref": "2026-12-04 suny-cortland v carnegie-mellon",
-      "line": "SUNY Cortland enters on a winning streak and is the only conference side with a match left on the schedule."
+      "fixture_ref": "2026-12-06 suny-cortland v amherst",
+      "line": "SUNY Cortland enters on a winning streak as the only conference program still playing."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-11-26T17:08:00.534Z"
+    "validated_at": "2026-12-06T17:00:40.511Z"
   }
 }

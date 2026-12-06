@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "women",
   "conference": "ECC",
-  "validated_at": "2026-12-04T17:29:44.195Z",
-  "data_collected_at": "2026-12-03T15:01:02+00:00",
+  "validated_at": "2026-12-06T16:13:28.777Z",
+  "data_collected_at": "2026-12-06T14:59:48+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "signal",
-      "text": "Goals and standing run in step here: the order of the chart is, near enough, the order of the table, with Queens and Molloy the only neighbors to swap places.",
+      "text": "Goals match the table at the bottom, while the chase behind Mercy runs in reverse: Roberts Wesleyan outscored both Molloy and Queens despite finishing below them in conference play.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -56,8 +56,8 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Roberts Wesleyan has won eleven matches on 26 goals, a record built on conceding only sixteen.",
-      "checker": "team_goals+team_record",
+      "text": "Roberts Wesleyan finishes with twelve wins, more than any other program in the conference, scoring 31 goals while conceding seventeen.",
+      "checker": "team_goals+team_record+comparative",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -83,7 +83,7 @@
     {
       "path": "findings[4]",
       "label": "observed",
-      "text": "Sam Cipolla has eleven goals and three assists from 58 shots for Roberts Wesleyan.",
+      "text": "Sam Cipolla has eleven goals and three assists from 67 shots for Roberts Wesleyan.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Sam Cipolla — 11 G · 3 A · 58 shots",
+      "text": "Sam Cipolla — 11 G · 3 A · 67 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,16 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-02 roberts-wesleyan v bethel",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-12-04 roberts-wesleyan v northwestern",
+      "text": "2026-12-05 roberts-wesleyan v azusa-pacific",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-04T17:17:14.864Z",
-    "generate_ms": 749328,
+    "started_at": "2026-12-06T16:08:41.614Z",
+    "generate_ms": 287160,
     "validate_ms": 3,
-    "wall_ms": 749332,
-    "concurrency": 8
+    "wall_ms": 287163,
+    "concurrency": 3
   }
 }

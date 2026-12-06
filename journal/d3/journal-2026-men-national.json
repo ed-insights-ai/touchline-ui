@@ -2,21 +2,20 @@
   "schema": "touchline.national/1",
   "season": 2026,
   "gender": "men",
-  "generated_at": "2026-12-05T15:00:00+00:00",
+  "generated_at": "2026-12-06T16:00:00+00:00",
   "data_collected_at": "2026-12-01T14:34:08+00:00",
-  "headline": "Amherst ends St. Olaf's unbeaten run",
-  "dek": "The MIAC program had compiled 21 wins and four draws without a defeat before falling to the NESCAC side. The result sends Amherst into a meeting with NYU, while SUNY Cortland's match against Carnegie Mellon remained without a result.",
+  "headline": "UW-Superior outscores every other program in the division",
+  "dek": "The UMAC side sits atop the national scoring table ahead of Calvin, Azusa Pacific, and Montclair State. Those chasing programs span the MIAA, SCIAC, and NJAC as scoring leaders emerge across the division.",
   "basis": {
-    "programme": "st-olaf",
-    "wins": 21,
-    "draws": 4,
-    "losses": 0
+    "comparative": "greater_than_each",
+    "metric": "gf",
+    "programme": "uw-superior",
+    "of_any": 1
   },
-  "fixture_ref": "2026-12-04 amherst v st-olaf",
-  "updated": "2026-12-05",
-  "displaced_by": "2026-12-04 amherst v st-olaf",
+  "updated": "2026-12-06",
+  "displaced_by": "Standing dek falsified by SUNY Cortland result; UW-Superior leads division in goals",
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T22:27:02.243Z"
+    "validated_at": "2026-12-06T17:18:22.442Z"
   }
 }

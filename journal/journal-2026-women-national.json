@@ -2,25 +2,26 @@
   "schema": "touchline.national/1",
   "season": 2026,
   "gender": "women",
-  "generated_at": "2026-12-05T15:00:00+00:00",
+  "generated_at": "2026-12-06T15:00:00+00:00",
   "data_collected_at": "2026-11-16T12:53:51+00:00",
-  "headline": "Montevallo leads the division in goals scored",
-  "dek": "The Gulf South program finished its season with 78 goals while conceding 22. Montevallo posted eighteen wins, two draws, and three losses across the campaign.",
+  "headline": "Dallas Baptist finishes as the division's only unbeaten program",
+  "dek": "The Lone Star side defeated Missouri-St. Louis to reach 22 wins, more than any other program in the division, alongside two draws. Dallas Baptist scored 78 goals and conceded ten across the campaign.",
   "basis": {
     "comparative": "greater_than_each",
-    "metric": "gf",
-    "programme": "montevallo",
+    "metric": "wins",
+    "programme": "dallas-baptist",
     "of_any": 1,
-    "wins": 18,
+    "wins": 22,
     "draws": 2,
-    "losses": 3,
+    "losses": 0,
     "gf": 78,
-    "ga": 22
+    "ga": 10
   },
-  "updated": "2026-12-05",
-  "displaced_by": "age",
+  "fixture_ref": "2026-12-05 dallas-baptist v missouri-st-louis",
+  "updated": "2026-12-06",
+  "displaced_by": "Dallas Baptist beat Missouri-St. Louis to finish unbeaten with a division-high 22 wins",
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T21:32:32.178Z"
+    "validated_at": "2026-12-06T16:20:33.387Z"
   }
 }

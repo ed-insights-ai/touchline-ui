@@ -3,26 +3,27 @@
   "season": 2026,
   "gender": "men",
   "conference": "IVY",
-  "generated_at": "2026-12-02T14:38:00+00:00",
-  "data_collected_at": "2026-12-02T14:36:47+00:00",
-  "headline": "Cornell shuts out Grand Canyon to earn UCLA trip",
-  "dek": "Cornell blanked Grand Canyon to move to sixteen wins across all matches, with one draw and three losses, pushing its season total to 55 goals while holding opponents to nineteen. As the sole Ivy program still playing, Cornell now travels to face UCLA.",
+  "generated_at": "2026-12-06T14:35:00+00:00",
+  "data_collected_at": "2026-12-06T14:29:52+00:00",
+  "headline": "Cornell wins away at UCLA",
+  "dek": "Cornell kept a clean sheet in victory at UCLA, moving to seventeen wins against one draw and three losses across all matches. With 56 goals scored and nineteen conceded this season, Cornell now heads to Marshall as the only Ivy program still playing.",
   "lede_basis": {
     "programme": "cornell",
-    "wins": 16,
+    "wins": 17,
     "draws": 1,
     "losses": 3,
-    "gf": 55,
+    "gf": 56,
     "ga": 19
   },
-  "lede_updated": "2026-11-30",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Cornell beat UCLA away on Dec 5 to reach 17 wins and 56 goals, advancing to face Marshall.",
   "pattern": {
     "label": "derived",
-    "text": "Scoring in this conference is heavily concentrated at the top: Cornell's 55 goals are more than Penn and Brown scored combined.",
+    "text": "Scoring in this conference is heavily concentrated at the top: Cornell's 56 goals are more than Penn and Brown scored combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "cornell": 55,
+        "cornell": 56,
         "penn": 32,
         "harvard": 26,
         "brown": 21,
@@ -38,7 +39,7 @@
       "metric": "gf",
       "programme": "cornell",
       "of": ["penn", "brown"],
-      "gf": 55,
+      "gf": 56,
       "ga": 19
     }
   },
@@ -124,16 +125,16 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-29 cornell v grand-canyon",
-      "line": "Cornell has won every home match that carries a published result."
+      "fixture_ref": "2026-12-05 ucla v cornell",
+      "line": "Cornell has not conceded since its win at Rutgers."
     },
     "next_match": {
-      "fixture_ref": "2026-12-05 ucla v cornell",
+      "fixture_ref": "2026-12-11 marshall v cornell",
       "line": "Cornell has won every match since its October draw at Yale."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-02T17:24:42.809Z"
+    "validated_at": "2026-12-06T16:21:30.433Z"
   }
 }

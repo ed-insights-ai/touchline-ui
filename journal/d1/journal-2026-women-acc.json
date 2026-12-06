@@ -3,34 +3,34 @@
   "season": 2026,
   "gender": "women",
   "conference": "ACC",
-  "generated_at": "2026-12-05T14:35:00+00:00",
-  "data_collected_at": "2026-12-05T14:31:28+00:00",
-  "headline": "Stanford beats North Carolina on the road",
-  "dek": "Stanford won at North Carolina ahead of its upcoming trip to Duke, lifting its record to fourteen wins, two draws, and four losses. Stanford has scored 45 goals while conceding sixteen, with midfielder Charlotte Kohler supplying nine goals and eight assists.",
+  "generated_at": "2026-12-06T14:40:00+00:00",
+  "data_collected_at": "2026-12-06T14:34:33+00:00",
+  "headline": "Duke, Wake Forest, and Notre Dame win at home",
+  "dek": "Duke beat Stanford to reach fourteen wins, five draws, and three losses ahead of a return trip to Wake Forest, while Wake Forest defeated Purdue and Notre Dame beat Kansas. Midfielder Sam Courtwright has supplied nine goals and eleven assists from 40 shots for Duke.",
   "lede_basis": {
     "source": "stats",
-    "player": "Charlotte Kohler",
-    "programme": "stanford",
+    "player": "Sam Courtwright",
+    "programme": "duke",
     "goals": 9,
-    "assists": 8,
+    "assists": 11,
+    "shots": 40,
     "wins": 14,
-    "draws": 2,
-    "losses": 4,
-    "gf": 45,
-    "ga": 16
+    "draws": 5,
+    "losses": 3
   },
-  "lede_updated": "2026-12-02",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Duke beat Stanford at home while Wake Forest and Notre Dame also won",
   "pattern": {
     "label": "derived",
-    "text": "Scoring volume has not tracked the conference table: Duke has 50 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
+    "text": "Scoring volume has not tracked the conference table: Duke has 54 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
         "north-carolina": 63,
-        "duke": 50,
-        "notre-dame": 50,
-        "wake-forest": 46,
-        "stanford": 45,
+        "duke": 54,
+        "notre-dame": 53,
+        "wake-forest": 50,
+        "stanford": 46,
         "louisville": 44,
         "virginia": 42,
         "nc-state": 40,
@@ -51,20 +51,18 @@
       "metric": "gf",
       "programme": "duke",
       "of": ["wake-forest", "virginia", "florida-state"],
-      "gf": 50
+      "gf": 54
     }
   },
   "wire": {
-    "line": "Member programs have 102 wins, 27 draws, and sixteen losses against non-conference opponents, scoring 363 goals and conceding 98.",
+    "line": "Wake Forest carries eighteen wins, one draw, and three losses into its rematch with Duke.",
     "basis": {
-      "derived_from": "fixtures",
-      "wins": 102,
-      "draws": 27,
-      "losses": 16,
-      "gf": 363,
-      "ga": 98
+      "programme": "wake-forest",
+      "wins": 18,
+      "draws": 1,
+      "losses": 3
     },
-    "updated": "2026-12-02"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -80,13 +78,13 @@
     },
     {
       "label": "observed",
-      "text": "Mia Minestrella, a Duke forward, has scored twenty goals from 92 shots.",
+      "text": "Mia Minestrella, a Duke forward, has scored 22 goals from 97 shots.",
       "basis": {
         "source": "stats",
         "player": "Mia Minestrella",
         "programme": "duke",
-        "goals": 20,
-        "shots": 92
+        "goals": 22,
+        "shots": 97
       }
     },
     {
@@ -127,6 +125,13 @@
   ],
   "players_to_watch": [
     {
+      "player": "Mia Minestrella",
+      "programme": "duke",
+      "position": "FWD",
+      "class": "SR",
+      "line": "22 G · 2 A · 97 shots"
+    },
+    {
       "player": "Bella Devey",
       "programme": "north-carolina",
       "position": "MID",
@@ -134,32 +139,25 @@
       "line": "22 G · 1 A · 74 shots"
     },
     {
-      "player": "Mia Minestrella",
-      "programme": "duke",
-      "position": "FWD",
-      "class": "SR",
-      "line": "20 G · 2 A · 92 shots"
-    },
-    {
       "player": "Izzy Engle",
       "programme": "notre-dame",
       "position": "MID",
       "class": "JR",
-      "line": "15 G · 5 A · 72 shots"
+      "line": "17 G · 5 A · 74 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-11-30 north-carolina v stanford",
-      "line": "Stanford reversed its October road defeat at North Carolina."
+      "fixture_ref": "2026-12-05 duke v stanford",
+      "line": "Duke completed a home sweep of Stanford after winning their September meeting."
     },
     "next_match": {
-      "fixture_ref": "2026-12-05 duke v stanford",
-      "line": "Duke won the earlier meeting between the sides at home in September."
+      "fixture_ref": "2026-12-10 wake-forest v duke",
+      "line": "Duke won on its earlier visit to Wake Forest in November."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T22:09:23.784Z"
+    "validated_at": "2026-12-06T16:35:37.366Z"
   }
 }

@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "GAC",
-  "validated_at": "2026-12-05T21:30:21.845Z",
-  "data_collected_at": "2026-12-05T14:24:21+00:00",
+  "validated_at": "2026-12-06T16:07:42.473Z",
+  "data_collected_at": "2026-12-06T14:25:24+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Fort Hays State has scored 54 goals and conceded thirteen, the only side still playing.",
-      "checker": "team_goals",
+      "text": "The season is over, with conference sides finishing with seventeen wins, five draws, and 22 losses against outside opponents.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -83,7 +83,7 @@
     {
       "path": "findings[4]",
       "label": "observed",
-      "text": "Payton Roehrich has made 59 saves and conceded ten goals for Fort Hays State.",
+      "text": "Payton Roehrich has made 60 saves and conceded twelve goals for Fort Hays State.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Len Valkema — 13 G · 4 A · 51 shots",
+      "text": "Len Valkema — 13 G · 4 A · 52 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +119,6 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-03 fort-hays-state v flagler",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
       "text": "2026-12-05 fort-hays-state v cal-state-san-bernardino",
       "checker": "fixture_ref",
       "verdict": "verified",
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T21:29:46.149Z",
-    "generate_ms": 35691,
-    "validate_ms": 4,
-    "wall_ms": 35696,
+    "started_at": "2026-12-06T15:53:54.012Z",
+    "generate_ms": 828350,
+    "validate_ms": 2,
+    "wall_ms": 828462,
     "concurrency": 3
   }
 }

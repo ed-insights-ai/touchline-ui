@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "ACC",
-  "validated_at": "2026-12-05T22:09:23.784Z",
-  "data_collected_at": "2026-12-05T14:31:28+00:00",
+  "validated_at": "2026-12-06T16:35:37.366Z",
+  "data_collected_at": "2026-12-06T14:34:33+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 13,
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Scoring volume has not tracked the conference table: Duke has 50 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
+      "text": "Scoring volume has not tracked the conference table: Duke has 54 goals, more than Wake Forest, Virginia, and Florida State, yet finished behind each of them in ACC play.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Member programs have 102 wins, 27 draws, and sixteen losses against non-conference opponents, scoring 363 goals and conceding 98.",
-      "checker": "outside_record",
+      "text": "Wake Forest carries eighteen wins, one draw, and three losses into its rematch with Duke.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -56,7 +56,7 @@
     {
       "path": "findings[1]",
       "label": "observed",
-      "text": "Mia Minestrella, a Duke forward, has scored twenty goals from 92 shots.",
+      "text": "Mia Minestrella, a Duke forward, has scored 22 goals from 97 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Bella Devey — 22 G · 1 A · 74 shots",
+      "text": "Mia Minestrella — 22 G · 2 A · 97 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -101,7 +101,7 @@
     {
       "path": "players_to_watch[1]",
       "label": "observed",
-      "text": "Mia Minestrella — 20 G · 2 A · 92 shots",
+      "text": "Bella Devey — 22 G · 1 A · 74 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -110,7 +110,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Izzy Engle — 15 G · 5 A · 72 shots",
+      "text": "Izzy Engle — 17 G · 5 A · 74 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-30 north-carolina v stanford",
+      "text": "2026-12-05 duke v stanford",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -128,7 +128,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-05 duke v stanford",
+      "text": "2026-12-10 wake-forest v duke",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +136,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T22:08:42.466Z",
-    "generate_ms": 41314,
+    "started_at": "2026-12-06T16:24:59.915Z",
+    "generate_ms": 637447,
     "validate_ms": 4,
-    "wall_ms": 41318,
-    "concurrency": 8
+    "wall_ms": 637451,
+    "concurrency": 4
   }
 }

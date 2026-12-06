@@ -3,8 +3,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "ECC",
-  "generated_at": "2026-12-03T15:05:00+00:00",
-  "data_collected_at": "2026-12-03T15:01:02+00:00",
+  "generated_at": "2026-12-06T15:05:00+00:00",
+  "data_collected_at": "2026-12-06T14:59:48+00:00",
   "headline": "Mercy scores its way to the top of the table",
   "dek": "Mercy has scored 42 goals this season, more than any other program, and conceded seventeen while losing only three times. Twelve different players have put their names on the scoresheet.",
   "lede_basis": {
@@ -30,14 +30,14 @@
   "lede_updated": "2026-12-01",
   "pattern": {
     "label": "signal",
-    "text": "Goals and standing run in step here: the order of the chart is, near enough, the order of the table, with Queens and Molloy the only neighbors to swap places.",
+    "text": "Goals match the table at the bottom, while the chase behind Mercy runs in reverse: Roberts Wesleyan outscored both Molloy and Queens despite finishing below them in conference play.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
         "mercy": 42,
+        "roberts-wesleyan": 31,
         "molloy": 30,
         "queens": 27,
-        "roberts-wesleyan": 26,
         "d-youville": 18,
         "daemen": 18,
         "staten-island": 9,
@@ -48,16 +48,9 @@
     "basis": {
       "comparative": "greater_than_each",
       "metric": "gf",
-      "programme": "molloy",
-      "gf": 30,
-      "of": [
-        "queens",
-        "roberts-wesleyan",
-        "d-youville",
-        "daemen",
-        "staten-island",
-        "st-thomas-aquinas"
-      ]
+      "programme": "roberts-wesleyan",
+      "gf": 31,
+      "of": ["molloy", "queens"]
     }
   },
   "wire": {
@@ -84,14 +77,25 @@
     },
     {
       "label": "observed",
-      "text": "Roberts Wesleyan has won eleven matches on 26 goals, a record built on conceding only sixteen.",
+      "text": "Roberts Wesleyan finishes with twelve wins, more than any other program in the conference, scoring 31 goals while conceding seventeen.",
       "basis": {
         "programme": "roberts-wesleyan",
-        "wins": 11,
+        "wins": 12,
         "draws": 6,
-        "losses": 4,
-        "gf": 26,
-        "ga": 16
+        "losses": 5,
+        "gf": 31,
+        "ga": 17,
+        "comparative": "greater_than_each",
+        "metric": "wins",
+        "of": [
+          "mercy",
+          "queens",
+          "molloy",
+          "d-youville",
+          "daemen",
+          "staten-island",
+          "st-thomas-aquinas"
+        ]
       }
     },
     {
@@ -121,14 +125,14 @@
     },
     {
       "label": "observed",
-      "text": "Sam Cipolla has eleven goals and three assists from 58 shots for Roberts Wesleyan.",
+      "text": "Sam Cipolla has eleven goals and three assists from 67 shots for Roberts Wesleyan.",
       "basis": {
         "source": "stats",
         "player": "Sam Cipolla",
         "programme": "roberts-wesleyan",
         "goals": 11,
         "assists": 3,
-        "shots": 58
+        "shots": 67
       }
     }
   ],
@@ -145,7 +149,7 @@
       "programme": "roberts-wesleyan",
       "position": "FWD",
       "class": "JR",
-      "line": "11 G · 3 A · 58 shots"
+      "line": "11 G · 3 A · 67 shots"
     },
     {
       "player": "Ashley Kieblesz",
@@ -157,16 +161,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-02 roberts-wesleyan v bethel",
-      "line": "The win drew Roberts Wesleyan level with Mercy for the most victories in the conference."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-04 roberts-wesleyan v northwestern",
-      "line": "Roberts Wesleyan enters the final match of the season unbeaten at home."
+      "fixture_ref": "2026-12-05 roberts-wesleyan v azusa-pacific",
+      "line": "The defeat ended Roberts Wesleyan's unbeaten home run and closed the conference's calendar."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-04T17:29:44.195Z"
+    "validated_at": "2026-12-06T16:13:28.777Z"
   }
 }

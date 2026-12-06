@@ -3,30 +3,27 @@
   "season": 2026,
   "gender": "men",
   "conference": "GAC",
-  "generated_at": "2026-12-05T14:30:00Z",
-  "data_collected_at": "2026-12-05T14:24:21+00:00",
-  "headline": "Fort Hays State completes an unbeaten conference season",
-  "dek": "Fort Hays State won eleven and drew one of its twelve conference matches for 34 points, the draw at Rogers State the only points it dropped. Rogers State and Northeastern State finished level on nineteen points, fifteen behind.",
+  "generated_at": "2026-12-06T14:30:00Z",
+  "data_collected_at": "2026-12-06T14:25:24+00:00",
+  "headline": "Fort Hays State falls to Cal State San Bernardino",
+  "dek": "Fort Hays State closed the conference's final active campaign with eighteen wins, four draws, and three losses, scoring 55 goals while conceding fifteen. No GAC program has another match on the schedule.",
   "lede_basis": {
-    "fhsu_conference_played": 12,
-    "fhsu_conference_won": 11,
-    "fhsu_conference_drawn": 1,
-    "fhsu_conference_lost": 0,
-    "fhsu_conference_points": 34,
-    "rsu_conference_played": 12,
-    "rsu_conference_points": 19,
-    "nsu_conference_played": 12,
-    "nsu_conference_points": 19,
-    "gap_second_to_fhsu": 15
+    "programme": "fort-hays-state",
+    "wins": 18,
+    "draws": 4,
+    "losses": 3,
+    "gf": 55,
+    "ga": 15
   },
-  "lede_updated": "2026-11-24",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Fort Hays State lost to Cal State San Bernardino, ending the conference's last active season",
   "pattern": {
     "label": "derived",
     "text": "Rogers State's 32 goals are more than Harding and Newman have managed between them.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "fort-hays-state": 54,
+        "fort-hays-state": 55,
         "rogers-state": 32,
         "northeastern-state": 27,
         "southern-nazarene": 26,
@@ -45,13 +42,16 @@
     }
   },
   "wire": {
-    "line": "Fort Hays State has scored 54 goals and conceded thirteen, the only side still playing.",
+    "line": "The season is over, with conference sides finishing with seventeen wins, five draws, and 22 losses against outside opponents.",
     "basis": {
-      "programme": "fort-hays-state",
-      "gf": 54,
-      "ga": 13
+      "derived_from": "fixtures",
+      "wins": 17,
+      "draws": 5,
+      "losses": 22,
+      "gf": 61,
+      "ga": 67
     },
-    "updated": "2026-12-04"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -93,13 +93,13 @@
     },
     {
       "label": "observed",
-      "text": "Payton Roehrich has made 59 saves and conceded ten goals for Fort Hays State.",
+      "text": "Payton Roehrich has made 60 saves and conceded twelve goals for Fort Hays State.",
       "basis": {
         "source": "stats",
         "player": "Payton Roehrich",
         "programme": "fort-hays-state",
-        "saves": 59,
-        "goals_against": 10
+        "saves": 60,
+        "goals_against": 12
       }
     }
   ],
@@ -116,7 +116,7 @@
       "programme": "fort-hays-state",
       "position": "FWD",
       "class": "JR",
-      "line": "13 G · 4 A · 51 shots"
+      "line": "13 G · 4 A · 52 shots"
     },
     {
       "player": "Carter Adams",
@@ -128,16 +128,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-03 fort-hays-state v flagler",
-      "line": "The draw ended a winning streak for Fort Hays State that had stood since October."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-05 fort-hays-state v cal-state-san-bernardino",
-      "line": "Cal State San Bernardino has not faced a conference side this season; Fort Hays State has not lost since September."
+      "line": "The defeat snapped an unbeaten run stretching back to September; the hosts had not dropped a home decision since August."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T21:30:21.845Z"
+    "validated_at": "2026-12-06T16:07:42.473Z"
   }
 }

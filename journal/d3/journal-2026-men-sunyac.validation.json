@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNYAC",
-  "validated_at": "2026-11-26T17:08:00.534Z",
-  "data_collected_at": "2026-11-26T03:09:54+00:00",
+  "validated_at": "2026-12-06T17:00:40.511Z",
+  "data_collected_at": "2026-12-06T15:20:22+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -38,8 +38,8 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Conference sides have scored 140 goals and conceded 124 outside league play despite 38 wins, seventeen draws, and 40 losses.",
-      "checker": "outside_record",
+      "text": "SUNY Cortland goalkeeper Jordan Ott has recorded fifteen shutouts for the only conference program still playing.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
       "dropped": false
@@ -47,7 +47,7 @@
     {
       "path": "findings[0]",
       "label": "observed",
-      "text": "SUNY Cortland goalkeeper Jordan Ott has posted fourteen shutouts while conceding twelve goals across the season.",
+      "text": "Plattsburgh goalkeeper Matthew D'Ippolito has made 73 saves while allowing fourteen goals, posting a 0.839 save percentage.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -110,7 +110,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-11-22 suny-cortland v denison",
+      "text": "2026-12-04 suny-cortland v carnegie-mellon",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -119,7 +119,7 @@
     {
       "path": "featured.next_match",
       "label": "observed",
-      "text": "2026-12-04 suny-cortland v carnegie-mellon",
+      "text": "2026-12-06 suny-cortland v amherst",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-11-26T17:06:09.193Z",
-    "generate_ms": 111339,
+    "started_at": "2026-12-06T16:47:14.465Z",
+    "generate_ms": 806043,
     "validate_ms": 3,
-    "wall_ms": 111342,
-    "concurrency": 8
+    "wall_ms": 806046,
+    "concurrency": 3
   }
 }

@@ -3,7 +3,7 @@
   "journal": "journal-2026-women-national.json",
   "season": 2026,
   "gender": "women",
-  "validated_at": "2026-12-05T22:24:33.964Z",
+  "validated_at": "2026-12-06T16:47:10.347Z",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 1,
@@ -17,18 +17,17 @@
     {
       "path": "headline",
       "label": "observed",
-      "text": "Division programs win 82 matches against outside opponents Across the national schedule, sides lost only three matches and drew nine against opponents outside the division. They scored 405 goals in those meetings and conceded 46.",
-      "checker": "division_record",
+      "text": "Vanderbilt reaches twenty wins by beating Baylor The Southeastern Conference side kept a shutout and carries just one draw and one loss into its upcoming match at Notre Dame. The result moves Vanderbilt into a share of the division's win lead while ending Baylor's season.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "against programmes outside the division — a match between two covered conferences is neither a win nor a loss for it"
+      "dropped": false
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T22:15:45.009Z",
-    "generate_ms": 528917,
-    "validate_ms": 37,
-    "wall_ms": 528955
+    "started_at": "2026-12-06T16:35:37.594Z",
+    "generate_ms": 692746,
+    "validate_ms": 5,
+    "wall_ms": 692752
   }
 }

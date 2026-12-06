@@ -3,27 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "MIAA3",
-  "generated_at": "2026-12-04T15:40:00+00:00",
-  "data_collected_at": "2026-12-04T15:34:23+00:00",
-  "headline": "Calvin moves past Middlebury to meet WashU",
-  "dek": "Having beaten Middlebury, Calvin now holds twenty wins and one draw against two defeats as the last MIAA3 program still playing. An attack that has produced 70 goals behind a defense allowing eleven next travels to WashU, the side that ended Hope's season in November.",
+  "generated_at": "2026-12-06T15:40:00+00:00",
+  "data_collected_at": "2026-12-06T15:31:58+00:00",
+  "headline": "Calvin falls to WashU as MIAA3 season closes",
+  "dek": "The loss to WashU brought an end to Calvin's campaign at twenty wins, one draw, and three defeats, leaving no MIAA3 program still playing. Calvin closed the year with 72 goals against fourteen conceded, eliminated by the same opponent that ended Hope's season in November.",
   "lede_basis": {
     "programme": "calvin",
     "wins": 20,
     "draws": 1,
-    "losses": 2,
-    "gf": 70,
-    "ga": 11
+    "losses": 3,
+    "gf": 72,
+    "ga": 14
   },
-  "lede_updated": "2026-12-04",
-  "displaced_by": "Calvin beat Middlebury to reach twenty wins and 70 goals, advancing to face WashU.",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "WashU defeated Calvin on December 5 to end Calvin's season at twenty wins, one draw, and three losses.",
   "pattern": {
     "label": "derived",
-    "text": "Scoring in the conference splits into a sharp top tier and a crowded middle, with Calvin's 70 goals outproducing Saint Mary's (Ind.), Adrian, and Olivet combined.",
+    "text": "Scoring in the conference splits into a sharp top tier and a crowded middle, with Calvin's 72 goals outproducing Saint Mary's (Ind.), Adrian, and Olivet combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "calvin": 70,
+        "calvin": 72,
         "kalamazoo": 64,
         "hope": 40,
         "albion": 39,
@@ -37,35 +37,33 @@
     },
     "basis": {
       "programme": "calvin",
-      "gf": 70,
+      "gf": 72,
       "comparative": "greater_than_sum",
       "metric": "gf",
       "of": ["saint-marys-in", "adrian", "olivet"]
     }
   },
   "wire": {
-    "line": "Olivet went scoreless across eight defeats, conceding 47 goals without a win or draw.",
+    "line": "WashU eliminated Calvin to close the season, ending Calvin's run at twenty wins, one draw, and three losses.",
     "basis": {
-      "programme": "olivet",
-      "wins": 0,
-      "draws": 0,
-      "losses": 8,
-      "gf": 0,
-      "ga": 47
+      "programme": "calvin",
+      "wins": 20,
+      "draws": 1,
+      "losses": 3
     },
-    "updated": "2026-11-26"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
       "label": "observed",
-      "text": "Calvin midfielder Mikaela Waroway has recorded twenty goals and six assists from 95 shots.",
+      "text": "Calvin midfielder Mikaela Waroway finished with 21 goals and six assists from 99 shots.",
       "basis": {
         "source": "stats",
         "player": "Mikaela Waroway",
         "programme": "calvin",
-        "goals": 20,
+        "goals": 21,
         "assists": 6,
-        "shots": 95
+        "shots": 99
       }
     },
     {
@@ -82,14 +80,14 @@
     },
     {
       "label": "observed",
-      "text": "Calvin goalkeeper Aubree Lee has made 56 saves while allowing ten goals for a 0.848 save percentage.",
+      "text": "Calvin goalkeeper Aubree Lee made 75 saves while allowing thirteen goals for a 0.852 save percentage.",
       "basis": {
         "source": "stats",
         "player": "Aubree Lee",
         "programme": "calvin",
-        "saves": 56,
-        "goals_against": 10,
-        "save_pct": 0.848
+        "saves": 75,
+        "goals_against": 13,
+        "save_pct": 0.852
       }
     },
     {
@@ -120,7 +118,7 @@
       "programme": "calvin",
       "position": "MID",
       "class": "SR",
-      "line": "20 G · 6 A · 95 shots"
+      "line": "21 G · 6 A · 99 shots"
     },
     {
       "player": "Ruby Hogan",
@@ -139,16 +137,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-03 calvin v middlebury",
-      "line": "Calvin has not lost since its defeat to Hope and had not met Middlebury earlier in the season."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-05 washu v calvin",
-      "line": "WashU already defeated Hope in November, while Calvin has yet to face WashU this season."
+      "fixture_ref": "2026-12-05 calvin v washu",
+      "line": "WashU had already eliminated Hope in November, and the result ended Calvin's winning streak since its loss to Hope."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T22:36:22.305Z"
+    "validated_at": "2026-12-06T17:26:06.955Z"
   }
 }

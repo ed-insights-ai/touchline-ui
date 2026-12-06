@@ -3,25 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "UAA",
-  "generated_at": "2026-12-04T16:00:00+00:00",
-  "data_collected_at": "2026-12-04T15:44:02+00:00",
-  "headline": "WashU beats Messiah to meet Calvin",
-  "dek": "WashU enters its meeting with Calvin at twenty wins, two draws, and one loss after beating Messiah. Calvin has already beaten Case Western Reserve and Chicago this season, leaving WashU as the lone UAA program still playing.",
+  "generated_at": "2026-12-06T16:00:00+00:00",
+  "data_collected_at": "2026-12-06T15:38:50+00:00",
+  "headline": "WashU ends its season by beating Calvin",
+  "dek": "WashU closed the year at 21 wins, two draws, and one loss after beating a Calvin side that had already defeated Case Western Reserve and Chicago. Across those matches, WashU scored 96 goals while conceding eleven, finishing as the last UAA program still playing.",
   "lede_basis": {
     "programme": "washu",
-    "wins": 20,
+    "wins": 21,
     "draws": 2,
-    "losses": 1
+    "losses": 1,
+    "gf": 96,
+    "ga": 11
   },
-  "lede_updated": "2026-12-04",
-  "displaced_by": "WashU beat Messiah to reach twenty wins and set up a match against Calvin.",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "WashU beat Calvin to finish the season at 21 wins and 96 goals.",
   "pattern": {
     "label": "derived",
-    "text": "WashU's 93 goals exceed the combined totals of Chicago and Emory, the next highest-scoring programs in the conference, separating it from the rest of the league.",
+    "text": "WashU's 96 goals exceed the combined totals of Chicago and Emory, the next highest-scoring programs in the conference, separating it from the rest of the league.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "washu": 93,
+        "washu": 96,
         "chicago": 48,
         "emory": 42,
         "rochester": 37,
@@ -37,17 +39,20 @@
       "metric": "gf",
       "programme": "washu",
       "of": ["chicago", "emory"],
-      "gf": 93
+      "gf": 96
     }
   },
   "wire": {
-    "line": "WashU has scored 93 goals while conceding nine, and next faces a Calvin side that already beat Chicago.",
+    "line": "No matches remain on the calendar after WashU beat Calvin to finish with 21 wins and eleven goals conceded.",
     "basis": {
       "programme": "washu",
-      "gf": 93,
-      "ga": 9
+      "wins": 21,
+      "draws": 2,
+      "losses": 1,
+      "gf": 96,
+      "ga": 11
     },
-    "updated": "2026-12-04"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -100,14 +105,14 @@
     },
     {
       "label": "observed",
-      "text": "WashU midfielder Sophie Viscovich has recorded eleven goals and six assists on 62 shots.",
+      "text": "WashU midfielder Sophie Viscovich has recorded eleven goals and six assists on 70 shots.",
       "basis": {
         "source": "stats",
         "player": "Sophie Viscovich",
         "programme": "washu",
         "goals": 11,
         "assists": 6,
-        "shots": 62
+        "shots": 70
       }
     }
   ],
@@ -117,14 +122,14 @@
       "programme": "washu",
       "position": "FWD",
       "class": "JR",
-      "line": "12 G · 7 A · 63 shots"
+      "line": "12 G · 8 A · 74 shots"
     },
     {
       "player": "Cami Colpitts",
       "programme": "washu",
       "position": "FWD",
       "class": "JR",
-      "line": "13 G · 2 A · 65 shots"
+      "line": "14 G · 2 A · 69 shots"
     },
     {
       "player": "Mikayla Camp",
@@ -136,16 +141,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-03 messiah v washu",
-      "line": "Messiah ended WashU's shutout streak, yet WashU extended its winning run since the defeat at Chicago."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-05 calvin v washu",
-      "line": "Calvin has beaten every UAA opponent it has faced this season, while WashU enters on a winning run."
+      "fixture_ref": "2026-12-05 washu v calvin",
+      "line": "WashU extended its winning streak since the defeat at Chicago against a Calvin side that had beaten every previous UAA opponent."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T22:32:07.358Z"
+    "validated_at": "2026-12-06T17:27:54.622Z"
   }
 }

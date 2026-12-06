@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "CCAA",
-  "validated_at": "2026-12-05T21:30:25.368Z",
-  "data_collected_at": "2026-12-05T14:24:12+00:00",
+  "validated_at": "2026-12-06T16:06:10.769Z",
+  "data_collected_at": "2026-12-06T14:25:07+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -121,16 +121,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-03 cal-state-san-bernardino v charleston",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-12-05 fort-hays-state v cal-state-san-bernardino",
+      "text": "2026-12-05 cal-state-san-bernardino v fort-hays-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -138,10 +129,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T21:29:46.177Z",
-    "generate_ms": 39182,
-    "validate_ms": 8,
-    "wall_ms": 39191,
+    "started_at": "2026-12-06T15:53:54.038Z",
+    "generate_ms": 736724,
+    "validate_ms": 7,
+    "wall_ms": 736731,
     "concurrency": 3
   }
 }

@@ -3,26 +3,27 @@
   "season": 2026,
   "gender": "women",
   "conference": "LSC",
-  "generated_at": "2026-12-05T14:30:00+00:00",
-  "data_collected_at": "2026-12-05T14:26:39+00:00",
-  "headline": "Dallas Baptist stretches unbeaten run past North Georgia",
-  "dek": "A shutout over North Georgia moved Dallas Baptist to 21 wins and two draws without a loss, lifting its season tally to 73 goals against ten conceded across all matches. Missouri-St. Louis awaits next for the Lone Star's sole remaining side.",
+  "generated_at": "2026-12-06T14:30:00+00:00",
+  "data_collected_at": "2026-12-06T14:28:40+00:00",
+  "headline": "Dallas Baptist finishes the season unbeaten",
+  "dek": "Shutting out Missouri-St. Louis closed the Lone Star calendar, leaving Dallas Baptist at 22 wins and two draws without a loss across all matches. The program scored 78 goals while conceding ten, with no remaining matches on the conference schedule.",
   "lede_basis": {
     "programme": "dallas-baptist",
-    "wins": 21,
+    "wins": 22,
     "draws": 2,
     "losses": 0,
-    "gf": 73,
+    "gf": 78,
     "ga": 10
   },
-  "lede_updated": "2026-12-04",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "Dallas Baptist beat Missouri-St. Louis to finish the season unbeaten with no matches left",
   "pattern": {
     "label": "derived",
-    "text": "Scoring is concentrated at the top: Dallas Baptist has more goals than Angelo State, UT Permian Basin, Texas A&M International, Sul Ross State, and Eastern New Mexico combined.",
+    "text": "Scoring is concentrated at the top: Dallas Baptist has more goals than St. Edward's, Angelo State, UT Permian Basin, Texas A&M International, Sul Ross State, and Eastern New Mexico combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "dallas-baptist": 73,
+        "dallas-baptist": 78,
         "midwestern-state": 43,
         "texas-womans": 41,
         "lubbock-christian": 33,
@@ -45,23 +46,25 @@
       "metric": "gf",
       "programme": "dallas-baptist",
       "of": [
+        "saint-edwards",
         "angelo-state",
         "ut-permian-basin",
         "texas-a-m-international",
         "sul-ross-state",
         "eastern-new-mexico"
       ],
-      "gf": 73
+      "gf": 78
     }
   },
   "wire": {
-    "line": "Dallas Baptist brings 73 goals and ten conceded into its match against Missouri-St. Louis, the Lone Star's final side.",
+    "line": "Dallas Baptist closed the Lone Star season unbeaten with 22 wins and two draws, shutting out Missouri-St. Louis in the finale.",
     "basis": {
       "programme": "dallas-baptist",
-      "gf": 73,
-      "ga": 10
+      "wins": 22,
+      "draws": 2,
+      "losses": 0
     },
-    "updated": "2026-12-04"
+    "updated": "2026-12-06"
   },
   "findings": [
     {
@@ -83,12 +86,12 @@
     },
     {
       "label": "observed",
-      "text": "Ashley Washburn has twenty assists for Dallas Baptist.",
+      "text": "Ashley Washburn has 22 assists for Dallas Baptist.",
       "basis": {
         "source": "stats",
         "player": "Ashley Washburn",
         "programme": "dallas-baptist",
-        "assists": 20
+        "assists": 22
       }
     },
     {
@@ -119,7 +122,7 @@
       "programme": "dallas-baptist",
       "position": "FWD",
       "class": "SR",
-      "line": "14 G · 20 A · 94 shots"
+      "line": "14 G · 22 A · 99 shots"
     },
     {
       "player": "Helen Lazaro",
@@ -138,16 +141,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-03 dallas-baptist v north-georgia",
-      "line": "Dallas Baptist remains unbeaten across the season and has won every match since its October draw with Oklahoma Christian."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-05 dallas-baptist v missouri-st-louis",
-      "line": "Dallas Baptist is the last Lone Star program still playing and has yet to lose a match this season."
+      "line": "Dallas Baptist finished the season unbeaten and won every match after its October draw with Oklahoma Christian."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T21:31:21.067Z"
+    "validated_at": "2026-12-06T16:09:37.554Z"
   }
 }

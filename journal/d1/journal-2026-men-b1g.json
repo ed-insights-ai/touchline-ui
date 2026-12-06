@@ -3,26 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "B1G",
-  "generated_at": "2026-12-05T14:30:00+00:00",
-  "data_collected_at": "2026-12-05T14:26:27+00:00",
-  "headline": "Indiana falls to Oregon State at home",
-  "dek": "The conference leader's loss to Oregon State leaves Indiana with two defeats alongside sixteen wins and five draws. Even after conceding seventeen goals in all matches, Indiana has leaned on goalkeeper Michal Mroz, who holds nine shutouts and 65 saves.",
+  "generated_at": "2026-12-06T14:30:00+00:00",
+  "data_collected_at": "2026-12-06T14:27:36+00:00",
+  "headline": "UCLA's loss to Cornell closes the conference schedule",
+  "dek": "Cornell ended UCLA's unbeaten run outside the conference, leaving the program with ten wins, six draws, and five losses as the schedule closes. UCLA scored 40 goals and conceded 29 across all matches, finishing behind table leader Indiana.",
   "lede_basis": {
-    "programme": "indiana",
-    "wins": 16,
-    "draws": 5,
-    "losses": 2,
-    "gf": 44,
-    "ga": 17,
-    "source": "stats",
-    "player": "Michal Mroz",
-    "saves": 65,
-    "goals_against": 17,
-    "shutouts": 9,
-    "save_pct": 0.793
+    "programme": "ucla",
+    "wins": 10,
+    "draws": 6,
+    "losses": 5,
+    "gf": 40,
+    "ga": 29
   },
-  "lede_updated": "2026-12-05",
-  "displaced_by": "Indiana lost to Oregon State on December 4, making the previous dek's one-loss and fifteen-goals-against figures outdated.",
+  "lede_updated": "2026-12-06",
+  "displaced_by": "UCLA lost to Cornell on December 5 in the final match of the conference schedule, ending its unbeaten run outside the conference.",
   "pattern": {
     "label": "signal",
     "text": "Goals have tracked the foot of the table more closely than its top: Michigan and Penn State, the only programs without a conference win, have scored the fewest, while the table leader is not the side that has scored the most.",
@@ -154,16 +148,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-04 indiana v oregon-state",
-      "line": "Oregon State ended Indiana's unbeaten run outside the conference, having also beaten Washington earlier in the campaign."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-05 ucla v cornell",
-      "line": "UCLA is unbeaten outside the conference this season; Cornell already beat Rutgers away from home."
+      "line": "Cornell handed UCLA its only defeat outside the conference, having also won away at Rutgers earlier in the campaign."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T21:33:47.908Z"
+    "validated_at": "2026-12-06T16:21:56.697Z"
   }
 }
