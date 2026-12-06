@@ -42,7 +42,7 @@ const mark: string | null = r.disputed ? DISPUTED_MARK : isForfeit(r.fixture) ? 
 // printed with the same weight rule; only the sense is withheld.
 interface LedgerSide {
   slug: string;
-  score: number | undefined;
+  score: number | null | undefined;
   cls: string;
 }
 const sides = (): { left: LedgerSide; right: LedgerSide } => {
@@ -55,7 +55,7 @@ const sides = (): { left: LedgerSide; right: LedgerSide } => {
   }
   const [a, b] = [f.home, f.away].sort();
   const sideOf = (slug: string): "home" | "away" => (slug === f.home ? "home" : "away");
-  const scoreOf = (slug: string): number | undefined =>
+  const scoreOf = (slug: string): number | null | undefined =>
     slug === f.home ? f.home_score : f.away_score;
   return {
     left: { slug: a as string, score: scoreOf(a as string), cls: `${sideClass(f, sideOf(a as string), r.disputed)} l-away` },
