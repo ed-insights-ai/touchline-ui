@@ -2,6 +2,7 @@
 // postseason. Kept apart from titles.ts so its rules stay importable without
 // the data home, as postseason-division.ts is kept apart from postseason.ts.
 
+import { nationalFinal } from "./crown.ts";
 import { type Season, table, tableIsLive } from "./derive.ts";
 import { divisionPostseason } from "./postseason-division.ts";
 import { divisionalTables } from "./standings.ts";
@@ -23,6 +24,7 @@ export function seasonTitles(season: Season): Titles {
     regular: regularChampion(rows, final, divisionalTables(season, rows) !== null),
     tournament: tournament?.champion?.slug ?? null,
     national: post.ncaa.champion?.slug ?? null,
+    runnerUp: nationalFinal(post.ncaa)?.runnerUp ?? null,
   };
   cache.set(season.key, titles);
   return titles;

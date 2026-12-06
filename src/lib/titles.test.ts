@@ -40,7 +40,7 @@ describe("the regular-season title", () => {
 });
 
 describe("a team's title marks", () => {
-  const none = { regular: null, tournament: null, national: null };
+  const none = { regular: null, tournament: null, national: null, runnerUp: null };
 
   test("a double is one ribbon with both titles in words", () => {
     const t = { ...none, regular: "fort-hays-state", tournament: "fort-hays-state" };
@@ -61,8 +61,22 @@ describe("a team's title marks", () => {
   });
 
   test("the national champion wears the trophy after its ribbon", () => {
-    const t = { regular: null, tournament: "lynn", national: "lynn" };
+    const t = { regular: null, tournament: "lynn", national: "lynn", runnerUp: null };
     expect(titleMarks(t, "lynn").map((m) => m.kind)).toEqual(["ribbon", "trophy"]);
+  });
+
+  test("the national final's runner-up wears the outlined trophy, after its ribbon", () => {
+    const t = {
+      ...none,
+      tournament: "fort-hays-state",
+      national: "csusb",
+      runnerUp: "fort-hays-state",
+    };
+    expect(titleMarks(t, "fort-hays-state")).toEqual([
+      { kind: "ribbon", words: "Tournament champion", short: "TOURNAMENT CHAMPION" },
+      { kind: "runner", words: "NCAA runner-up", short: "NCAA RUNNER-UP" },
+    ]);
+    expect(titleMarks(t, "csusb").map((m) => m.kind)).toEqual(["trophy"]);
   });
 
   test("nothing is drawn before a title is decided", () => {

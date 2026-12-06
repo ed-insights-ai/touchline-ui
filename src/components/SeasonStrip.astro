@@ -14,6 +14,7 @@
 // and purple on this site is never decoration.
 import type { StageChip as Chip } from "../lib/stage.ts";
 import StageChip from "./StageChip.astro";
+import TitleMark from "./TitleMark.astro";
 
 interface Cell {
   href: string;
@@ -32,10 +33,20 @@ interface Cell {
   /** Scheduled: the cell carries a date, on a dashed rule. */
   ahead?: boolean;
 }
+/** A run of consecutive cells under one heading: the NCAA tournament,
+ *  labelled with its record, and marked when the run ended in the title. */
+interface Run {
+  /** Index of the run's first cell and its last, inclusive. */
+  start: number;
+  end: number;
+  label: string;
+  title?: "trophy" | "runner" | null;
+}
 interface Props {
   cells: Cell[];
+  run?: Run | null;
 }
-const { cells } = Astro.props;
+const { cells, run = null } = Astro.props;
 const anyOpener = cells.some((c) => c.isOpener);
 const anyAhead = cells.some((c) => c.ahead);
 // One real chip per competition the strip wears, so the key is drawn by the
@@ -45,7 +56,16 @@ const keyChips = [...new Map(cells.flatMap((c) => (c.stage ? [[c.stage.competiti
 ---
 
 <h2 class="sechead">SEASON</h2>
-<div class="strip num">
+<div class:list={["strip", "num", { "strip-has-run": run !== null }]} style={`--cells: ${cells.length}`}>
+  {run && (
+    <div
+      class:list={["strip-run", { "strip-run-crowned": run.title === "trophy" }]}
+      style={`grid-column: ${run.start + 1} / ${run.end + 2}`}
+    >
+      <span class="strip-run-label">{run.label}</span>
+      {run.title && <TitleMark kind={run.title} size={11} />}
+    </div>
+  )}
   {cells.map((c) => (
     <a
       class={[
@@ -99,9 +119,31 @@ const keyChips = [...new Map(cells.flatMap((c) => (c.stage ? [[c.stage.competiti
      same trap as an absolutely positioned visually-hidden span: invisible is
      not the same as taking no space. Spanning the strip it cannot overflow,
      and it gives the reader one place to look instead of a moving one. */
-  .strip { display: flex; gap: 7px; position: relative; }
+  .strip {
+    display: grid;
+    grid-template-columns: repeat(var(--cells, 1), minmax(0, 1fr));
+    gap: 6px 7px;
+    position: relative;
+  }
+  /* A run's heading sits over its own cells on a rule of its own, the
+     cells in the row beneath: the NCAA run reads as one stretch of the
+     season, not a row of small black tags. */
+  .strip-has-run .cell { grid-row: 2; }
+  .strip-run {
+    grid-row: 1;
+    display: flex; align-items: center; justify-content: flex-end; gap: 5px;
+    min-width: 0;
+    padding-bottom: 4px;
+    border-bottom: 1px solid var(--ink);
+    font-size: 9.5px; letter-spacing: 0.12em; font-weight: 600;
+    color: var(--ink);
+  }
+  .strip-run-crowned { border-bottom-color: var(--accent); color: var(--accent); }
+    /* The label reads right to left from the run's last cell: a short run's
+     words overrun its rule to the left, over the season before it, rather
+     than lose their end. The trophy sits over the final itself. */
+  .strip-run-label { flex: none; white-space: nowrap; }
   .cell {
-    flex: 1 1 0;
     min-width: 0;
     display: flex; flex-direction: column; gap: 4px; align-items: center;
     padding: 8px 0 6px;

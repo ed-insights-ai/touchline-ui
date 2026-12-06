@@ -13,12 +13,14 @@
 // Every count here comes through the same functions as the season pages'
 // mastheads, so the two surfaces cannot disagree; the tests recount both from
 // the fixture lists and make them meet.
+import ChampionCard from "../components/ChampionCard.astro";
 import HomeConferences from "../components/HomeConferences.astro";
 import LedgerRow from "../components/LedgerRow.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import Masthead from "../components/Masthead.astro";
 import SiteHeader from "../components/SiteHeader.astro";
 import Page from "../layouts/Page.astro";
+import { nationalFinal } from "../lib/crown.ts";
 import { championshipHref, seasonHref } from "../lib/derive.ts";
 import { divisionCounts } from "../lib/division.ts";
 import {
@@ -82,7 +84,15 @@ const counts = players > 0 ? [...lede.strip, `${players.toLocaleString("en-US")}
 // summarises it.
 const description = nationalDescription(columns, national);
 const lastNight = lastNightOf(asOf);
-const ledger = lastNightLedger(seasons, lastNight);
+// The national final, once it is decided and names its champion, leaves the
+// night's ledger for its own card above it (ChampionCard.astro, lib/crown.ts):
+// the season's last word is not one row among the night's. The ledger keeps
+// every other result; a night that held only the final has no ledger left,
+// and the section steps aside for the card rather than calling it empty.
+const post = divisionPostseason();
+const crowned = nationalFinal(post.ncaa);
+const nightAll = lastNightLedger(seasons, lastNight);
+const ledger = crowned ? nightAll.filter((r) => r.identity !== crowned.tie.identity) : nightAll;
 // The ledger's code column is sized for its widest truthful cell: the two
 // longest codes the site follows, joined the way the row joins them. Read
 // from the files, never typed: the thirteenth conference (GLIAC, printed
@@ -100,7 +110,7 @@ const { open: ledgerOpen, folded: ledgerFolded } = splitLedger(ledger, site.home
 // championshipLine counts it the way championship.astro does). Before the
 // field is collected there is no line, and nothing says why: the header's
 // championship tab is absent then too.
-const champLine = championshipLine(divisionPostseason().ncaa);
+const champLine = championshipLine(post.ncaa);
 
 // Under the night's results, the NCAA's day ahead: today's ties when any is
 // still to play today, else the next date that has one (lib/home.ts
@@ -109,9 +119,13 @@ const champLine = championshipLine(divisionPostseason().ncaa);
 // its Match Centre. Capped at the ledger's own cap; the rest are on the
 // championship page, and the line says how many, so nothing is hidden behind
 // a count the reader cannot follow.
-const ncaaDay = ncaaNextDay(divisionPostseason().ncaa, asOf);
+const ncaaDay = ncaaNextDay(post.ncaa, asOf);
 const dayRows = ncaaDay ? ncaaDay.matches.slice(0, site.homeLedgerCap) : [];
 const dayMore = ncaaDay ? ncaaDay.matches.length - dayRows.length : 0;
+// The night's section shows whenever it has something to say. Once the final
+// is crowned, a night that held only the final has said it in the card.
+const showNight =
+  !crowned || ledger.length > 0 || leftOpen.length > 0 || (ncaaDay !== null && dayRows.length > 0);
 const dayLabel = (iso: string): string =>
   `${dowLong(iso).toUpperCase()} ${monShort(iso).toUpperCase()} ${dayOfMonth(iso)}`;
 
@@ -262,6 +276,21 @@ const footprints: ConferenceFootprint[] = columns.map((c) =>
       </nav>
     </Masthead>
 
+    {crowned && (
+      <section class="crowned">
+        <div class="ln-head">
+          <h2 class="sechead-plain">THE FINAL</h2>
+          <div class="grow"></div>
+          <div class="ln-date num">{dowLong(crowned.tie.fixture.date).toUpperCase()} {monShort(crowned.tie.fixture.date).toUpperCase()} {dayOfMonth(crowned.tie.fixture.date)}</div>
+        </div>
+        <ChampionCard final={crowned} post={post} />
+        {champLine && (
+          <a class="ln-champ num" href={championshipHref()}>{champLine}&nbsp;<span aria-hidden="true">→</span></a>
+        )}
+      </section>
+    )}
+
+    {showNight && (
     <section class="lastnight">
       <div class="ln-head">
         <h2 class="sechead-plain">LAST NIGHT</h2>
@@ -308,10 +337,11 @@ const footprints: ConferenceFootprint[] = columns.map((c) =>
           )}
         </div>
       )}
-      {champLine && (
+      {champLine && !crowned && (
         <a class="ln-champ num" href={championshipHref()}>{champLine}&nbsp;<span aria-hidden="true">→</span></a>
       )}
     </section>
+    )}
 
     <HomeConferences
       cards={views}
@@ -337,6 +367,17 @@ const footprints: ConferenceFootprint[] = columns.map((c) =>
   .conf-chip { padding: 2px 8px; color: var(--secondary); white-space: nowrap; }
   .conf-chip:hover { color: var(--ink); }
   .conf-chip:focus-visible { outline: 1px solid var(--accent); outline-offset: 1px; }
+
+  /* ── The final ──────────────────────────────────────────────────────────── */
+  /* The national final's own section, above the night: the card is
+     ChampionCard.astro's, the head and the pointer are the night's. */
+  .crowned {
+    padding: 18px 0 22px;
+    border-bottom: 1px solid var(--hairline);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
 
   /* ── Last night ─────────────────────────────────────────────────────────── */
   .lastnight {
