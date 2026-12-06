@@ -10,6 +10,7 @@
 import { describe, expect, test } from "bun:test";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { buildPath, site } from "../site.config.ts";
+import { nationalFinal } from "./crown.ts";
 import {
   boxScoreGaps,
   hasResult,
@@ -605,10 +606,20 @@ describe("up to the column cap the page is columns; past it, region bands", () =
       "the ledger folds past the cap, and the summary counts the night",
       () => {
         const html = readFileSync(dist, "utf8");
-        const ledger = lastNightLedger(seasons, lastNightOf(nationalAsOf(seasons)));
+        // A crowned final has its own section above, so the night's ledger
+        // leaves it out; a night that held only the final has no ledger.
+        const crowned = nationalFinal(divisionPostseason().ncaa);
+        const ledger = lastNightLedger(seasons, lastNightOf(nationalAsOf(seasons))).filter(
+          (r) => crowned === null || r.identity !== crowned.tie.identity,
+        );
         const whole =
           /<section class="lastnight[^"]*"[^>]*>([\s\S]*?)<\/section>/.exec(html)?.[1] ?? "";
-        expect(whole).not.toBe("");
+        if (whole === "") {
+          expect(crowned).not.toBeNull();
+          expect(ledger.length).toBe(0);
+          expect(html).toContain('<section class="crowned');
+          return;
+        }
         // The NCAA day ahead shares the section but is not the night's ledger.
         const day = whole.indexOf('<div class="ln-day');
         const section = day === -1 ? whole : whole.slice(0, day);
