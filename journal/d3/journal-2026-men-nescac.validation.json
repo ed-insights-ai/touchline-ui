@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "validated_at": "2026-12-05T22:26:04.544Z",
-  "data_collected_at": "2026-12-05T14:28:11+00:00",
+  "validated_at": "2026-12-07T16:47:45.164Z",
+  "data_collected_at": "2026-12-07T14:33:14+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Attacking output splits sharply across the conference: Amherst has paired 50 goals with 26 conceded, outscoring Colby and Bates combined.",
+      "text": "Attacking output splits sharply across the conference: Amherst has paired 51 goals with 28 conceded, outscoring Colby and Bates combined.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -38,11 +38,12 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats and meets NYU as the lone NESCAC side still playing.",
-      "checker": "team_record",
+      "text": "Amherst's defeat to NYU closes the conference schedule, leaving it as the highest-scoring side on 51 goals.",
+      "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false
+      "dropped": false,
+      "note": "held against every other programme; the nearest is middlebury at 42"
     },
     {
       "path": "findings[0]",
@@ -75,7 +76,7 @@
     {
       "path": "findings[3]",
       "label": "observed",
-      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 30 shots.",
+      "text": "Amherst freshman defender Edward Wilkey finished with eight goals and one assist from 31 shots.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -111,7 +112,7 @@
     {
       "path": "players_to_watch[2]",
       "label": "observed",
-      "text": "Edward Wilkey — 8 G · 1 A · 30 shots",
+      "text": "Edward Wilkey — 8 G · 1 A · 31 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,15 +120,6 @@
     },
     {
       "path": "featured.last_match",
-      "label": "observed",
-      "text": "2026-12-04 amherst v st-olaf",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
       "label": "observed",
       "text": "2026-12-06 amherst v nyu",
       "checker": "fixture_ref",
@@ -137,10 +129,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T22:24:38.508Z",
-    "generate_ms": 86032,
-    "validate_ms": 4,
-    "wall_ms": 86036,
-    "concurrency": 7
+    "started_at": "2026-12-07T16:41:14.342Z",
+    "generate_ms": 390816,
+    "validate_ms": 6,
+    "wall_ms": 390822,
+    "concurrency": 4
   }
 }

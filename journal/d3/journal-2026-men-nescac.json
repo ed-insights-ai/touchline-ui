@@ -3,30 +3,30 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "generated_at": "2026-12-05T14:30:00+00:00",
-  "data_collected_at": "2026-12-05T14:28:11+00:00",
-  "headline": "Amherst beats St. Olaf to meet NYU",
-  "dek": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats across all matches, leaving it as the lone NESCAC program still on the schedule. Its 50 goals outscore every other conference side, even with 26 conceded along the way.",
+  "generated_at": "2026-12-07T14:35:00+00:00",
+  "data_collected_at": "2026-12-07T14:33:14+00:00",
+  "headline": "Amherst falls to NYU to close NESCAC's season",
+  "dek": "Amherst closed the NESCAC schedule with a defeat to NYU, finishing at twelve wins, seven draws, and five defeats across all matches. No other conference side matched its 51 goals, even as Amherst conceded 28 along the way.",
   "lede_basis": {
     "programme": "amherst",
     "wins": 12,
     "draws": 7,
-    "losses": 4,
-    "gf": 50,
-    "ga": 26,
+    "losses": 5,
+    "gf": 51,
+    "ga": 28,
     "comparative": "greater_than_each",
     "metric": "gf",
     "of_any": 1
   },
-  "lede_updated": "2026-12-05",
-  "displaced_by": "Amherst beat St. Olaf to reach twelve wins and 50 goals, setting up a match with NYU",
+  "lede_updated": "2026-12-07",
+  "displaced_by": "Amherst lost to NYU to close the NESCAC schedule at twelve wins, seven draws, and five defeats",
   "pattern": {
     "label": "derived",
-    "text": "Attacking output splits sharply across the conference: Amherst has paired 50 goals with 26 conceded, outscoring Colby and Bates combined.",
+    "text": "Attacking output splits sharply across the conference: Amherst has paired 51 goals with 28 conceded, outscoring Colby and Bates combined.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "amherst": 50,
+        "amherst": 51,
         "middlebury": 42,
         "williams": 42,
         "tufts": 41,
@@ -42,22 +42,23 @@
     },
     "basis": {
       "programme": "amherst",
-      "gf": 50,
-      "ga": 26,
+      "gf": 51,
+      "ga": 28,
       "comparative": "greater_than_sum",
       "metric": "gf",
       "of": ["colby", "bates"]
     }
   },
   "wire": {
-    "line": "Amherst beat St. Olaf to reach twelve wins, seven draws, and four defeats and meets NYU as the lone NESCAC side still playing.",
+    "line": "Amherst's defeat to NYU closes the conference schedule, leaving it as the highest-scoring side on 51 goals.",
     "basis": {
       "programme": "amherst",
-      "wins": 12,
-      "draws": 7,
-      "losses": 4
+      "gf": 51,
+      "comparative": "greater_than_each",
+      "metric": "gf",
+      "of_any": 1
     },
-    "updated": "2026-12-05"
+    "updated": "2026-12-07"
   },
   "findings": [
     {
@@ -94,14 +95,14 @@
     },
     {
       "label": "observed",
-      "text": "Amherst freshman defender Edward Wilkey has scored eight goals and added one assist from 30 shots.",
+      "text": "Amherst freshman defender Edward Wilkey finished with eight goals and one assist from 31 shots.",
       "basis": {
         "source": "stats",
         "player": "Edward Wilkey",
         "programme": "amherst",
         "goals": 8,
         "assists": 1,
-        "shots": 30
+        "shots": 31
       }
     },
     {
@@ -137,21 +138,17 @@
       "programme": "amherst",
       "position": "DEF",
       "class": "FR",
-      "line": "8 G · 1 A · 30 shots"
+      "line": "8 G · 1 A · 31 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-04 amherst v st-olaf",
-      "line": "St. Olaf had already won at Tufts, while Amherst won again to remain the lone NESCAC program still on the schedule."
-    },
-    "next_match": {
       "fixture_ref": "2026-12-06 amherst v nyu",
-      "line": "Amherst enters as the conference's highest-scoring program, unbeaten since its November defeat to Tufts."
+      "line": "The defeat ended Amherst's unbeaten run since November's loss to Tufts and closed the NESCAC schedule."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-05T22:26:04.544Z"
+    "validated_at": "2026-12-07T16:47:45.164Z"
   }
 }
