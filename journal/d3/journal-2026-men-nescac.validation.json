@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "validated_at": "2026-12-07T16:47:45.164Z",
-  "data_collected_at": "2026-12-07T14:33:14+00:00",
+  "validated_at": "2026-12-08T16:33:32.945Z",
+  "data_collected_at": "2026-12-08T14:28:54+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -38,12 +38,11 @@
     {
       "path": "wire",
       "label": "observed",
-      "text": "Amherst's defeat to NYU closes the conference schedule, leaving it as the highest-scoring side on 51 goals.",
-      "checker": "team_goals+comparative",
+      "text": "Against non-conference opponents, the league's programs won 58, drew ten, and lost seven, outscoring them 205 goals to 54.",
+      "checker": "outside_record",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is middlebury at 42"
+      "dropped": false
     },
     {
       "path": "findings[0]",
@@ -56,13 +55,12 @@
     },
     {
       "path": "findings[1]",
-      "label": "derived",
-      "text": "Williams finished with fourteen wins, three draws, and three defeats, more victories than any other NESCAC program.",
-      "checker": "team_record+comparative",
+      "label": "observed",
+      "text": "Amherst senior forward Mohammed Nuhu recorded eleven assists alongside three goals from 88 shots.",
+      "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is tufts at 13"
+      "dropped": false
     },
     {
       "path": "findings[2]",
@@ -121,7 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-06 amherst v nyu",
+      "text": "2026-12-06 amherst v suny-cortland",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -129,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-07T16:41:14.342Z",
-    "generate_ms": 390816,
-    "validate_ms": 6,
-    "wall_ms": 390822,
-    "concurrency": 4
+    "started_at": "2026-12-08T16:29:45.843Z",
+    "generate_ms": 227099,
+    "validate_ms": 3,
+    "wall_ms": 227102,
+    "concurrency": 7
   }
 }

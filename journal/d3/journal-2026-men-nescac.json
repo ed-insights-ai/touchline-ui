@@ -3,23 +3,23 @@
   "season": 2026,
   "gender": "men",
   "conference": "NESCAC",
-  "generated_at": "2026-12-07T14:35:00+00:00",
-  "data_collected_at": "2026-12-07T14:33:14+00:00",
-  "headline": "Amherst falls to NYU to close NESCAC's season",
-  "dek": "Amherst closed the NESCAC schedule with a defeat to NYU, finishing at twelve wins, seven draws, and five defeats across all matches. No other conference side matched its 51 goals, even as Amherst conceded 28 along the way.",
+  "generated_at": "2026-12-08T14:30:00+00:00",
+  "data_collected_at": "2026-12-08T14:28:54+00:00",
+  "headline": "Williams leads NESCAC in wins as season closes",
+  "dek": "Amherst's defeat to SUNY Cortland brought the NESCAC schedule to a close, leaving Williams with more victories than any other conference program. Williams posted fourteen wins against three draws and three defeats across all matches, pairing 42 goals with nineteen conceded.",
   "lede_basis": {
-    "programme": "amherst",
-    "wins": 12,
-    "draws": 7,
-    "losses": 5,
-    "gf": 51,
-    "ga": 28,
+    "programme": "williams",
+    "wins": 14,
+    "draws": 3,
+    "losses": 3,
+    "gf": 42,
+    "ga": 19,
     "comparative": "greater_than_each",
-    "metric": "gf",
+    "metric": "wins",
     "of_any": 1
   },
-  "lede_updated": "2026-12-07",
-  "displaced_by": "Amherst lost to NYU to close the NESCAC schedule at twelve wins, seven draws, and five defeats",
+  "lede_updated": "2026-12-08",
+  "displaced_by": "Amherst's closing defeat is now recorded against SUNY Cortland rather than NYU",
   "pattern": {
     "label": "derived",
     "text": "Attacking output splits sharply across the conference: Amherst has paired 51 goals with 28 conceded, outscoring Colby and Bates combined.",
@@ -50,15 +50,16 @@
     }
   },
   "wire": {
-    "line": "Amherst's defeat to NYU closes the conference schedule, leaving it as the highest-scoring side on 51 goals.",
+    "line": "Against non-conference opponents, the league's programs won 58, drew ten, and lost seven, outscoring them 205 goals to 54.",
     "basis": {
-      "programme": "amherst",
-      "gf": 51,
-      "comparative": "greater_than_each",
-      "metric": "gf",
-      "of_any": 1
+      "derived_from": "fixtures",
+      "wins": 58,
+      "draws": 10,
+      "losses": 7,
+      "gf": 205,
+      "ga": 54
     },
-    "updated": "2026-12-07"
+    "updated": "2026-12-08"
   },
   "findings": [
     {
@@ -71,16 +72,15 @@
       }
     },
     {
-      "label": "derived",
-      "text": "Williams finished with fourteen wins, three draws, and three defeats, more victories than any other NESCAC program.",
+      "label": "observed",
+      "text": "Amherst senior forward Mohammed Nuhu recorded eleven assists alongside three goals from 88 shots.",
       "basis": {
-        "programme": "williams",
-        "wins": 14,
-        "draws": 3,
-        "losses": 3,
-        "comparative": "greater_than_each",
-        "metric": "wins",
-        "of_any": 1
+        "source": "stats",
+        "player": "Mohammed Nuhu",
+        "programme": "amherst",
+        "goals": 3,
+        "assists": 11,
+        "shots": 88
       }
     },
     {
@@ -143,12 +143,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-06 amherst v nyu",
+      "fixture_ref": "2026-12-06 amherst v suny-cortland",
       "line": "The defeat ended Amherst's unbeaten run since November's loss to Tufts and closed the NESCAC schedule."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-07T16:47:45.164Z"
+    "validated_at": "2026-12-08T16:33:32.945Z"
   }
 }

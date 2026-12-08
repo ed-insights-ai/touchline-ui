@@ -3,7 +3,7 @@
   "journal": "journal-2026-men-national.json",
   "season": 2026,
   "gender": "men",
-  "validated_at": "2026-12-07T16:54:03.637Z",
+  "validated_at": "2026-12-08T16:39:05.145Z",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 1,
@@ -17,17 +17,18 @@
     {
       "path": "headline",
       "label": "observed",
-      "text": "NYU ends Amherst's winning run The result left the NESCAC program with twelve wins, seven draws, and five losses overall. Amherst entered the match against the UAA side coming off a victory over St. Olaf.",
-      "checker": "team_record",
+      "text": "UW-Superior outscores every program in the division The UMAC side finished clear of Calvin in the national scoring race, with Azusa Pacific and Saint John's next in line. Montclair State followed close behind as the NJAC's highest-scoring program.",
+      "checker": "comparative",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false
+      "dropped": false,
+      "note": "held against every other programme; the nearest is calvin at 79"
     }
   ],
   "timing": {
-    "started_at": "2026-12-07T16:47:45.395Z",
-    "generate_ms": 378235,
-    "validate_ms": 5,
-    "wall_ms": 378241
+    "started_at": "2026-12-08T16:37:20.813Z",
+    "generate_ms": 104279,
+    "validate_ms": 52,
+    "wall_ms": 104331
   }
 }
