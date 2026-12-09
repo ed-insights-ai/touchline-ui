@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "men",
   "conference": "MVC",
-  "validated_at": "2026-12-02T17:26:13.846Z",
-  "data_collected_at": "2026-12-02T14:37:12+00:00",
+  "validated_at": "2026-12-09T16:13:27.058Z",
+  "data_collected_at": "2026-12-09T14:35:05+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 11,
@@ -15,7 +15,13 @@
     "dropped": 0
   },
   "normalizations": [],
-  "review": [],
+  "review": [
+    {
+      "path": "pattern.text",
+      "text": "Goals across the whole season did not set the table's order: Western Michigan and Belmont both outscored the two sides that finished level at the top.",
+      "unbacked": ["2"]
+    }
+  ],
   "claims": [
     {
       "path": "pattern",
@@ -120,10 +126,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-02T17:18:33.200Z",
-    "generate_ms": 460643,
-    "validate_ms": 2,
-    "wall_ms": 460646,
-    "concurrency": 8
+    "started_at": "2026-12-09T16:11:02.363Z",
+    "generate_ms": 144691,
+    "validate_ms": 3,
+    "wall_ms": 144694,
+    "concurrency": 2
   }
 }
