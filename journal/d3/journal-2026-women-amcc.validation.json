@@ -4,8 +4,8 @@
   "season": 2026,
   "gender": "women",
   "conference": "AMCC",
-  "validated_at": "2026-12-05T22:37:09.263Z",
-  "data_collected_at": "2026-12-03T15:24:14+00:00",
+  "validated_at": "2026-12-10T16:36:59.623Z",
+  "data_collected_at": "2026-12-10T15:04:25+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 12,
@@ -65,7 +65,7 @@
     {
       "path": "findings[2]",
       "label": "observed",
-      "text": "Hilbert goalkeeper Keira McFarland has made 153 saves and allowed 38 goals, posting a 0.801 save percentage.",
+      "text": "Hilbert goalkeeper Keira McFarland has made 164 saves and allowed 48 goals, posting a 0.774 save percentage.",
       "checker": "player_stat",
       "verdict": "verified",
       "mismatches": [],
@@ -83,7 +83,7 @@
     {
       "path": "findings[4]",
       "label": "observed",
-      "text": "Penn State Behrend has drawn goals from at least ten different scorers across its matches.",
+      "text": "Penn State Behrend has drawn goals from at least fourteen different scorers across its matches.",
       "checker": "distinct_scorers",
       "verdict": "verified",
       "mismatches": [],
@@ -127,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-05T22:27:06.478Z",
-    "generate_ms": 602783,
-    "validate_ms": 2,
-    "wall_ms": 602785,
-    "concurrency": 8
+    "started_at": "2026-12-10T16:31:11.472Z",
+    "generate_ms": 348147,
+    "validate_ms": 3,
+    "wall_ms": 348151,
+    "concurrency": 4
   }
 }
