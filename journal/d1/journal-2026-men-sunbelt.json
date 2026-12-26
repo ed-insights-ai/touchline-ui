@@ -3,27 +3,26 @@
   "season": 2026,
   "gender": "men",
   "conference": "SUNBELT",
-  "generated_at": "2026-12-08T15:00:00+00:00",
-  "data_collected_at": "2026-12-08T14:31:28+00:00",
-  "headline": "Marshall remains the last Sun Belt side playing",
-  "dek": "South Carolina lost at SMU, leaving Marshall as the sole Sun Belt program still on the schedule with a trip to Cornell ahead. A draw at Kansas City kept Marshall to three losses alongside twelve wins and seven draws, with 44 goals scored against 26 conceded.",
+  "generated_at": "2026-12-26T01:44:09+00:00",
+  "data_collected_at": "2026-12-15T14:36:43+00:00",
+  "headline": "Marshall's season ends in the national final",
+  "dek": "Marshall ended Cornell's season in Cary, then lost the final there to Oregon State, its first defeat since South Carolina beat it in November. It closes on thirteen wins, seven draws and four losses.",
   "lede_basis": {
     "programme": "marshall",
-    "wins": 12,
+    "wins": 13,
     "draws": 7,
-    "losses": 3,
-    "gf": 44,
-    "ga": 26
+    "losses": 4
   },
-  "lede_updated": "2026-12-06",
+  "lede_updated": "2026-12-15",
+  "displaced_by": "Marshall lost the national final to Oregon State",
   "pattern": {
     "label": "signal",
     "text": "Goals scored do not sort this conference: Old Dominion has scored 39 and won ten, yet all six of its defeats came against Sun Belt sides.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
+        "marshall": 45,
         "south-carolina": 45,
-        "marshall": 44,
         "old-dominion": 39,
         "ucf": 35,
         "west-virginia": 35,
@@ -117,7 +116,7 @@
       "programme": "marshall",
       "position": "FWD",
       "class": "SR",
-      "line": "7 G · 7 A · 43 shots"
+      "line": "8 G · 7 A · 44 shots"
     },
     {
       "player": "Drew Hansen",
@@ -136,16 +135,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-05 kansas-city v marshall",
-      "line": "Kansas City ended Marshall's shutout run since the South Carolina loss, though Marshall remained unbeaten since that match."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-11 cornell v marshall",
-      "line": "Marshall enters as the sole Sun Belt program still on the schedule and has yet to lose away from home outside the conference."
+      "fixture_ref": "2026-12-14 oregon-state v marshall",
+      "line": "Marshall had shut out Cornell to reach the final."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-08T16:12:32.773Z"
+    "validated_at": "2026-12-26T01:44:17.867Z"
   }
 }

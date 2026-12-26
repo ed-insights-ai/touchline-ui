@@ -3,20 +3,20 @@
   "season": 2026,
   "gender": "men",
   "conference": "IVY",
-  "generated_at": "2026-12-06T14:35:00+00:00",
-  "data_collected_at": "2026-12-06T14:29:52+00:00",
-  "headline": "Cornell wins away at UCLA",
-  "dek": "Cornell kept a clean sheet in victory at UCLA, moving to seventeen wins against one draw and three losses across all matches. With 56 goals scored and nineteen conceded this season, Cornell now heads to Marshall as the only Ivy program still playing.",
+  "generated_at": "2026-12-26T01:44:09+00:00",
+  "data_collected_at": "2026-12-13T14:31:35+00:00",
+  "headline": "Marshall ends Cornell's season in Cary",
+  "dek": "The defeat was Cornell's first since October and leaves no Ivy program playing. Cornell won the Ivy tournament, shut out Grand Canyon and UCLA, and closes on seventeen wins, one draw and four losses, with 56 goals scored and twenty conceded.",
   "lede_basis": {
     "programme": "cornell",
     "wins": 17,
     "draws": 1,
-    "losses": 3,
+    "losses": 4,
     "gf": 56,
-    "ga": 19
+    "ga": 20
   },
-  "lede_updated": "2026-12-06",
-  "displaced_by": "Cornell beat UCLA away on Dec 5 to reach 17 wins and 56 goals, advancing to face Marshall.",
+  "lede_updated": "2026-12-13",
+  "displaced_by": "Marshall beat Cornell in the national semifinal",
   "pattern": {
     "label": "derived",
     "text": "Scoring in this conference is heavily concentrated at the top: Cornell's 56 goals are more than Penn and Brown scored combined.",
@@ -40,12 +40,12 @@
       "programme": "cornell",
       "of": ["penn", "brown"],
       "gf": 56,
-      "ga": 19
+      "ga": 20
     }
   },
   "wire": {
-    "line": "Cornell have not lost since Colgate beat them in October.",
-    "updated": "2026-11-20"
+    "line": "Cornell won every match between its October draw at Yale and its December loss to Marshall.",
+    "updated": "2026-12-13"
   },
   "findings": [
     {
@@ -113,28 +113,24 @@
       "programme": "cornell",
       "position": "MID",
       "class": "SR",
-      "line": "6 G · 10 A · 41 shots"
+      "line": "6 G · 10 A · 44 shots"
     },
     {
       "player": "Lennon Harrington",
       "programme": "cornell",
       "position": "DEF",
       "class": "FR",
-      "line": "7 G · 1 A · 27 shots"
+      "line": "7 G · 1 A · 29 shots"
     }
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-05 ucla v cornell",
-      "line": "Cornell has not conceded since its win at Rutgers."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-11 marshall v cornell",
-      "line": "Cornell has won every match since its October draw at Yale."
+      "fixture_ref": "2026-12-11 cornell v marshall",
+      "line": "Cornell had not conceded since its win at Rutgers."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-06T16:21:30.433Z"
+    "validated_at": "2026-12-26T01:44:15.891Z"
   }
 }
