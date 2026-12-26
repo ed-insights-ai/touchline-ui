@@ -4,12 +4,12 @@
   "season": 2026,
   "gender": "men",
   "conference": "PAC12",
-  "validated_at": "2026-12-07T16:23:56.932Z",
-  "data_collected_at": "2026-12-07T14:33:26+00:00",
+  "validated_at": "2026-12-26T01:44:17.937Z",
+  "data_collected_at": "2026-12-18T14:31:41+00:00",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
-    "checked": 13,
-    "verified": 13,
+    "checked": 12,
+    "verified": 12,
     "contradicted": 0,
     "unverifiable": 0,
     "dropped": 0
@@ -20,7 +20,7 @@
     {
       "path": "pattern",
       "label": "derived",
-      "text": "Oregon State's 54 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
+      "text": "Oregon State's 56 goals stand apart: the other programs sit far closer to each other than any of them sits to the leader, leaving the conference's scoring as a lone frontrunner and a tightly bunched pack.",
       "checker": "team_goals+comparative",
       "verdict": "verified",
       "mismatches": [],
@@ -92,7 +92,7 @@
     {
       "path": "players_to_watch[0]",
       "label": "observed",
-      "text": "Wyatt Borso — 15 G · 2 A · 52 shots",
+      "text": "Wyatt Borso — 15 G · 2 A · 59 shots",
       "checker": "player_line",
       "verdict": "verified",
       "mismatches": [],
@@ -119,16 +119,7 @@
     {
       "path": "featured.last_match",
       "label": "observed",
-      "text": "2026-12-04 indiana v oregon-state",
-      "checker": "fixture_ref",
-      "verdict": "verified",
-      "mismatches": [],
-      "dropped": false
-    },
-    {
-      "path": "featured.next_match",
-      "label": "observed",
-      "text": "2026-12-11 smu v oregon-state",
+      "text": "2026-12-14 marshall v oregon-state",
       "checker": "fixture_ref",
       "verdict": "verified",
       "mismatches": [],
@@ -136,10 +127,10 @@
     }
   ],
   "timing": {
-    "started_at": "2026-12-07T16:17:50.582Z",
-    "generate_ms": 366340,
-    "validate_ms": 9,
-    "wall_ms": 366350,
-    "concurrency": 2
+    "started_at": "2026-12-26T01:44:17.829Z",
+    "generate_ms": null,
+    "validate_ms": 12,
+    "wall_ms": 108,
+    "concurrency": 1
   }
 }

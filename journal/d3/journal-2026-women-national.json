@@ -2,20 +2,26 @@
   "schema": "touchline.national/1",
   "season": 2026,
   "gender": "women",
-  "generated_at": "2026-12-08T16:00:00+00:00",
+  "generated_at": "2026-12-26T01:45:14+00:00",
   "data_collected_at": "2026-11-26T02:46:43+00:00",
-  "headline": "WashU stops Calvin's winning run while extending its own",
-  "dek": "The UAA program moved to 21 wins against two draws and one loss. In the night's other match, Azusa Pacific shut out Roberts Wesleyan.",
+  "headline": "WashU outscores the division and wins the championship",
+  "dek": "WashU shut out Belhaven, Hope, UW-La Crosse and Trinity (Texas), then beat Messiah and Calvin in Columbus. It closes on 21 wins, two draws and one loss, with 96 goals scored and eleven conceded.",
   "basis": {
     "programme": "washu",
     "wins": 21,
     "draws": 2,
-    "losses": 1
+    "losses": 1,
+    "gf": 96,
+    "ga": 11,
+    "comparative": "greater_than_each",
+    "metric": "gf",
+    "of_any": 397
   },
-  "fixture_ref": "2026-12-05 calvin v washu",
-  "updated": "2026-12-06",
+  "fixture_ref": "2026-12-05 washu v calvin",
+  "updated": "2026-12-18",
+  "displaced_by": "WashU beat Calvin in the national final",
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-08T16:52:17.826Z"
+    "validated_at": "2026-12-26T01:45:20.491Z"
   }
 }

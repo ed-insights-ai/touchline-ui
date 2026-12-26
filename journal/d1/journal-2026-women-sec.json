@@ -3,26 +3,30 @@
   "season": 2026,
   "gender": "women",
   "conference": "SEC",
-  "generated_at": "2026-12-10T14:45:00+00:00",
-  "data_collected_at": "2026-12-10T14:43:18+00:00",
-  "headline": "Vanderbilt keeps the SEC season alive against Notre Dame",
-  "dek": "Vanderbilt reaches its meeting with Notre Dame as the lone SEC program still playing, having won twenty times with one draw and one loss. Its attack has produced 71 goals while conceding fourteen, carrying the conference's campaign past its shutout of Baylor.",
+  "generated_at": "2026-12-26T01:44:10+00:00",
+  "data_collected_at": "2026-12-16T14:42:20+00:00",
+  "headline": "Vanderbilt finishes as national runner-up",
+  "dek": "Vanderbilt beat Notre Dame in Cary before falling to Duke in the final, only its second defeat after a November loss to Texas. It closes on 21 wins and one draw, with 75 goals, more than any other SEC program.",
   "lede_basis": {
     "programme": "vanderbilt",
-    "wins": 20,
+    "wins": 21,
     "draws": 1,
-    "losses": 1,
-    "gf": 71,
-    "ga": 14
+    "losses": 2,
+    "gf": 75,
+    "ga": 17,
+    "comparative": "greater_than_each",
+    "metric": "gf",
+    "of_any": 15
   },
-  "lede_updated": "2026-12-06",
+  "lede_updated": "2026-12-16",
+  "displaced_by": "Vanderbilt lost the national final to Duke",
   "pattern": {
     "label": "observed",
     "text": "The short bars are not the soft sides: Auburn has scored 24 and conceded only six, and has drawn eight of its matches.",
     "chart": {
       "kind": "goals-for-by-team",
       "values": {
-        "vanderbilt": 71,
+        "vanderbilt": 75,
         "oklahoma": 54,
         "alabama": 50,
         "kentucky": 46,
@@ -115,7 +119,7 @@
       "programme": "vanderbilt",
       "position": "FWD",
       "class": "SR",
-      "line": "19 G · 6 A · 95 shots"
+      "line": "22 G · 6 A · 104 shots"
     },
     {
       "player": "Ireland Churchill",
@@ -127,16 +131,12 @@
   ],
   "featured": {
     "last_match": {
-      "fixture_ref": "2026-12-05 vanderbilt v baylor",
-      "line": "Vanderbilt has scored in every match it has played this season."
-    },
-    "next_match": {
-      "fixture_ref": "2026-12-10 vanderbilt v notre-dame",
-      "line": "Vanderbilt has won every non-conference match it has played; Notre Dame has already shut out Mississippi State."
+      "fixture_ref": "2026-12-13 vanderbilt v duke",
+      "line": "Vanderbilt had won every match since Texas beat it in November."
     }
   },
   "validation": {
     "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
-    "validated_at": "2026-12-10T16:13:08.838Z"
+    "validated_at": "2026-12-26T01:44:29.386Z"
   }
 }

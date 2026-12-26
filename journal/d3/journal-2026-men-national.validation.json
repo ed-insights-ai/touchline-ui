@@ -3,7 +3,7 @@
   "journal": "journal-2026-men-national.json",
   "season": 2026,
   "gender": "men",
-  "validated_at": "2026-12-10T16:31:08.589Z",
+  "validated_at": "2026-12-26T01:45:20.181Z",
   "policy": "observed and derived claims are recomputed against the data home before publish; failures are dropped, not softened. signal and projected pass on schema unless the data contradicts a figure. context is never validated as a finding.",
   "totals": {
     "checked": 1,
@@ -17,18 +17,17 @@
     {
       "path": "headline",
       "label": "observed",
-      "text": "UW-Superior outscores every program in the division The UMAC side finished clear of Calvin in the national scoring race, with Azusa Pacific and Saint John's next in line. Montclair State followed close behind as the NJAC's highest-scoring program.",
-      "checker": "comparative",
+      "text": "SUNY Cortland wins the national championship Amherst, which had ended St. Olaf's unbeaten season in the semifinal, lost the final in Columbus. Cortland survived Christopher Newport on penalty kicks in its opening match, and closes on eighteen wins, three draws and three losses.",
+      "checker": "team_record",
       "verdict": "verified",
       "mismatches": [],
-      "dropped": false,
-      "note": "held against every other programme; the nearest is calvin at 79"
+      "dropped": false
     }
   ],
   "timing": {
-    "started_at": "2026-12-10T16:25:43.386Z",
-    "generate_ms": 325158,
-    "validate_ms": 44,
-    "wall_ms": 325203
+    "started_at": "2026-12-26T01:45:16.964Z",
+    "generate_ms": null,
+    "validate_ms": 4,
+    "wall_ms": 3217
   }
 }
