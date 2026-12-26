@@ -19,6 +19,10 @@
 //   tournament has already begun, or both have already played a full
 //   conference schedule.
 //
+// Two sides do not meet twice in two days: a second row a day either side of a
+// tie is the same match under another date (Rhode Island v Davidson, 2026), and
+// it is left out rather than drawn twice.
+//
 // Only a played, scored match is read this way, and the reading is made in
 // memory: the data home is never written.
 
@@ -71,6 +75,20 @@ export function impliedStages(files: readonly FixturesFile[]): Map<string, Fixtu
     .map((f) => dayOf(f.date));
   const opens = ncaaDays.length > 0 ? Math.min(...ncaaDays) : null;
 
+  /** Each pair of sides and the day they met in a tie, labelled or implied. */
+  const ties = new Set<string>();
+  const tieDay = (f: Fixture, day: number): string => `${[f.home, f.away].sort().join("|")}|${day}`;
+  for (const f of [...matches.values()].flat()) {
+    if (labelled(f)) ties.add(tieDay(f, dayOf(f.date)));
+  }
+  const imply = (id: string, f: Fixture, competition: "ncaa" | "conference"): boolean => {
+    const day = dayOf(f.date);
+    if (ties.has(tieDay(f, day - 1)) || ties.has(tieDay(f, day + 1))) return false;
+    ties.add(tieDay(f, day));
+    out.set(id, { phase: "postseason", competition });
+    return true;
+  };
+
   /** Same-conference matches in the run-in with no label, by conference. */
   const open = new Map<string, { id: string; records: Fixture[] }[]>();
   const begun = new Map<string, number>();
@@ -92,7 +110,7 @@ export function impliedStages(files: readonly FixturesFile[]): Map<string, Fixtu
     if (opens === null || !home || !away || !records.some(scored)) continue;
     if (day >= opens) {
       if (day <= opens + NCAA_DAYS && records.every(silent)) {
-        out.set(id, { phase: "postseason", competition: "ncaa" });
+        imply(id, f, "ncaa");
       }
       continue;
     }
@@ -102,8 +120,7 @@ export function impliedStages(files: readonly FixturesFile[]): Map<string, Fixtu
     // conference tournament regular. The page's own word on the match wins.
     const outside = records.some((r) => r.conference_game === false);
     if (outside && records.every((r) => silent(r) || r.stage?.phase === "regular")) {
-      out.set(id, { phase: "postseason", competition: "conference" });
-      begin(home, day);
+      if (imply(id, f, "conference")) begin(home, day);
     } else if (records.every(silent)) {
       open.set(home, [...(open.get(home) ?? []), { id, records }]);
     }
@@ -121,7 +138,7 @@ export function impliedStages(files: readonly FixturesFile[]): Map<string, Fixtu
         league.filter((g) => g.date < f.date && (g.home === slug || g.away === slug)).length;
       const after = start !== undefined && dayOf(f.date) >= start;
       if (after || (full > 0 && played(f.home) >= full && played(f.away) >= full)) {
-        out.set(id, { phase: "postseason", competition: "conference" });
+        imply(id, f, "conference");
       }
     }
   }

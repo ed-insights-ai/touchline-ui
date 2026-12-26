@@ -95,6 +95,22 @@ describe("the ties no schedule page labels", () => {
     expect(read([...league, game("2026-11-07", "a", "b")])).toHaveLength(1);
   });
 
+  test("a tie's second row under the next day's date is not a second tie", () => {
+    const label: FixtureStage = { phase: "postseason", competition: "conference" };
+    expect(
+      read([
+        game("2026-11-06", "a", "b", { stage: label }),
+        game("2026-11-07", "b", "a", { conference_game: false }),
+      ]),
+    ).toEqual([]);
+    expect(
+      read([
+        game("2026-11-06", "a", "b", { conference_game: false }),
+        game("2026-11-07", "a", "b", { conference_game: false }),
+      ]),
+    ).toHaveLength(1);
+  });
+
   test("nothing is read before a labelled NCAA tie is played", () => {
     const rows = [game("2026-12-14", "a", "x"), game("2026-11-14", "a", "b")];
     expect(impliedStages([file("EAST", EAST, rows), file("WEST", WEST, [])]).size).toBe(0);
