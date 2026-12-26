@@ -24,6 +24,7 @@ import {
 } from "./format.ts";
 import type {
   Fixture,
+  FixtureStage,
   FixturesFile,
   KeeperStats,
   MatchDetail,
@@ -38,6 +39,7 @@ import type {
 import { computeOverallTable, computeTable, isForfeit, isPlayed, outcome } from "./model.ts";
 import { type NameBook, nameBookFor } from "./names.ts";
 import { assertProgrammesFor } from "./programmes.ts";
+import { impliedStages, withStages } from "./stages.ts";
 
 export type Result = "W" | "D" | "L";
 
@@ -77,7 +79,10 @@ const seasons = new Map<string, Season>();
 export function loadSeason(key: string): Season {
   const hit = seasons.get(key);
   if (hit) return hit;
-  const fixtures = loadFixtures(site.season, site.gender, key);
+  const fixtures = withStages(
+    loadFixtures(site.season, site.gender, key),
+    stagesAcross(site.season, site.gender),
+  );
   // Every page and script becomes a Season here, so a member with no identity
   // fails once, by name, at build time — never as a blank line on a page.
   assertProgrammesFor(fixtures.programmes, seasonKey(site.season, site.gender, key));
@@ -206,6 +211,33 @@ export function disputedIdentities(files: readonly FixturesFile[]): Set<string> 
   return out;
 }
 
+/** Every configured conference's file for a season. A conference the data home
+ *  has not collected simply does not appear. */
+function filesAcross(season: number, gender: string): FixturesFile[] {
+  const files: FixturesFile[] = [];
+  for (const key of site.conferences) {
+    try {
+      files.push(loadFixtures(season, gender, key));
+    } catch {
+      // Not collected: no records to read.
+    }
+  }
+  return files;
+}
+
+const stagesCache = new Map<string, Map<string, FixtureStage>>();
+
+/** The stages no schedule page labels (stages.ts), read across every
+ *  configured conference's file once per season and gender. */
+function stagesAcross(season: number, gender: string): Map<string, FixtureStage> {
+  const cacheKey = `${season}-${gender}`;
+  const hit = stagesCache.get(cacheKey);
+  if (hit) return hit;
+  const out = impliedStages(filesAcross(season, gender));
+  stagesCache.set(cacheKey, out);
+  return out;
+}
+
 const disputedCache = new Map<string, Set<string>>();
 
 /** The disputed identities across every configured conference's file, read
@@ -215,15 +247,7 @@ export function disputedAcross(season: number, gender: string): Set<string> {
   const cacheKey = `${season}-${gender}`;
   const cached = disputedCache.get(cacheKey);
   if (cached) return cached;
-  const files: FixturesFile[] = [];
-  for (const key of site.conferences) {
-    try {
-      files.push(loadFixtures(season, gender, key));
-    } catch {
-      // Not collected: nothing to disagree with.
-    }
-  }
-  const out = disputedIdentities(files);
+  const out = disputedIdentities(filesAcross(season, gender));
   disputedCache.set(cacheKey, out);
   return out;
 }

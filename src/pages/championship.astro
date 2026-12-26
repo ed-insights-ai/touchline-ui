@@ -187,8 +187,11 @@ const dek = (() => {
     const os = final.fixture.home === champion ? final.fixture.away_score : final.fixture.home_score;
     const at = final.fixture.venue ? ` at ${final.fixture.venue}` : "";
     const entered = route[0]?.label ? ROUND_WORD[route[0].label] : null;
-    const wins = route.filter((t) => t.through?.slug === champion).length;
-    const record = `${spell(wins)} ${wins === 1 ? "win" : "wins"} from ${spell(route.length)} ${route.length === 1 ? "match" : "matches"}`;
+    const wins = route.filter((t) => t.through?.slug === champion && t.through.by === "score").length;
+    // A tie drawn and gone through on penalties is a draw, never a win.
+    const draws = route.filter((t) => t.through?.slug === champion).length - wins;
+    const drawn = draws > 0 ? ` and ${spell(draws)} ${draws === 1 ? "draw" : "draws"}` : "";
+    const record = `${spell(wins)} ${wins === 1 ? "win" : "wins"}${drawn} from ${spell(route.length)} ${route.length === 1 ? "match" : "matches"}`;
     // A final won on penalties is a draw: the dek says so, and gives the
     // shootout as published.
     const so = final.shootout;
