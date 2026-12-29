@@ -25,7 +25,7 @@ import {
  *
  *  `TOUCHLINE_DATA_DIR` names it, exactly as it does for the rib, for this
  *  one build; unset, it is the build's division's own home (site.config
- *  `dataHome`: ~/keelson/d2-soccer, ~/keelson/d1-soccer), so every read below,
+ *  `dataHome`: ../d2-soccer, ../d1-soccer, ../d3-soccer), so every read below,
  *  the cross-conference folds and the career tables included, stays inside
  *  the division being built. site.config resolves it, because a sample home
  *  narrows the build's conferences before any page reads a file. */

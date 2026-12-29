@@ -13,7 +13,7 @@
 import { describe, expect, test } from "bun:test";
 import { existsSync, readFileSync } from "node:fs";
 import { homedir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { buildPath, profiles, publishedBuilds, site } from "../site.config.ts";
 import { dataRoot } from "./data.ts";
 import { journalDir, journalDirs, loadNationalJournal, nationalJournalFile } from "./journal.ts";
@@ -47,7 +47,7 @@ describe("the journal directory is the division's own", () => {
 describe("the data home is the division's own", () => {
   test("unset, the build reads its profile's home", () => {
     if (process.env.TOUCHLINE_DATA_DIR?.trim()) return;
-    const home = site.dataHome.replace(/^~(?=\/|$)/, homedir());
+    const home = resolve(site.dataHome.replace(/^~(?=\/|$)/, homedir()));
     expect(dataRoot()).toBe(home);
   });
 

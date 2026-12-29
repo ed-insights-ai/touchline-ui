@@ -25,7 +25,8 @@ Nothing here writes into the data home.
 
 ```
 TOUCHLINE_DATA_DIR   the data home ROOT — the directory containing data/
-                     default: ~/keelson/d2-soccer
+                     default: the sibling checkout for the division being
+                     built: ../d1-soccer, ../d2-soccer or ../d3-soccer
 ```
 
 The files read, and the contracts they must satisfy:

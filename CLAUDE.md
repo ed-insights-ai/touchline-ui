@@ -70,7 +70,8 @@ just build             # static site into dist/ with the project-page base
 just determinism       # same data → same bytes; a one-game change stays local
 ```
 
-`TOUCHLINE_DATA_DIR` names the data home (default `~/keelson/d2-soccer`);
+`TOUCHLINE_DATA_DIR` names the data home (default: the sibling checkout for the
+division being built, `../d1-soccer`, `../d2-soccer` or `../d3-soccer`);
 `TOUCHLINE_CONTRACTS_DIR` names the `contracts/` for the drift tests (default
 `../touchline-contracts/contracts`, then `../keelson-rib-touchline/contracts`).
 

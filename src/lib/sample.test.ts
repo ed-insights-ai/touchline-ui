@@ -17,7 +17,7 @@ const profile: BuildProfile = {
   home: "lsc",
   division: "NCAA Division II men's soccer",
   divisionConferences: 19,
-  dataHome: "~/keelson/d2-soccer",
+  dataHome: "../d2-soccer",
   journalSubdir: "",
   sampleProgramme: "harding",
 };
