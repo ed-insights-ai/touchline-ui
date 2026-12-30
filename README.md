@@ -46,21 +46,18 @@ this is the reader's side of that contract, with site-side rules the rib's
 file does not carry (its header says which). The only contract between the two
 repos is the JSON.
 
-What holds the two together is the contract the rib publishes: one sample
-document per schema under its `contracts/` directory, cut to exercise every
-field the writer can emit and held to the writer by the rib's CI.
+What holds the two together is `touchline-contracts`, which owns the file
+formats: a JSON Schema for each, and fixtures under `fixtures/` that show every
+field and every listed value.
 `src/lib/contracts.test.ts` parses each under this site's strict schema, and
 `src/lib/model-drift.test.ts` compares the four season-file schemas' field
 inventory with those documents key by key, naming any key that drifts in
-either direction. So a writer-side shape change fails in the rib's CI and a
-reader-side tightening fails in `bun test` here, never on the published build.
-The fixtures are read from a checkout of touchline-contracts (the rib's
-published copy), not copied:
+either direction. So a reader-side tightening fails in `bun test` here, never
+on the published build. The fixtures are read from a checkout, not copied:
 
 ```
-TOUCHLINE_CONTRACTS_DIR   a contracts/ directory
-                          default: ../touchline-contracts/contracts,
-                          then ../keelson-rib-touchline/contracts
+TOUCHLINE_CONTRACTS_DIR   a contract fixtures directory
+                          default: ../touchline-contracts/fixtures
 ```
 
 When that directory is absent the suite skips, naming the path it looked at.

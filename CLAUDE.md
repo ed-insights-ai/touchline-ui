@@ -72,14 +72,14 @@ just determinism       # same data → same bytes; a one-game change stays local
 
 `TOUCHLINE_DATA_DIR` names the data home (default: the sibling checkout for the
 division being built, `../d1-soccer`, `../d2-soccer` or `../d3-soccer`);
-`TOUCHLINE_CONTRACTS_DIR` names the `contracts/` for the drift tests (default
-`../touchline-contracts/contracts`, then `../keelson-rib-touchline/contracts`).
+`TOUCHLINE_CONTRACTS_DIR` names the contract fixtures for the drift tests (default
+`../touchline-contracts/fixtures`).
 
 Without the private data homes, clone `ed-insights-ai/touchline-contracts` beside this
 repo and build from a sample home: `TOUCHLINE_DATA_DIR=../touchline-contracts/samples/d2-soccer bun run build`,
 or with `TOUCHLINE_NCAA_DIVISION=d1` and `samples/d1-soccer`. A home with a `data/sample.json`
 narrows the build to the one conference it holds; a full home has none and narrows nothing.
-touchline-contracts is a copy the rib publishes; change fixtures in the rib, never there.
+touchline-contracts owns the file formats; change them there, never here.
 
 ## Architecture Overview
 
@@ -91,4 +91,4 @@ A static Astro site rebuilt from the rib's JSON data home on every collect: 19 c
 - The data home is read-only to this repo; the journal writes to `journal/`.
 - Text as published: names, plays and figures print as the source published them, nothing is inferred from a slug, and intent words (withheld, refused, declined) are barred.
 - Every journal claim carries a `basis`; the validator drops what it cannot recompute, and a dropped claim is the system working.
-- `src/lib/model.ts` is this site's copy of the rib contract; `model-drift.test.ts` and `contracts.test.ts` hold it to the rib's `contracts/`.
+- `src/lib/model.ts` is this site's copy of the rib contract; `model-drift.test.ts` and `contracts.test.ts` hold it to touchline-contracts' `fixtures/`.
