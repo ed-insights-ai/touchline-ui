@@ -37,9 +37,9 @@ launchd (daily)
 
 ## The data home
 
-Read-only to this repo. `TOUCHLINE_DATA_DIR` names its root (default
-`~/keelson/d2-soccer`); `src/lib/data.ts` is the only reader of the season
-files and refuses a file whose `schema` string it does not know. The four
+Read-only to this repo. `TOUCHLINE_DATA_DIR` names its root (default: the
+division's sibling checkout, such as `../d2-soccer`); `src/lib/data.ts` is the
+only reader of the season files and refuses a file whose `schema` string it does not know. The four
 season files are read per conference under `touchline.fixtures/2`,
 `rosters/1`, `stats/1` and `matches/2` (the reader admits the older `matches/1` until every season is rewritten); `coverage.json` (`touchline.coverage/1`)
 records what each collect managed, in four states (complete, empty,

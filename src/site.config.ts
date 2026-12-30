@@ -24,9 +24,9 @@ export interface SiteConfig {
   gender: Gender;
   /** The NCAA division this build covers (TOUCHLINE_NCAA_DIVISION). */
   ncaaDivision: NcaaDivisionKey;
-  /** The data home this build reads by default, "~" allowed. Each NCAA
-   *  division is its own home; TOUCHLINE_DATA_DIR overrides it for one build
-   *  (lib/data.ts dataRoot). */
+  /** The data home this build reads by default, relative to this repo's
+   *  root ("~" allowed). Each NCAA division is its own home;
+   *  TOUCHLINE_DATA_DIR overrides it for one build (lib/data.ts dataRoot). */
   dataHome: string;
   /** This build's journal directory, under this repo's journal/ (or under
    *  TOUCHLINE_JOURNAL_DIR when set). Empty is journal/ itself, where
@@ -117,9 +117,11 @@ export type BuildProfile = Pick<
   | "sampleProgramme"
 >;
 
-const D2_HOME = "~/keelson/d2-soccer";
-const D1_HOME = "~/keelson/d1-soccer";
-const D3_HOME = "~/keelson/d3-soccer";
+// Sibling checkouts of this repo, the same convention lib/contracts-dir.ts
+// follows. Relative to the repo root, which every command here runs from.
+const D2_HOME = "../d2-soccer";
+const D1_HOME = "../d1-soccer";
+const D3_HOME = "../d3-soccer";
 
 export const profiles: Readonly<
   Record<NcaaDivisionKey, Readonly<Partial<Record<Gender, BuildProfile>>>>
@@ -192,7 +194,7 @@ export const profiles: Readonly<
       sampleProgramme: "harding",
     },
   },
-  // Division I, from its own data home (~/keelson/d1-soccer): every
+  // Division I, from its own data home (../d1-soccer): every
   // conference with 2026 season files there, in key order.
   d1: {
     men: {
@@ -281,7 +283,7 @@ export const profiles: Readonly<
       sampleProgramme: "saint-louis",
     },
   },
-  // Division III, from its own data home (~/keelson/d3-soccer): every
+  // Division III, from its own data home (../d3-soccer): every
   // conference the rib's membership reference lists at level d3 for 2026
   // (keelson-rib-touchline data/reference/membership.json), in key order.
   d3: {

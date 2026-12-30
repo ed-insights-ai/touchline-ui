@@ -48,7 +48,7 @@ with_women := if genders =~ '(^|,)\s*women\s*(,|$)' { "1" } else { "" }
 # so a publish that leaves Division I out takes it off the live site. Division
 # II is always built, at site_base as it always was; "d1" adds Division I's
 # men's build at {{site_base}}/d1 (src/site.config.ts divisionPath), read from
-# its own data home (~/keelson/d1-soccer, site.config `dataHome`) and its own
+# its own data home (../d1-soccer, site.config `dataHome`) and its own
 # journal directory (journal/d1). With "women" in the genders list it adds
 # Division I's women's build too, at {{site_base}}/d1/women, from the same home
 # and the same journal directory.
